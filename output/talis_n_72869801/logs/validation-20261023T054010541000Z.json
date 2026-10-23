@@ -1,0 +1,1279 @@
+{
+  "appearance_source_asset": "ACADGen-001", 
+  "build_bounds_mm": [
+    -22.500000625848770, 
+    -164.42432148995928, 
+    -78.0, 
+    63.000001752376562, 
+    36.000001001358036, 
+    304.96183605194091
+  ], 
+  "checkpoint_utc": "2026-10-23T05:40:31.571000Z", 
+  "dimension_parameters_mm": {
+    "Base Length": 54.0, 
+    "Base Width": 45.0, 
+    "Max Deck Thickness": 60.0, 
+    "Mounting Hole Diameter": 38.0, 
+    "Overall Height": 305.0, 
+    "Spout Outlet Height": 213.0, 
+    "Spout Projection": 165.0, 
+    "Spout Reach": 152.0
+  }, 
+  "failed_gates": [], 
+  "family": {
+    "always_vertical": 0, 
+    "bounds_gates": {
+      "handle_side_extent": {
+        "measured_mm": 63.000001752376562, 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "target_mm": 63.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "outer_reach": {
+        "measured_mm": 164.42432148995928, 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "target_mm": 165.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "overall_top": {
+        "measured_mm": 304.96183605194091, 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "target_mm": 305.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "shank_depth": {
+        "measured_mm": 78.0, 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "target_mm": 78.0, 
+        "tol_mm": 0.63500000000000001
+      }
+    }, 
+    "category": "Plumbing Fixtures", 
+    "freeform_count": 7, 
+    "group_bounds_mm": {
+      "aerator": [
+        -9.5, 
+        -161.38304543495178, 
+        211.51386995315553, 
+        9.5, 
+        -142.38230659961701, 
+        215.96766786575319
+      ], 
+      "body": [
+        -12.500000095367431, 
+        -12.500000095367431, 
+        0.9999999962747097, 
+        12.500000095367431, 
+        25.286567455530168, 
+        123.0
+      ], 
+      "flange": [
+        -22.500000625848770, 
+        -22.400000000000002, 
+        -1.7125335519181308e-23, 
+        22.500000625848770, 
+        31.600000000000001, 
+        6.0000000000000613
+      ], 
+      "hub": [
+        -19.0, 
+        -4.0000000000000044, 
+        68.999998891353613, 
+        63.000001752376562, 
+        36.000001001358036, 
+        109.00000000000001
+      ], 
+      "lever": [
+        37.999999290704729, 
+        11.75, 
+        94.999997091293338, 
+        46.500000536441803, 
+        20.25, 
+        185.00000867843627
+      ], 
+      "shank": [
+        -17.000000220537185, 
+        -17.000000220537185, 
+        -78.0, 
+        17.000000220537185, 
+        17.000000220537185, 
+        -0.49999999813735485
+      ], 
+      "spout": [
+        -12.500000095367431, 
+        -164.42432148995928, 
+        122.99999585151673, 
+        12.500000095367431, 
+        12.500000095367431, 
+        304.96183605194091
+      ]
+    }, 
+    "measured_bounds_mm": [
+      -22.500000625848770, 
+      -164.42432148995928, 
+      -78.0, 
+      63.000001752376562, 
+      36.000001001358036, 
+      304.96183605194091
+    ], 
+    "part_bindings": [
+      {
+        "found": true, 
+        "group": "flange", 
+        "id": "3231", 
+        "material_parameter": "Faucet Finish", 
+        "subcategory": "Faucet Body", 
+        "visibility_parameter": null
+      }, 
+      {
+        "found": true, 
+        "group": "body", 
+        "id": "3232", 
+        "material_parameter": "Faucet Finish", 
+        "subcategory": "Faucet Body", 
+        "visibility_parameter": null
+      }, 
+      {
+        "found": true, 
+        "group": "spout", 
+        "id": "3233", 
+        "material_parameter": "Faucet Finish", 
+        "subcategory": "Faucet Body", 
+        "visibility_parameter": null
+      }, 
+      {
+        "found": true, 
+        "group": "aerator", 
+        "id": "3234", 
+        "material_parameter": "Aerator Finish", 
+        "subcategory": "Aerator", 
+        "visibility_parameter": null
+      }, 
+      {
+        "found": true, 
+        "group": "hub", 
+        "id": "3235", 
+        "material_parameter": "Faucet Finish", 
+        "subcategory": "Faucet Body", 
+        "visibility_parameter": null
+      }, 
+      {
+        "found": true, 
+        "group": "lever", 
+        "id": "3236", 
+        "material_parameter": "Faucet Finish", 
+        "subcategory": "Faucet Body", 
+        "visibility_parameter": null
+      }, 
+      {
+        "found": true, 
+        "group": "shank", 
+        "id": "3237", 
+        "material_parameter": "Mounting Hardware Finish", 
+        "subcategory": "Mounting Hardware", 
+        "visibility_parameter": "Show Mounting Shank"
+      }
+    ], 
+    "placement_type": "WorkPlaneBased", 
+    "rays": {
+      "body_rear_at_10": {
+        "measured_mm": 24.832835820895511, 
+        "method": "Solid.IntersectWithCurve end along (0, -60, 10) -> (0, 60, 10)", 
+        "pass": true, 
+        "provenance": "DRAWING", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -12.5, 
+              10.0
+            ], 
+            [
+              0.0, 
+              24.832835820895511, 
+              10.0
+            ]
+          ]
+        ], 
+        "target_mm": 24.832835820895522, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "body_width": {
+        "measured_mm": 25.0, 
+        "method": "Solid.IntersectWithCurve span along (-60, 4, 40) -> (60, 4, 40)", 
+        "pass": true, 
+        "provenance": "DRAWING", 
+        "segments_mm": [
+          [
+            [
+              -12.5, 
+              4.0, 
+              40.0
+            ], 
+            [
+              12.5, 
+              4.0, 
+              40.0
+            ]
+          ]
+        ], 
+        "target_mm": 25.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "flange_length": {
+        "measured_mm": 54.0, 
+        "method": "Solid.IntersectWithCurve span along (0, -60, 2) -> (0, 60, 2)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -22.399999999999995, 
+              2.0
+            ], 
+            [
+              0.0, 
+              31.600000000000009, 
+              2.0
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              -12.5, 
+              2.0
+            ], 
+            [
+              0.0, 
+              12.5, 
+              2.0
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              12.5, 
+              2.0
+            ], 
+            [
+              0.0, 
+              25.286567164179097, 
+              2.0
+            ]
+          ]
+        ], 
+        "target_mm": 54.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "flange_thickness": {
+        "measured_mm": 6.0000000000000036, 
+        "method": "Solid.IntersectWithCurve span along (0, 29.600000000000001, -20) -> (0, 29.600000000000001, 20)", 
+        "pass": true, 
+        "provenance": "DRAWING", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              29.600000000000001, 
+              0.0
+            ], 
+            [
+              0.0, 
+              29.600000000000001, 
+              6.0000000000000027
+            ]
+          ]
+        ], 
+        "target_mm": 6.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "flange_width": {
+        "measured_mm": 45.0, 
+        "method": "Solid.IntersectWithCurve span along (-60, 4.5999999999999996, 2) -> (60, 4.5999999999999996, 2)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              -22.5, 
+              4.5999999999999996, 
+              2.0
+            ], 
+            [
+              22.499999999999996, 
+              4.5999999999999996, 
+              2.0
+            ]
+          ], 
+          [
+            [
+              -12.5, 
+              4.5999999999999996, 
+              2.0
+            ], 
+            [
+              -11.622822376686312, 
+              4.5999999999999996, 
+              2.0
+            ]
+          ], 
+          [
+            [
+              -11.622822376686312, 
+              4.5999999999999996, 
+              2.0
+            ], 
+            [
+              11.622822376686312, 
+              4.5999999999999996, 
+              2.0
+            ]
+          ], 
+          [
+            [
+              11.622822376686312, 
+              4.5999999999999996, 
+              2.0
+            ], 
+            [
+              12.5, 
+              4.5999999999999996, 
+              2.0
+            ]
+          ]
+        ], 
+        "target_mm": 45.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "hub_cap_face": {
+        "measured_mm": -19.0, 
+        "method": "Solid.IntersectWithCurve start along (-80, 16.0, 89.0) -> (100, 16.0, 89.0)", 
+        "pass": true, 
+        "provenance": "DRAWING", 
+        "segments_mm": [
+          [
+            [
+              -18.999999999999996, 
+              16.0, 
+              89.0
+            ], 
+            [
+              63.000000000000007, 
+              16.0, 
+              89.0
+            ]
+          ]
+        ], 
+        "target_mm": -19.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "hub_diameter": {
+        "measured_mm": 40.000000000000014, 
+        "method": "Solid.IntersectWithCurve span along (25, 16.0, 40) -> (25, 16.0, 140)", 
+        "pass": true, 
+        "provenance": "DRAWING", 
+        "segments_mm": [
+          [
+            [
+              25.0, 
+              16.0, 
+              69.0
+            ], 
+            [
+              25.0, 
+              16.0, 
+              109.00000000000001
+            ]
+          ]
+        ], 
+        "target_mm": 40.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "hub_handle_end": {
+        "measured_mm": 63.0, 
+        "method": "Solid.IntersectWithCurve end along (-80, 16.0, 89.0) -> (100, 16.0, 89.0)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              -18.999999999999996, 
+              16.0, 
+              89.0
+            ], 
+            [
+              63.000000000000007, 
+              16.0, 
+              89.0
+            ]
+          ]
+        ], 
+        "target_mm": 63.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "hub_rear": {
+        "measured_mm": 36.0, 
+        "method": "Solid.IntersectWithCurve end along (-5, -60, 89.0) -> (-5, 80, 89.0)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              -5.0, 
+              -11.456439237389603, 
+              89.0
+            ], 
+            [
+              -5.0, 
+              11.456439237389603, 
+              89.0
+            ]
+          ], 
+          [
+            [
+              -5.0, 
+              -4.0000000000000044, 
+              89.0
+            ], 
+            [
+              -5.0, 
+              36.000000000000007, 
+              89.0
+            ]
+          ]
+        ], 
+        "target_mm": 36.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "leg_diameter_x": {
+        "measured_mm": 25.0, 
+        "method": "Solid.IntersectWithCurve span along (-50, -146.13977570799216, 250) -> (50, -146.13977570799216, 250)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              -12.5, 
+              -146.13977570799216, 
+              250.00000000000003
+            ], 
+            [
+              12.5, 
+              -146.13977570799216, 
+              250.00000000000003
+            ]
+          ]
+        ], 
+        "target_mm": 25.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "lever_section": {
+        "measured_mm": 8.5000000000000071, 
+        "method": "Solid.IntersectWithCurve span along (25, 16.0, 150) -> (60, 16.0, 150)", 
+        "pass": true, 
+        "provenance": "DRAWING", 
+        "segments_mm": [
+          [
+            [
+              38.0, 
+              16.0, 
+              150.0
+            ], 
+            [
+              46.500000000000007, 
+              16.0, 
+              150.0
+            ]
+          ]
+        ], 
+        "target_mm": 8.5, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "lever_top": {
+        "measured_mm": 184.99999999999997, 
+        "method": "Solid.IntersectWithCurve end along (42.25, 16.0, 120) -> (42.25, 16.0, 300)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              42.25, 
+              16.0, 
+              120.0
+            ], 
+            [
+              42.25, 
+              16.0, 
+              184.99999999999997
+            ]
+          ]
+        ], 
+        "target_mm": 185.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "outlet_height": {
+        "measured_mm": 213.0, 
+        "method": "Solid.IntersectWithCurve start along (0, -152.0, 150) -> (0, -152.0, 260)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -152.0, 
+              214.51869768868198
+            ], 
+            [
+              0.0, 
+              -152.0, 
+              260.0
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              -152.0, 
+              213.0
+            ], 
+            [
+              0.0, 
+              -152.0, 
+              214.51869768868204
+            ]
+          ]
+        ], 
+        "target_mm": 213.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "outlet_leg_axis_at_220": {
+        "measured_mm": -150.89130891772825, 
+        "method": "Solid.IntersectWithCurve mid along (0, -250, 220) -> (0, 50, 220)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -163.54712299007829, 
+              220.0
+            ], 
+            [
+              0.0, 
+              -138.23549484537821, 
+              220.0
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              -12.5, 
+              220.0
+            ], 
+            [
+              0.0, 
+              12.5, 
+              220.0
+            ]
+          ]
+        ], 
+        "target_mm": -150.89130891772825, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "overall_height": {
+        "measured_mm": 305.00000000000017, 
+        "method": "Solid.IntersectWithCurve end along (0, -113.78601643029535, 200) -> (0, -113.78601643029535, 400)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -113.78601643029533, 
+              280.00000000000023
+            ], 
+            [
+              0.0, 
+              -113.78601643029533, 
+              305.00000000000017
+            ]
+          ]
+        ], 
+        "target_mm": 305.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "riser_diameter": {
+        "measured_mm": 25.0, 
+        "method": "Solid.IntersectWithCurve span along (-50, 0, 140) -> (50, 0, 140)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              -12.5, 
+              0.0, 
+              140.0
+            ], 
+            [
+              12.5, 
+              0.0, 
+              140.0
+            ]
+          ]
+        ], 
+        "target_mm": 25.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "run_vertical_section": {
+        "measured_mm": 25.834208006470192, 
+        "method": "Solid.IntersectWithCurve span along (0, -75, 200) -> (0, -75, 320)", 
+        "pass": true, 
+        "provenance": "DRAWING", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -75.0, 
+              270.48094506613188
+            ], 
+            [
+              0.0, 
+              -75.0, 
+              296.31515307260207
+            ]
+          ]
+        ], 
+        "target_mm": 25.834208006470224, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "shank_bottom": {
+        "measured_mm": -78.0, 
+        "method": "Solid.IntersectWithCurve start along (0, 0, -150) -> (0, 0, 50)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              6.0000000000000062
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              0.0, 
+              0.99999999999999267
+            ], 
+            [
+              0.0, 
+              0.0, 
+              50.000000000000021
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              0.0, 
+              -78.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              -0.50000000000000477
+            ]
+          ]
+        ], 
+        "target_mm": -78.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "shank_diameter": {
+        "measured_mm": 34.0, 
+        "method": "Solid.IntersectWithCurve span along (-60, 0, -40) -> (60, 0, -40)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              -17.0, 
+              0.0, 
+              -40.0
+            ], 
+            [
+              16.999999999999993, 
+              0.0, 
+              -40.0
+            ]
+          ]
+        ], 
+        "target_mm": 34.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "shank_fits_hole": {
+        "measured_mm": 34.0, 
+        "method": "Solid.IntersectWithCurve span along (-60, 0, -40) -> (60, 0, -40)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              -17.0, 
+              0.0, 
+              -40.0
+            ], 
+            [
+              16.999999999999993, 
+              0.0, 
+              -40.0
+            ]
+          ]
+        ], 
+        "target_mm": 34.0, 
+        "tol_mm": 0.63500000000000001
+      }
+    }, 
+    "reopened": true, 
+    "rfa_bytes": 491520, 
+    "rfa_mtime_utc": "2026-10-23T05:40:21Z", 
+    "saved_dimension_parameters_mm": {
+      "Base Length": 53.999993600000003, 
+      "Base Width": 45.000011600000008, 
+      "Max Deck Thickness": 60.000007000000004, 
+      "Mounting Hole Diameter": 38.000000200000002, 
+      "Overall Height": 304.99999960000002, 
+      "Spout Outlet Height": 213.00000580000005, 
+      "Spout Projection": 165.00000020000002, 
+      "Spout Reach": 152.00000080000001
+    }, 
+    "shank_parameter": {
+      "default": 1, 
+      "instance": true, 
+      "present": true
+    }, 
+    "type_name": "72869801 - Steel Optic", 
+    "warnings": []
+  }, 
+  "family_warnings": [], 
+  "finished_utc": "2026-10-23T05:40:31.571000Z", 
+  "gates": {
+    "actual_face_host": true, 
+    "bounds_gates": true, 
+    "family_rays": true, 
+    "hosted_rays": true, 
+    "materials_reach_faces": true, 
+    "orientation_normal_dot_1": true, 
+    "parts_bound": true, 
+    "reopened_category_workplane": true, 
+    "saved_parameters": true, 
+    "shank_visibility_parameter": true, 
+    "views_exported": true, 
+    "zero_warnings": true
+  }, 
+  "group_bindings": [
+    {
+      "element_ids": [
+        "3231"
+      ], 
+      "expected_material_parameter": "Faucet Finish", 
+      "expected_subcategory": "Faucet Body", 
+      "group": "flange", 
+      "material_key": "finish", 
+      "parts": [
+        "flange_plate", 
+        "flange_chamfer"
+      ]
+    }, 
+    {
+      "element_ids": [
+        "3232"
+      ], 
+      "expected_material_parameter": "Faucet Finish", 
+      "expected_subcategory": "Faucet Body", 
+      "group": "body", 
+      "material_key": "finish", 
+      "parts": [
+        "riser_fixed", 
+        "lower_body"
+      ]
+    }, 
+    {
+      "element_ids": [
+        "3233"
+      ], 
+      "expected_material_parameter": "Faucet Finish", 
+      "expected_subcategory": "Faucet Body", 
+      "group": "spout", 
+      "material_key": "finish", 
+      "parts": [
+        "spout_tube", 
+        "spout_rim"
+      ]
+    }, 
+    {
+      "element_ids": [
+        "3234"
+      ], 
+      "expected_material_parameter": "Aerator Finish", 
+      "expected_subcategory": "Aerator", 
+      "group": "aerator", 
+      "material_key": "aerator", 
+      "parts": [
+        "aerator_insert"
+      ]
+    }, 
+    {
+      "element_ids": [
+        "3235"
+      ], 
+      "expected_material_parameter": "Faucet Finish", 
+      "expected_subcategory": "Faucet Body", 
+      "group": "hub", 
+      "material_key": "finish", 
+      "parts": [
+        "valve_hub"
+      ]
+    }, 
+    {
+      "element_ids": [
+        "3236"
+      ], 
+      "expected_material_parameter": "Faucet Finish", 
+      "expected_subcategory": "Faucet Body", 
+      "group": "lever", 
+      "material_key": "finish", 
+      "parts": [
+        "lever_bar"
+      ]
+    }, 
+    {
+      "element_ids": [
+        "3237"
+      ], 
+      "expected_material_parameter": "Mounting Hardware Finish", 
+      "expected_subcategory": "Mounting Hardware", 
+      "group": "shank", 
+      "material_key": "hardware", 
+      "parts": [
+        "mounting_shank"
+      ]
+    }
+  ], 
+  "hosted": {
+    "basis_z": [
+      0.0, 
+      0.0, 
+      1.0
+    ], 
+    "face_normal": [
+      0.0, 
+      0.0, 
+      1.0
+    ], 
+    "host_face_z_mm": 914.40000000000009, 
+    "host_id": "3686", 
+    "host_kind": "floor top face at 36.0 in (disposable countertop stand-in)", 
+    "host_type": "Floor 1", 
+    "hostface_present": true, 
+    "images": [
+      "TalisN_Hosted - 3D View - Hosted On Counter.png"
+    ], 
+    "instance_host_id": "3686", 
+    "instance_origin_z_mm": 914.40000000000009, 
+    "isolated_images": [
+      "TalisN_Isolated - 3D View - Isolated Front.png", 
+      "TalisN_Isolated - 3D View - Isolated Photo Oblique Realistic.png", 
+      "TalisN_Isolated - 3D View - Isolated Photo Oblique.png", 
+      "TalisN_Isolated - 3D View - Isolated Rear Oblique.png", 
+      "TalisN_Isolated - 3D View - Isolated Side.png", 
+      "TalisN_Isolated - 3D View - Isolated Top.png"
+    ], 
+    "material_substitution": {
+      "Aerator Finish": {
+        "faces_carrying_substitute": 4, 
+        "faces_inspected": 72, 
+        "restored": true, 
+        "solids_fully_carrying_substitute": 1, 
+        "writable": true
+      }, 
+      "Faucet Finish": {
+        "faces_carrying_substitute": 62, 
+        "faces_inspected": 72, 
+        "restored": true, 
+        "solids_fully_carrying_substitute": 5, 
+        "writable": true
+      }, 
+      "Mounting Hardware Finish": {
+        "faces_carrying_substitute": 6, 
+        "faces_inspected": 72, 
+        "restored": true, 
+        "solids_fully_carrying_substitute": 1, 
+        "writable": true
+      }
+    }, 
+    "normal_dot": 1.0, 
+    "rays": {
+      "flange_length": {
+        "measured_mm": 54.0, 
+        "method": "Solid.IntersectWithCurve span along (0, -60, 2) -> (0, 60, 2)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -12.500000000000005, 
+              1.9999999999999514
+            ], 
+            [
+              0.0, 
+              12.499999999999996, 
+              1.9999999999999514
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              12.499999999999996, 
+              1.9999999999999514
+            ], 
+            [
+              0.0, 
+              25.286567164179111, 
+              1.9999999999999514
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              -22.400000000000002, 
+              1.9999999999999514
+            ], 
+            [
+              0.0, 
+              31.600000000000001, 
+              1.9999999999999514
+            ]
+          ]
+        ], 
+        "target_mm": 54.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "hub_handle_end": {
+        "measured_mm": 63.0, 
+        "method": "Solid.IntersectWithCurve end along (-80, 16.0, 89.0) -> (100, 16.0, 89.0)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              -19.0, 
+              16.0, 
+              89.000000000000071
+            ], 
+            [
+              63.000000000000007, 
+              16.0, 
+              89.000000000000071
+            ]
+          ]
+        ], 
+        "target_mm": 63.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "lever_top": {
+        "measured_mm": 184.99999999999991, 
+        "method": "Solid.IntersectWithCurve end along (42.25, 16.0, 120) -> (42.25, 16.0, 300)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              42.25, 
+              16.0, 
+              120.00000000000006
+            ], 
+            [
+              42.25, 
+              16.0, 
+              184.99999999999991
+            ]
+          ]
+        ], 
+        "target_mm": 185.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "outlet_height": {
+        "measured_mm": 213.00000000000003, 
+        "method": "Solid.IntersectWithCurve start along (0, -152.0, 150) -> (0, -152.0, 260)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -152.0, 
+              213.00000000000003
+            ], 
+            [
+              0.0, 
+              -152.0, 
+              214.51869768868195
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              -152.0, 
+              214.51869768868195
+            ], 
+            [
+              0.0, 
+              -152.0, 
+              260.00000000000006
+            ]
+          ]
+        ], 
+        "target_mm": 213.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "outlet_leg_axis_at_220": {
+        "measured_mm": -150.89130891772828, 
+        "method": "Solid.IntersectWithCurve mid along (0, -250, 220) -> (0, 50, 220)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -163.54712299007835, 
+              220.00000000000006
+            ], 
+            [
+              0.0, 
+              -138.23549484537824, 
+              220.00000000000006
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              -12.500000000000005, 
+              220.00000000000006
+            ], 
+            [
+              0.0, 
+              12.499999999999996, 
+              220.00000000000006
+            ]
+          ]
+        ], 
+        "target_mm": -150.89130891772825, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "overall_height": {
+        "measured_mm": 305.00000000000023, 
+        "method": "Solid.IntersectWithCurve end along (0, -113.78601643029535, 200) -> (0, -113.78601643029535, 400)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              -113.78601643029533, 
+              280.00000000000040
+            ], 
+            [
+              0.0, 
+              -113.78601643029533, 
+              305.00000000000023
+            ]
+          ]
+        ], 
+        "target_mm": 305.0, 
+        "tol_mm": 0.63500000000000001
+      }, 
+      "shank_bottom": {
+        "measured_mm": -78.0, 
+        "method": "Solid.IntersectWithCurve start along (0, 0, -150) -> (0, 0, 50)", 
+        "pass": true, 
+        "provenance": "PUBLISHED", 
+        "segments_mm": [
+          [
+            [
+              0.0, 
+              0.0, 
+              -78.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              -0.50000000000002165
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              0.0, 
+              1.0000000000000433
+            ], 
+            [
+              0.0, 
+              0.0, 
+              50.0
+            ]
+          ], 
+          [
+            [
+              0.0, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              5.9999999999999893
+            ]
+          ]
+        ], 
+        "target_mm": -78.0, 
+        "tol_mm": 0.63500000000000001
+      }
+    }, 
+    "shank_toggle": {
+      "found": true, 
+      "min_z_off_mm": 0.0, 
+      "min_z_on_mm": -78.000035476684573
+    }, 
+    "warnings": []
+  }, 
+  "isolated_host_hidden": {
+    "Isolated Front": {
+      "hidden": [
+        "3686"
+      ], 
+      "requested": [
+        "3686"
+      ]
+    }, 
+    "Isolated Photo Oblique": {
+      "hidden": [
+        "3686"
+      ], 
+      "requested": [
+        "3686"
+      ]
+    }, 
+    "Isolated Photo Oblique Realistic": {
+      "hidden": [
+        "3686"
+      ], 
+      "requested": [
+        "3686"
+      ]
+    }, 
+    "Isolated Rear Oblique": {
+      "hidden": [
+        "3686"
+      ], 
+      "requested": [
+        "3686"
+      ]
+    }, 
+    "Isolated Side": {
+      "hidden": [
+        "3686"
+      ], 
+      "requested": [
+        "3686"
+      ]
+    }, 
+    "Isolated Top": {
+      "hidden": [
+        "3686"
+      ], 
+      "requested": [
+        "3686"
+      ]
+    }
+  }, 
+  "materials": {
+    "Aerator Finish": {
+      "bitmaps": "none", 
+      "glossiness": 0.25, 
+      "material": "Talis N Aerator Finish", 
+      "reflectivity_0": 0.040000000000000001, 
+      "reflectivity_90": 0.20000000000000001, 
+      "rgb": [
+        62, 
+        62, 
+        64
+      ], 
+      "self_illum_luminance": 0.0, 
+      "source": "dark aerator insert, INFERRED (render shows a dark outlet face)"
+    }, 
+    "Faucet Finish": {
+      "bitmaps": "none", 
+      "glossiness": 0.55000000000000004, 
+      "material": "Talis N Faucet Finish", 
+      "reflectivity_0": 0.29999999999999999, 
+      "reflectivity_90": 0.69999999999999996, 
+      "rgb": [
+        150, 
+        145, 
+        141
+      ], 
+      "self_illum_luminance": 0.0, 
+      "source": "Steel Optic (brushed stainless look), mean of p40 samples on render hpr10094"
+    }, 
+    "Mounting Hardware Finish": {
+      "bitmaps": "none", 
+      "glossiness": 0.29999999999999999, 
+      "material": "Talis N Mounting Hardware Finish", 
+      "reflectivity_0": 0.10000000000000001, 
+      "reflectivity_90": 0.29999999999999999, 
+      "rgb": [
+        140, 
+        140, 
+        138
+      ], 
+      "self_illum_luminance": 0.0, 
+      "source": "below-deck threaded shank, not visible in the render (INFERRED)"
+    }
+  }, 
+  "not_applicable_gates": {
+    "cct": "not a light fixture", 
+    "flex": "fixed-size product; dimension parameters record the geometry", 
+    "glow": "not a light fixture"
+  }, 
+  "product": "hansgrohe Talis N bar faucet U-style 1.5 GPM, model 72869801, finish Steel Optic", 
+  "profile_problems": [], 
+  "repo_root": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\talis-n-faucet-rfa-67398d", 
+  "repo_root_source": "TALIS_REPO_ROOT", 
+  "revit_build": "25.4.50.35", 
+  "revit_version": "2025", 
+  "rfa_name": "Hansgrohe_Talis_N_Bar_Faucet_72869801_Steel_Optic_R2025.rfa", 
+  "rfa_path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\talis-n-faucet-rfa-67398d\\output\\talis_n_72869801\\Hansgrohe_Talis_N_Bar_Faucet_72869801_Steel_Optic_R2025.rfa", 
+  "run_dir": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\talis-n-faucet-rfa-67398d\\output\\talis_n_72869801", 
+  "script": "build_talis.py", 
+  "short_curve_tolerance_in": 0.030723174687499997, 
+  "stage": "complete", 
+  "started_utc": "2026-10-23T05:40:10.541000Z", 
+  "technical_pass": true, 
+  "template": "C:\\ProgramData\\Autodesk\\RVT 2025\\Family Templates\\English-Imperial\\Generic Model face based.rft", 
+  "unions": {
+    "body": "unioned 2 parts", 
+    "flange": "unioned 2 parts", 
+    "spout": "unioned 2 parts"
+  }, 
+  "units": "measurements in mm in the family frame; host face at z = 0", 
+  "visual_verdict": "PENDING REVIEWER"
+}
