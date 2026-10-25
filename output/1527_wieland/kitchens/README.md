@@ -73,6 +73,30 @@ The stove-wall tall fronts carry veneer DirectShape panels, which hid the seams 
 pieces: 401B 18190261-18190271 (7 left + 4 right), 401A 18190303-18190313; the single panels 18186801-18186804
 were deleted. Checks: `evidence/*_panels*`.
 
+### Islands rebuilt to the triplex reference (2026-10-25, later session)
+All four island shells (in-place Countertop pieces, Gola and faucet) were deleted and rebuilt by
+`scripts/build_island.py` from `scripts/islands.json` as DirectShape parts grouped as `CLAUDE Island <unit>`
+(101B 18208044, 101A 18208113, 401B 18208182, 401A 18208257). Each island, to the reference render:
+- Body 33.7 in + 2.3 in stone counter (Countertop material) = 36 in; 1 in front overhang, 12 in seating overhang
+  on the stool side over five full-height veneer panels with 3/32 in reveals; stone waterfall down the high-u end,
+  16 in fluted veneer block at the other end (1/2 in ribs on 1 in pitch, three faces).
+- Front run, cabinets 24 in deep in 3/4 in veneer with a 1 1/4 in Gola grip band under the counter (Richelieu Gola L
+  along the run and between drawer fronts), black 4 1/2 in toe, 3 in recess. Triplex: 26.45 in drawer stack (Blum
+  LEGRABOX M + F, 500 mm, 1/2 in sides, runners), 33 in sink base (two doors, CLIP top BLUMOTION hinges, ISE 80019
+  disposal + Kohler K-77685 filter inside), 24 in Miele G 5051 SCVi panel. Duplex: 34.92 in stack (M + K + C),
+  24 in dishwasher, 33 in sink base. The run remainder is folded into the drawer stack instead of a narrow door.
+- Counter-hosted: Blanco Inteos 443306 (recessed 2.3 in so the rim sits in the stone), Talis N faucet, Hansgrohe
+  04117 dispenser, Brizo air switch. Ids per unit in `logs/island_<unit>_apply.txt`; `--rebuild` deletes them.
+- Rejected once (2026-10-25, user screenshot from the cooking side) and rebuilt: sink now runs along the cabinet as an
+  undermount hosted on the cabinet top-rail plane, both spouts reach over the bowl, Gola L profiles sit behind the
+  front plane in grip-high gaps (drawer fronts scaled to fit), dishwasher body behind the toe plane, disposal hung
+  at the drain on a hidden mount block, filter on the cabinet bottom; old Kohler sinks and seam strips swept out
+  of the duplex islands. Every placed family is measured by `scripts/probe_island_fit.py`; eye-level cameras from
+  the cooking aisle come from `scripts/export_island_cam.py` (`evidence/*_front_eye_v5|v6*`, `*_sink_top_v5*`).
+- Deviations: the dispenser family is the brushed black chrome 04117340 (schedule: steel optic), the air switch is
+  the BL family (schedule: SS); Gola C double channels are not used (every gap gets an L); the fixtures and Gola
+  are not inside the group (Group has no AddMembers). Checks: `evidence/*ISLAND_101B_front_v4*`, `*_island_cam_v4*`.
+
 ## Checks done
 - `scripts/collect.py` after the mirrors: every 101B/401B fit-out element has a same-family twin at the mirrored
   position in 101A/401A; the only unmatched target elements are the ones deliberately kept (a ceiling slab
@@ -82,9 +106,8 @@ were deleted. Checks: `evidence/*_panels*`.
   cameras mirrored into the south units, beside `CHECKCAM_101B_source` / `CHECKCAM_401B_source`.
 
 ## Not done / for your decision
-- **Blanco sink**: no Blanco family exists on this machine (443306 Inteos was NEEDS_USER in the 2026-10-02 delivery and
-  was never packaged; the Precis 21 in. on sheet ID1.0 was never built). Island sinks stay Roca ROMA 700 (1st floor)
-  and Kohler Decree (4th floor).
+- **Blanco sink**: superseded by the island rebuild above; the Blanco 443306 family from the docs branch is loaded and
+  placed in all four islands. The Precis 21 in. wet-bar sink (P7) is still not built.
 - **Duplicates in the guide kitchen 101B, not copied**: a second Talis Select M54 (18072441) on top of 18058325; eight
   extra fridge DWG instances (16506359-16506366) at the same origin as 16506358. The second island shell Countertop104
   (18058221) *was* copied because the island Gola and faucet are hosted on it. Say the word and I delete the
