@@ -1,0 +1,55 @@
+{
+  "101": {
+    "label": "Kitchen 101B -> 101A mirror (Claude 2026-10-24)",
+    "plane_x": -532.7004,
+    "copy_ids": [
+      12288086, 16038617, 16038629, 17370662, 17378818, 18058221, 18072362,
+      16038717, 17349323,
+      12725459, 17451539, 18058230, 18058325,
+      17239797,
+      17245117, 17262249, 17263560, 17299845, 17323082, 17323155, 17325200, 17407506, 17408160, 17448658, 18058440, 18058442, 18086236,
+      18058318, 18058327, 18058328,
+      15295894,
+      16506358
+    ],
+    "skipped_source": {
+      "18072441": "second Talis Select M54 on top of 18058325 (duplicate in the guide kitchen, not copied)",
+      "16506359-16506366": "eight further 22688053USA_3D.dwg instances at the same origin as 16506358 (duplicates in the guide kitchen, not copied)",
+      "lights 17164549-54, 17208074/5, 17209524": "already mirrored in 101A inside model group 1ST LIGHT PLAN",
+      "18065522, 15785688": "bed and disconnect switch on the floor above, caught by the z envelope"
+    },
+    "delete_ids": [
+      15950373, 15950349, 15950498, 15950361,
+      15950666, 16506606, 15950693,
+      15950487, 15950601, 15950743, 15950512, 15950742,
+      16040271
+    ],
+    "kept_target": {
+      "18041035": "Generic Models 7, 9 ft slab at z 17.5 (ceiling detail), left alone",
+      "lights": "17183595-600, 17207967/75, 17227712 left alone"
+    }
+  },
+  "401": {
+    "label": "Kitchen 401B -> 401A mirror (Claude 2026-10-24)",
+    "plane_x": -532.7004,
+    "copy_ids": [
+      15414236, 15414248, 15414256, 18175505,
+      15414251, 15414648, 15414727, 15415173, 15415355,
+      18155775, 18155777, 18175504, 18175507, 18175510, 18175512,
+      15414257, 16021848, 16021849, 16021850, 16021852,
+      15484744
+    ],
+    "skipped_source": {
+      "lights": "cans, Trinity pendants and Purist sconce already mirrored in 401A"
+    },
+    "delete_ids": [
+      14402108, 14402120, 14402130,
+      14402125, 14402332, 14402334, 14402122, 14402353, 14402123,
+      14402131, 14402093, 14402094, 14402095, 14402097,
+      14402180
+    ],
+    "kept_target": {
+      "16794223": "Casework 3, 4 in post at z 50.6, left alone"
+    }
+  }
+}

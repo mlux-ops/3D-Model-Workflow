@@ -1,0 +1,11 @@
+HTTP 500 in 177.0s
+{
+  "log": [
+    "mirror commit status: Committed, produced 32 elements",
+    "rolled back after error"
+  ],
+  "ok": false,
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\pyRevit Extensions\\KitchenTools.extension\\startup.py\", line 68, in run_script\n    exec(code, scope)\n  File \"E:/Claude/3D-Model-Workflow/.claude/worktrees/native-revit-workflow-8fafd0/output/1527_wieland/kitchens/scripts/mirror_kitchen.py\", line 50, in <module>\n    doc.Regenerate()\nException: Modification of the document is forbidden.  Typically, this is because there is no open transaction;  consult documentation for Document.IsModified for other possible causes.\n",
+  "result": {}
+}
+
