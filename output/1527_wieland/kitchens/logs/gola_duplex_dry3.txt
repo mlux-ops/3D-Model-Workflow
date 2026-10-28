@@ -1,0 +1,185 @@
+HTTP 200 in 2.3s
+{
+  "log": [],
+  "ok": true,
+  "result": {
+    "report": [
+      {
+        "source": 17407506,
+        "unit": "401B",
+        "placed": 18211614,
+        "want": [
+          [
+            -551.534,
+            177.877,
+            40.746
+          ],
+          [
+            -551.281,
+            181.356,
+            40.933
+          ]
+        ],
+        "tries": [
+          {
+            "host": "Countertop",
+            "got": [
+              [
+                -551.555,
+                177.877,
+                40.746
+              ],
+              [
+                -551.302,
+                181.356,
+                40.933
+              ]
+            ],
+            "dx": 0.021,
+            "dir": [
+              0.0,
+              3.479,
+              -0.0
+            ],
+            "dz": 0.0,
+            "facing": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "want_facing": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "face_ok": true
+          }
+        ]
+      },
+      {
+        "source": 17408160,
+        "unit": "401B",
+        "placed": 18211616,
+        "want": [
+          [
+            -551.534,
+            177.877,
+            44.916
+          ],
+          [
+            -551.281,
+            181.356,
+            45.103
+          ]
+        ],
+        "tries": [
+          {
+            "host": "Countertop",
+            "got": [
+              [
+                -551.555,
+                177.877,
+                44.916
+              ],
+              [
+                -551.302,
+                181.356,
+                45.103
+              ]
+            ],
+            "dx": 0.021,
+            "dir": [
+              -0.0,
+              -3.479,
+              0.0
+            ],
+            "dz": 0.0,
+            "facing": [
+              0.0,
+              -0.0,
+              -1.0
+            ],
+            "want_facing": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "face_ok": true
+          }
+        ]
+      },
+      {
+        "source": 17407506,
+        "unit": "401A",
+        "placed": null,
+        "want": [
+          [
+            -514.12,
+            177.877,
+            40.746
+          ],
+          [
+            -513.867,
+            181.356,
+            40.933
+          ]
+        ],
+        "tries": [
+          {
+            "dir": [
+              0.0,
+              3.479,
+              -0.0
+            ],
+            "error": "Failed to create family instance on face."
+          },
+          {
+            "dir": [
+              0.0,
+              -3.479,
+              0.0
+            ],
+            "error": "Failed to create family instance on face."
+          }
+        ]
+      },
+      {
+        "source": 17408160,
+        "unit": "401A",
+        "placed": null,
+        "want": [
+          [
+            -514.12,
+            177.877,
+            44.916
+          ],
+          [
+            -513.867,
+            181.356,
+            45.103
+          ]
+        ],
+        "tries": [
+          {
+            "dir": [
+              0.0,
+              -3.479,
+              0.0
+            ],
+            "error": "Failed to create family instance on face."
+          },
+          {
+            "dir": [
+              -0.0,
+              3.479,
+              0.0
+            ],
+            "error": "Failed to create family instance on face."
+          }
+        ]
+      }
+    ],
+    "failures": [],
+    "status": "DRY RUN - rolled back"
+  }
+}

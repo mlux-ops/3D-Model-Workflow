@@ -16,6 +16,10 @@ User instruction, recorded 2026-09-11: **Every time there is an error, log it in
 
 Existing discipline-specific conventions remain in [WORKFLOW.md](WORKFLOW.md).
 
+## Live edits of an open Revit model
+
+Workflow improvement, recorded 2026-10-25 (after the user rejected the island delivery and said to learn from it): **Before reporting a live-model build as done, measure every placed element numerically and look at it from where the user will look.** Follow the skill `.claude/skills/revit-live-edit/SKILL.md` (pyRevit route pipeline, never Sync, dry run first, measure, sweep for leftovers, measured API facts) and the 1527 Wieland entries in [PROJECT_MEMORY.md](PROJECT_MEMORY.md). Standalone RFA kits use `.claude/skills/rfa-family/SKILL.md`.
+
 ## Material deliverables
 
 User instruction, recorded 2026-09-18: An `.adsklib` with its required companion textures and setup notes is sufficient for material delivery. Individual Revit projects (`.rvt`) are not required when the library is provided; do not produce them by default. Temporary projects may be used for creation or validation. Deliver an RVT only when specifically requested or needed because no ADSKLIB is provided.

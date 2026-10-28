@@ -1,0 +1,7 @@
+HTTP 500 in 2.1s
+{
+  "log": [],
+  "ok": false,
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\pyRevit Extensions\\KitchenTools.extension\\startup.py\", line 68, in run_script\n    exec(code, scope)\n  File \"E:/Claude/3D-Model-Workflow/.claude/worktrees/native-revit-workflow-8fafd0/output/1527_wieland/kitchens/scripts/copy_translate.py\", line 48, in <module>\n    copied = list(DB.ElementTransformUtils.CopyElements(doc, ids, DB.XYZ(tr[0], tr[1], tr[2])))\nException: Copying one or more elements failed.\n",
+  "result": {}
+}

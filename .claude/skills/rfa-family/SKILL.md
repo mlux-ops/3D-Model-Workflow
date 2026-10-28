@@ -127,6 +127,15 @@ block stayed visible in family-document exports on the Miele build even after th
 call. The verifier re-derives all of it from the JSON and the files on disk, and checks
 the export pixels (border mostly background) rather than trusting a recorded "hidden" flag.
 
+Placement gate, learned from the 1527 Wieland islands (2026-10-25): in the project, a
+point-placed instance must respond to `ElementTransformUtils.MoveElement` and to its
+host-offset parameter, and its placement axes are recorded (which family axis is length, spout
+direction, front). The ISE 80019 disposal and Kohler K-77685-NA filter families ignored both
+and landed at world z 0 (80 in below the floor); the Blanco 443306 sink's length was its X axis,
+the Talis N spout its -Y. Put the axes and the move/offset result in `validation.json` and the
+README so a project builder does not have to rediscover them. See
+`.claude/skills/revit-live-edit/SKILL.md`.
+
 Visual gate, done by the user or the reviewer they name: front, side and oblique against
 the source, proportions not absolute size, each side counted separately for asymmetric
 fixtures, grazing light for relief. Give them side-by-side comparison sheets (source photo

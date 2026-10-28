@@ -170,3 +170,14 @@ Created output/focus/DCW_Focus_X3_Black_Adjustable_R2025.rfa. Cord Length instan
 - In a two-view drawing of a 3-fold fixture, the elevation shows two of the three globes superimposed: check the offset ratio (here 0.50 = cos 60) before reading a "two-globe" elevation literally. Renders viewed opposite one globe show the far globe lower and partly hidden when the camera is below the fixture.
 - Ceiling face-based Lighting Fixtures family with editable Metal, Glass and Lamp finishes; socket sleeves and candle lamps are inferred and hidden by opal, kept so a clear-glass swap reads correctly. Fixed geometry; no light source or MEP data.
 - Built by a native kit (`output/cassia/run_cassia.ps1`); constants shared by builder, offline dry-run and verifier in `source/cassia_geometry.py`. Native build, visual review and Drive delivery were pending at the time of writing; see `output/cassia/README.md` and PROJECT_MEMORY.md.
+
+## Live edits of an open Revit model - 1527 N Wieland kitchens, 2026-10-24 to 2026-10-26
+
+Rules only; history, ids and causes are in `PROJECT_MEMORY.md` and `output/1527_wieland/kitchens/README.md`;
+the working procedure is `.claude/skills/revit-live-edit/SKILL.md`.
+
+- Edit the owner's open cloud model through the KitchenTools pyRevit route (`output/1527_wieland/kitchens/scripts/tools/run_in_revit.py`); never Sync with Central, never save. Dry run (rolled back) first, read `Transaction.Commit()` status, delete warnings in a failures preprocessor.
+- Measure every placed element in the object's own frame (`probe_island_fit.py`, `probe_box_hits.py`) and export an eye-level camera from where the user will stand before reporting. An anomaly in a check image is a defect until measured. Sweep a rebuilt volume for leftovers.
+- Placement facts that were wrong when assumed: family axes (sink length is X, faucet spout -Y, dispenser spout +X), point-placed families locked to world z 0 (host them on a face), curve-based Gola ignores curve Z, face-hosted copies do not survive `MirrorElements`, DirectShape colour only by painting faces.
+- Use editable Casework families (`kitchens/families/claude_casework/`, `fam_lib.py`) instead of DirectShapes where the owner will edit; DirectShapes cannot be edited.
+- Sheets for a vendor RFQ: one scale per view type, Fine detail, far clip at the wall, face-referenced dimensions (symbol geometry plus instance transform for in-place families), leader callouts checked at 2400 px, titles reset after moving viewports, legends as drafting views.
