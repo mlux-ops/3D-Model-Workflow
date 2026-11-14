@@ -1,0 +1,230 @@
+{
+ "maps": {
+  "TouchNavy_Flat": {
+   "color_mode": [
+    [
+     3936,
+     4832,
+     3
+    ],
+    "uint8"
+   ],
+   "bump_header": {
+    "w": 4832,
+    "h": 3936,
+    "depth": 16,
+    "ctype": 0
+   },
+   "normal_header": {
+    "w": 4832,
+    "h": 3936,
+    "depth": 16,
+    "ctype": 2
+   },
+   "normal_length_minmax": [
+    0.999976759029988,
+    1.0000242094776037
+   ],
+   "corr_red_vs_minus_dhdx": 0.9698376478960309,
+   "corr_green_vs_plus_dhdrow": 0.9735475736594559,
+   "seam": {
+    "color": {
+     "wrap_x": 0.004576491843349806,
+     "inner_x_min_max": [
+      0.004627304851479888,
+      0.004778415431213135
+     ],
+     "wrap_y": 0.004725576764922304,
+     "inner_y_min_max": [
+      0.004541076916417781,
+      0.004813768774618014
+     ],
+     "pass": true
+    },
+    "bump": {
+     "wrap_x": 0.011451771876382072,
+     "inner_x_min_max": [
+      0.011513563936852461,
+      0.011681529481236673
+     ],
+     "wrap_y": 0.011332122716894114,
+     "inner_y_min_max": [
+      0.011358033369762986,
+      0.011714371952300903
+     ],
+     "pass": true
+    },
+    "normal_r": {
+     "wrap_x": 0.06238861224158133,
+     "inner_x_min_max": [
+      0.06252811443770194,
+      0.0640821698329137
+     ],
+     "wrap_y": 0.0579736978925876,
+     "inner_y_min_max": [
+      0.057502398748558094,
+      0.05989712412911153
+     ],
+     "pass": true
+    },
+    "normal_g": {
+     "wrap_x": 0.058634559451568424,
+     "inner_x_min_max": [
+      0.058508098756885944,
+      0.060205060164586544
+     ],
+     "wrap_y": 0.06364476769654959,
+     "inner_y_min_max": [
+      0.06234482661052154,
+      0.06435231641552439
+     ],
+     "pass": true
+    }
+   },
+   "joint_row_mean_vs_face": [
+    0.051777971578724345,
+    0.707824551374651
+   ]
+  },
+  "TouchNavy_Textured": {
+   "color_mode": [
+    [
+     3936,
+     4832,
+     3
+    ],
+    "uint8"
+   ],
+   "bump_header": {
+    "w": 4832,
+    "h": 3936,
+    "depth": 16,
+    "ctype": 0
+   },
+   "normal_header": {
+    "w": 4832,
+    "h": 3936,
+    "depth": 16,
+    "ctype": 2
+   },
+   "normal_length_minmax": [
+    0.9999763287357342,
+    1.0000235305389333
+   ],
+   "corr_red_vs_minus_dhdx": 0.9815039821802823,
+   "corr_green_vs_plus_dhdrow": 0.9556608379916175,
+   "seam": {
+    "color": {
+     "wrap_x": 0.004826239438864976,
+     "inner_x_min_max": [
+      0.004526010946383974,
+      0.004841516552420425
+     ],
+     "wrap_y": 0.004650370081807557,
+     "inner_y_min_max": [
+      0.004469657620222482,
+      0.004741537895511405
+     ],
+     "pass": true
+    },
+    "bump": {
+     "wrap_x": 0.012152256350327295,
+     "inner_x_min_max": [
+      0.011994440226503431,
+      0.01217486187793899
+     ],
+     "wrap_y": 0.012237340822380436,
+     "inner_y_min_max": [
+      0.011998804920478768,
+      0.012267647286193062
+     ],
+     "pass": true
+    },
+    "normal_r": {
+     "wrap_x": 0.06311189608233918,
+     "inner_x_min_max": [
+      0.062101497617173464,
+      0.06299264620593104
+     ],
+     "wrap_y": 0.0593410477289068,
+     "inner_y_min_max": [
+      0.05807382259214403,
+      0.06005328910238046
+     ],
+     "pass": true
+    },
+    "normal_g": {
+     "wrap_x": 0.058992766541306974,
+     "inner_x_min_max": [
+      0.05769730039369517,
+      0.058877106566899956
+     ],
+     "wrap_y": 0.06315443898589147,
+     "inner_y_min_max": [
+      0.06214324457332086,
+      0.06405338863970872
+     ],
+     "pass": true
+    }
+   },
+   "joint_row_mean_vs_face": [
+    0.05625437738980114,
+    0.6995281324321416
+   ]
+  }
+ },
+ "pattern": {
+  "grids": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    82.0
+   ],
+   [
+    90.0,
+    0.0,
+    0.0,
+    0.0,
+    302.0
+   ]
+  ]
+ },
+ "joint_mask_iou_flat_vs_textured": 0.8026679158923004,
+ "sample_size_mm": [
+  1208.0,
+  984.0
+ ],
+ "gates": {
+  "TouchNavy_Flat:color_8bit_rgb": true,
+  "TouchNavy_Flat:bump_16bit_grey": true,
+  "TouchNavy_Flat:normal_16bit_rgb": true,
+  "TouchNavy_Flat:size_whole_modules": true,
+  "TouchNavy_Flat:normal_unit": "True",
+  "TouchNavy_Flat:normal_signs_opengl": true,
+  "TouchNavy_Flat:wrap_color": true,
+  "TouchNavy_Flat:wrap_bump": true,
+  "TouchNavy_Flat:wrap_normal_r": true,
+  "TouchNavy_Flat:wrap_normal_g": true,
+  "TouchNavy_Flat:joints_on_module_lines": "True",
+  "TouchNavy_Textured:color_8bit_rgb": true,
+  "TouchNavy_Textured:bump_16bit_grey": true,
+  "TouchNavy_Textured:normal_16bit_rgb": true,
+  "TouchNavy_Textured:size_whole_modules": true,
+  "TouchNavy_Textured:normal_unit": "True",
+  "TouchNavy_Textured:normal_signs_opengl": true,
+  "TouchNavy_Textured:wrap_color": true,
+  "TouchNavy_Textured:wrap_bump": true,
+  "TouchNavy_Textured:wrap_normal_r": true,
+  "TouchNavy_Textured:wrap_normal_g": true,
+  "TouchNavy_Textured:joints_on_module_lines": "True",
+  "joint_layout_same_module_lines": true,
+  "pat_units_mm": true,
+  "pat_type_model": true,
+  "pat_course_spacing_82mm": true,
+  "pat_stack_302mm": true,
+  "maps_stack_bond_vertical_joints": true
+ },
+ "pass": true
+}
