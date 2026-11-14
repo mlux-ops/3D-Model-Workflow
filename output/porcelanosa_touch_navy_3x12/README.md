@@ -18,11 +18,11 @@ Per the tech sheet, "each box contains flat pieces and pieces with the various t
 | **Flat** | the flat pieces only | rounded edges, glaze waviness, joint |
 | **Textured** | the textured pieces only, a random mix of the four textures on the manufacturer swatch | as Flat, plus the moulded texture |
 
-The four textures are vertical combed lines, a small-square grid, dot dimples and diagonal brushed strokes. In the Textured map each appears on exactly 12 of the 48 pieces, and no two touching pieces share a texture. Sources and measurements are in `SOURCE_SELECTION.md`.
+The four textures are vertical combed lines, a small-square grid, dot dimples and diagonal brushed strokes. In the Textured map each appears on exactly 18 of the 72 pieces. No two touching pieces share a texture. The layout was also searched to avoid the same texture two pieces apart and repeated course sequences (`layout_grid` in `source\build_report.json`). Sources and measurements are in `SOURCE_SELECTION.md`.
 
 **Layout: stack bond, pieces horizontal, continuous joints both ways** (user instruction). The first build used a half running bond and was replaced.
 
-## Maps (`textures\`, all 4832 x 3936 px, 4 px/mm, pixel-registered)
+## Maps (`textures\`, all 7248 x 3936 px, 4 px/mm, pixel-registered)
 
 | file | format | use |
 |---|---|---|
@@ -30,7 +30,9 @@ The four textures are vertical combed lines, a small-square grid, dot dimples an
 | `TouchNavy_Flat_Bump16.png`, `TouchNavy_Textured_Bump16.png` | 16-bit grey | bump / height |
 | `TouchNavy_Flat_Normal16_OpenGL.png`, `TouchNavy_Textured_Normal16_OpenGL.png` | 16-bit RGB | normal map, OpenGL (green = +Y up); invert green for DirectX |
 
-**Revit Sample Size (every map): 1208 mm x 984 mm** = 47.559 in x 38.740 in, about 3'-11 9/16" x 3'-2 3/4". That is 4 pieces x 12 courses of a 302 x 82 mm module. Type the millimetre values; Revit accepts `1208mm` in an imperial project. Repeat on in both directions, offset 0, rotation 0.
+**Revit Sample Size (every map): 1812 mm x 984 mm** = 71.339 in x 38.740 in, about 5'-11 11/32" x 3'-2 3/4". That is 6 pieces x 12 courses of a 302 x 82 mm module. Type the millimetre values; Revit accepts `1812mm` in an imperial project. Repeat on in both directions, offset 0, rotation 0.
+
+The atlas was widened from 4 to 6 pieces across. In stack bond the repeats line up in exact columns, and the 4-across layout fell into alternating rows.
 
 - **Joint 2 mm is assumed**: no source states it. The piece size is from the tech sheet.
 - **Colour:** sRGB (45, 64, 78), the median of the swatch pieces. On top of that there is a ±2.5 % per-piece tone spread (assumed, because the V4 shade is not measurable from a render) and in-piece clouding from the swatch's flat pieces. Glaze is slightly darker in texture recesses and slightly lighter over the rounded edges. Grout is (58, 60, 63), assumed for Antracita.
@@ -39,13 +41,13 @@ The four textures are vertical combed lines, a small-square grid, dot dimples an
 
 | term | value |
 |---|---|
-| texture relief (Textured only) | **0.35 mm** (grid 0.28 mm) |
+| texture relief (Textured only) | **0.45 mm** (grid 0.36 mm); 0.35 mm lost out to glaze glints in the Revit view |
 | grout step (joint floor below glaze face) | 1.20 mm |
 | rounded edge | 0.60 mm drop over 2.5 mm; edge wanders ±0.2 mm (not rectified) |
 | glaze waviness | 0.10 mm RMS, 40-140 mm wavelengths |
 | per-piece bow / tilt | up to about 0.1 mm |
-| clearance, lowest face point above joint floor | Flat 0.25 mm, Textured 0.23 mm (positive) |
-| bump PNG full range | 1.80 mm (Flat), 1.71 mm (Textured); see `source\build_report.json` |
+| clearance, lowest face point above joint floor | Flat 0.27 mm, Textured 0.27 mm (positive) |
+| bump PNG full range | 1.70 mm (both); see `source\build_report.json` |
 
 The texture and joint depths are separate terms, so the texture was deepened without touching the joint. The moulded texture fades out over the rounded edge.
 
@@ -68,7 +70,7 @@ Settings common to all four:
 - Class Ceramic. Shading colour (45, 64, 78).
 - Surface pattern `TouchNavy_80x300_Stack`, grey 125.
 - Manufacturer, model and URL filled in.
-- Texture size 1208 x 984 mm on every image.
+- Texture size 1812 x 984 mm on every image.
 
 The relief slot holds one image, so bump and normal are separate materials. Use the Generic pair by default. Use the PBR pair for physically based rendering.
 
@@ -78,6 +80,12 @@ What Revit showed:
 - Generic bump draws in the Realistic view. Gloss reflections break into broad wavy patches, and the textures read on the textured pieces.
 - PBR normal draws more softly.
 - Revit's Realistic view is not a ray-traced render; no render was run.
+
+## Loading notes
+
+- An ADSKLIB stores **absolute** image paths. This one will point into this worktree's `textures\` folder. If images show as missing after a worktree cleanup or on another machine, open each material's Appearance and repath the images to the package's `textures\` folder. Keep the file names.
+- Use the Generic materials (bump) for the Realistic view and everyday renders, and the PBR Normal materials for physically based renderers. On another renderer, use the `_Normal16_OpenGL` map and invert green if it expects DirectX.
+- To use the `.pat` file on its own: Manage > Additional Settings > Fill Patterns > Model > New > Custom > Import. The verifier parsed and checked the file, and the materials carry an API-created pattern with identical grids. Revit itself has not yet imported this file.
 
 ## Library export: owner step (2-3 minutes)
 
@@ -98,8 +106,8 @@ From this folder, run:
 
 ## Limitations
 
-- The colour and texture sources are a manufacturer render at about 1.8 px/mm. The textures are rebuilt procedurally from measured pitch and angle, not copied, and their depths are estimates. The 3D tile rule was applied: texture 0.35 mm against a 1.2 mm joint.
+- The colour and texture sources are a manufacturer render at about 1.8 px/mm. The textures are rebuilt procedurally from measured pitch and angle, not copied, and their depths are estimates. The 3D tile rule was applied: texture 0.45 mm against a 1.2 mm joint, with 0.27 mm clearance.
 - No Touch brochure PDF was found; the manufacturer images and tech sheet were used instead.
-- The atlas repeats every 1.21 x 0.98 m. Room-scale previews (`source\_PREVIEW_*_room_3x3.jpg`) show no landmark pieces.
+- The atlas repeats every 1.81 x 0.98 m. On review, the stacked room-scale previews (`source\_PREVIEW_*_room_3x3.jpg`, 5.4 x 3.0 m) and the native 8 ft wall exports show no repeating column or landmark piece.
 - The joint width and the per-piece tone spread are assumed.
 - The page lists "Relief: No", but the product's photos show moulded textures, so the Textured material models them.
