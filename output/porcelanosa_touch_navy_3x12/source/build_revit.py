@@ -28,7 +28,7 @@ from Autodesk.Revit import DB
 from System.Collections.Generic import List
 
 # ---------------------------------------------------------------- job constants
-SAMPLE_MM = (1208.0, 984.0)            # 4 pieces x 302 mm, 12 courses x 82 mm
+SAMPLE_MM = (1812.0, 984.0)            # 6 pieces x 302 mm, 12 courses x 82 mm
 MOD_MM = (302.0, 82.0)
 PATTERN_NAME = 'TouchNavy_80x300_Stack'
 GRAPHICS_RGB = (45, 64, 78)            # swatch median, sRGB
@@ -216,7 +216,7 @@ def build_material(doc, app, cfg, pattern):
     material.SurfaceForegroundPatternId = pattern.Id
     material.SurfaceForegroundPatternColor = DB.Color(*PATTERN_RGB)
     desc = ('Touch Navy gloss ceramic wall tile, ' + cfg['kind'].lower() + ' pieces, 80 x 300 mm, '
-            '2 mm joint (assumed), stack bond. Texture Sample Size 1208 x 984 mm.')
+            '2 mm joint (assumed), stack bond. Texture Sample Size 1812 x 984 mm.')
     for key, value in [(DB.BuiltInParameter.ALL_MODEL_DESCRIPTION, desc),
                        (DB.BuiltInParameter.ALL_MODEL_MANUFACTURER, MANUFACTURER),
                        (DB.BuiltInParameter.ALL_MODEL_MODEL, MODEL),

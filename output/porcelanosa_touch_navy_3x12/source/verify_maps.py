@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 PX_PER_MM = 4
 MOD = (302.0, 82.0)
-N = (4, 12)
+N = (6, 12)
 NAMES = ["TouchNavy_Flat", "TouchNavy_Textured"]
 
 

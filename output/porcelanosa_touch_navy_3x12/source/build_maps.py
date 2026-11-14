@@ -12,7 +12,7 @@ Facts (tech sheet references/tech_100333142.pdf): face 3 19/128 x 11 13/16 in = 
 Joint width is NOT stated: 2.0 mm is assumed (module 302 x 82 mm).
 
 Layout: STACK BOND (user instruction 2026-11-13: stacked, not common/running bond), pieces
-horizontal, joints continuous both ways, 4 pieces x 12 courses = 1208 x 984 mm.
+horizontal, joints continuous both ways, 6 pieces x 12 courses = 1812 x 984 mm.
 4 px/mm. Every map is periodic, so it tiles seamlessly; the 12-course count is even so
 any whole number of modules wraps.
 
@@ -41,7 +41,7 @@ PX_PER_MM = 4
 TILE_L, TILE_H = 300.0, 80.0          # tech sheet
 JOINT = 2.0                            # ASSUMED, not published
 MOD_L, MOD_H = TILE_L + JOINT, TILE_H + JOINT
-N_ACROSS, N_ROWS = 4, 12               # 1208 x 984 mm
+N_ACROSS, N_ROWS = 6, 12               # 1812 x 984 mm (4 across repeated visibly in stack bond)
 MOD_LP, MOD_HP = int(MOD_L * PX_PER_MM), int(MOD_H * PX_PER_MM)
 W, H = N_ACROSS * MOD_LP, N_ROWS * MOD_HP
 SAMPLE_MM = (N_ACROSS * MOD_L, N_ROWS * MOD_H)
@@ -55,7 +55,7 @@ EDGE_JITTER = 0.20       # non-rectified edge wander, +- mm
 WAVE_RMS = 0.10          # glaze waviness, 40-140 mm wavelengths (20-70 mm read as hammered glints in Revit Realistic, run 1-2)
 WAVE_LAMBDA = (40.0, 140.0)
 BOW = 0.10               # per-piece bow / tilt amplitude
-TEX_DEPTH = 0.35         # texture relief (dimensional rule: pronounced, separate term)
+TEX_DEPTH = 0.45         # texture relief (dimensional rule: pronounced, separate term; 0.35 lost to glaze glints)
 TEX_GAIN = {"vertical_lines": 1.0, "grid": 0.8, "dots": 1.0, "diagonal_strokes": 0.9}
 TEXTURES = ["vertical_lines", "grid", "dots", "diagonal_strokes"]
 
@@ -225,14 +225,29 @@ def neighbours(r, k):
             ((r - 1) % N_ROWS, k), ((r + 1) % N_ROWS, k)}
 
 
+def layout_score(g):
+    """Penalty for visible regularity: same texture two apart in a course or a column,
+    and courses that repeat another course's sequence."""
+    pen = 0
+    for (r, k), t in g.items():
+        pen += g[(r, (k + 2) % N_ACROSS)] == t
+        pen += g[((r + 2) % N_ROWS, k)] == t
+    rows = [tuple(g[(r, k)] for k in range(N_ACROSS)) for r in range(N_ROWS)]
+    pen += 3 * (len(rows) - len(set(rows)))
+    return pen
+
+
 def textured_layout(rng):
+    """Equal counts per texture, no equal 4-neighbours (wrap), and the least regular of
+    many valid candidates (score above)."""
     n = N_ACROSS * N_ROWS
-    for attempt in range(5000):
+    best, best_score, tried = None, None, 0
+    cells = [(r, k) for r in range(N_ROWS) for k in range(N_ACROSS)]
+    for attempt in range(20000):
         bag = [TEXTURES[i % len(TEXTURES)] for i in range(n)]
         rng.shuffle(bag)
         g = {}
         ok = True
-        cells = [(r, k) for r in range(N_ROWS) for k in range(N_ACROSS)]
         for cell in cells:
             placed = False
             for j in range(len(bag)):
@@ -243,9 +258,33 @@ def textured_layout(rng):
             if not placed:
                 ok = False
                 break
-        if ok and all(g[c] != g[nb] for c in g for nb in neighbours(*c)):
-            return g, attempt
-    raise RuntimeError("no layout without equal neighbouring textures")
+        if not ok or any(g[c] == g[nb] for c in g for nb in neighbours(*c)):
+            continue
+        tried += 1
+        sc = layout_score(g)
+        if best is None or sc < best_score:
+            best, best_score = g, sc
+        if best_score == 0 or tried >= 400:
+            break
+    if best is None:
+        raise RuntimeError("no layout without equal neighbouring textures")
+    # swap hill-climb: keep counts, keep the no-equal-neighbour rule, lower the penalty
+    g = dict(best)
+    for _ in range(60000):
+        c1 = cells[int(rng.integers(len(cells)))]
+        c2 = cells[int(rng.integers(len(cells)))]
+        if g[c1] == g[c2]:
+            continue
+        g[c1], g[c2] = g[c2], g[c1]
+        valid = all(g[c] != g[nb] for c in (c1, c2) for nb in neighbours(*c))
+        sc = layout_score(g) if valid else None
+        if valid and sc <= best_score:
+            best_score = sc
+        else:
+            g[c1], g[c2] = g[c2], g[c1]
+        if best_score == 0:
+            break
+    return g, {"valid_candidates": tried, "regularity_penalty": best_score}
 
 
 # ------------------------------------------------------------------ build one material
@@ -271,7 +310,7 @@ def build(kind, base_srgb, flat_pieces, rng):
     tone = np.ones((H, W, 3))
     layout = {}
     if kind == "textured":
-        layout, attempts = textured_layout(rng)
+        layout, layout_info = textured_layout(rng)
     jj = np.arange(MOD_LP)
     ii = np.arange(MOD_HP)
     u = (jj[None, :] + 0.5) / PX_PER_MM - JOINT / 2 + 0 * ii[:, None]
@@ -425,6 +464,8 @@ def main():
             eq = sum(1 for c in layout for nb in neighbours(*c) if layout[c] == layout[nb])
             rep["texture_counts"] = counts
             rep["equal_texture_neighbour_pairs"] = eq
+            rep["layout_regularity_penalty"] = layout_score(layout)
+            rep["layout_grid"] = [" ".join({"vertical_lines": "L", "grid": "G", "dots": "O", "diagonal_strokes": "S"}[layout[(r, k)]] for k in range(N_ACROSS)) for r in range(N_ROWS)]
             # per-texture close-ups under grazing light: one full piece each
             for t in TEXTURES:
                 r, k = next(c for c, v in layout.items() if v == t)

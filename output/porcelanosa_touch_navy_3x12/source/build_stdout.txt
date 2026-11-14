@@ -2,126 +2,141 @@
  "TouchNavy_Flat": {
   "files": {
    "TouchNavy_Flat_Color.png": {
-    "width": 4832,
+    "width": 7248,
     "height": 3936,
     "bit_depth": 8,
     "color_type": 2,
-    "bytes": 1599778
+    "bytes": 2388273
    },
    "TouchNavy_Flat_Bump16.png": {
-    "width": 4832,
+    "width": 7248,
     "height": 3936,
     "bit_depth": 16,
     "color_type": 0,
-    "bytes": 35529299
+    "bytes": 53598343
    },
    "TouchNavy_Flat_Normal16_OpenGL.png": {
-    "width": 4832,
+    "width": 7248,
     "height": 3936,
     "bit_depth": 16,
     "color_type": 2,
-    "bytes": 75734562
+    "bytes": 115693427
    }
   },
   "relief": {
-   "height_min_mm": -1.2929514144963143,
-   "height_max_mm": 0.5032662672769106,
-   "face_min_mm": -0.9461784689822458,
-   "face_p01_mm": -0.36160215748156405,
+   "height_min_mm": -1.299142228875441,
+   "height_max_mm": 0.3959589110165727,
+   "face_min_mm": -0.9283627243389336,
+   "face_p01_mm": -0.35688721864853823,
    "grout_floor_mm": -1.2,
-   "clearance_mm": 0.2538215310177542,
+   "clearance_mm": 0.2716372756610663,
    "texture_relief_mm": 0.0,
    "grout_step_mm": 1.2,
-   "face_fraction": 0.9691954550961073
+   "face_fraction": 0.9690355076926184
   },
   "bump_range_mm": [
-   -1.2929514144963143,
-   0.5032662672769106
+   -1.299142228875441,
+   0.3959589110165727
   ],
-  "bump_mm_per_full_range": 1.796217681773225,
+  "bump_mm_per_full_range": 1.6951011398920137,
   "wrap_ratio": {
    "color": [
-    20.80677462832092,
-    17.011041485543156
+    21.54196549067599,
+    17.054629410785182
    ],
    "bump": [
-    4.532232721182026,
-    2.0986635387154853
+    4.623603058793185,
+    2.110033699167707
    ],
    "normal_r": [
-    12.976826981180965,
-    28.903382333714163
+    13.475601641102458,
+    28.815288991705614
    ],
    "normal_g": [
-    31.82910182355242,
-    5.203986651433993
+    32.3961267281975,
+    5.177337376590704
    ]
   }
  },
  "TouchNavy_Textured": {
   "files": {
    "TouchNavy_Textured_Color.png": {
-    "width": 4832,
+    "width": 7248,
     "height": 3936,
     "bit_depth": 8,
     "color_type": 2,
-    "bytes": 5993430
+    "bytes": 9157783
    },
    "TouchNavy_Textured_Bump16.png": {
-    "width": 4832,
+    "width": 7248,
     "height": 3936,
     "bit_depth": 16,
     "color_type": 0,
-    "bytes": 36421020
+    "bytes": 54952206
    },
    "TouchNavy_Textured_Normal16_OpenGL.png": {
-    "width": 4832,
+    "width": 7248,
     "height": 3936,
     "bit_depth": 16,
     "color_type": 2,
-    "bytes": 104400921
+    "bytes": 158858549
    }
   },
   "relief": {
-   "height_min_mm": -1.2959905720462404,
-   "height_max_mm": 0.4090483373124559,
-   "face_min_mm": -0.9683941941675929,
-   "face_p01_mm": -0.47760414747416985,
+   "height_min_mm": -1.2963975511500307,
+   "height_max_mm": 0.4034502829600061,
+   "face_min_mm": -0.9303612901635118,
+   "face_p01_mm": -0.5371936291709009,
    "grout_floor_mm": -1.2,
-   "clearance_mm": 0.23160580583240709,
-   "texture_relief_mm": 0.34999978531638276,
+   "clearance_mm": 0.2696387098364882,
+   "texture_relief_mm": 0.44999999833514065,
    "grout_step_mm": 1.2,
-   "face_fraction": 0.9690937134045389
+   "face_fraction": 0.9688902124948402
   },
   "bump_range_mm": [
-   -1.2959905720462404,
-   0.4090483373124559
+   -1.2963975511500307,
+   0.4034502829600061
   ],
-  "bump_mm_per_full_range": 1.7050389093586962,
+  "bump_mm_per_full_range": 1.699847834110037,
   "wrap_ratio": {
    "color": [
-    3.298422602329684,
-    4.295735928169789
+    3.1311605310068527,
+    4.39938661877347
    ],
    "bump": [
-    0.5438347554399234,
-    0.6768334420718746
+    0.41932552105815435,
+    0.5619889010882911
    ],
    "normal_r": [
-    0.5615850980957,
-    1.3912644240818197
+    0.45384474637804034,
+    1.1386510161856618
    ],
    "normal_g": [
-    1.3608110218311509,
-    0.8069771611728193
+    1.0916635626555788,
+    0.6859136943812966
    ]
   },
   "texture_counts": {
-   "vertical_lines": 12,
-   "grid": 12,
-   "dots": 12,
-   "diagonal_strokes": 12
+   "vertical_lines": 18,
+   "grid": 18,
+   "dots": 18,
+   "diagonal_strokes": 18
   },
-  "equal_texture_neighbour_pairs": 0
+  "equal_texture_neighbour_pairs": 0,
+  "layout_regularity_penalty": 4,
+  "layout_grid": [
+   "S O L G O L",
+   "L G S O G S",
+   "O L G S L G",
+   "G S L G S O",
+   "L O S L O S",
+   "S L O S L G",
+   "O G L O G L",
+   "L S G L S O",
+   "S G O S L G",
+   "G O S G O S",
+   "L S O L G O",
+   "O L G O S G"
+  ]
  }
 }
