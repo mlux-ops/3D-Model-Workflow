@@ -20,6 +20,28 @@ L'Antic Colonial (Porcelanosa) Medina Fes (green, SKU 100365178) and Medina Ifra
 - Joint 2 mm, **assumed** (neither source gives one), so the module is 162 mm. The visible dark line on the frontal catalog walls is about 6.5 mm, which matches a 2 mm joint plus the rounded tile edges.
 - 2 px per mm (0.5 mm per pixel).
 
+## Revit settings (apply to every map)
+
+Texture Editor values, identical for the colour map in use and the normal (or bump) map:
+
+| setting | value |
+|---|---|
+| Sample Size width | **8'-6 3/64"** (2592 mm, 102.047 in) |
+| Sample Size height | **8'-6 3/64"** (2592 mm, 102.047 in) |
+| Offset X / Y | 0 / 0 |
+| Rotation | 0 |
+| Repeat horizontal / vertical | Tile / Tile |
+| Link texture transforms | on |
+
+The three colour maps share one tile layout, so any one of them pairs with the same normal map at the same settings. Use one material per colourway (Fes, Ifrane, mix), each with its own colour image and the shared `Medina_Normal16_OpenGL.png`.
+
+Slots:
+
+- **PBR (Prism) appearance (recommended, because the relief shows mainly in reflections on this glossy tile):** colour image in the base/albedo colour slot; `Medina_Normal16_OpenGL.png` in the Relief Pattern / surface normal slot, type **Normal**, scale 1.0; low roughness (glossy). The 2026-11-11 reeded-glass work confirmed that Revit 2025 PBR relief accepts a normal-type image. The exact UI labels for an opaque PBR appearance are not verified in this repo yet. If relief looks lit from the wrong side, tick Invert on the image.
+- **Generic appearance:** colour image in Generic > Image; `Medina_Bump16.png` in Bump > Image, Amount about 0.3-0.5, high Glossiness. The Generic Bump slot takes a height image only, so the normal map is not used here.
+
+The image is 16 x 16 tiles at 2 px/mm. If the Sample Size is not 2592 mm, tiles render the wrong size: 160 mm tiles and 2 mm joints only come out at that value.
+
 ## Colour variation: how it was made accurate
 
 Every tile colour is a real tile measured from the manufacturer's own frontal wall images: 36 Fes tiles and 25 Ifrane tiles (`SOURCE_SELECTION.md`). Each map cell draws one measured tile uniformly at random, with replacement, and never puts the same tile next to itself (wrap included). The placed spread therefore matches the measured spread. All 36 and all 25 measured tiles are used.

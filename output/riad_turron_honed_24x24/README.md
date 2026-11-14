@@ -19,6 +19,26 @@ All three are pixel-registered. Use the same Sample Size and offset on each.
 - Module 24" = 23-15/16" tile + 1/16" joint (half a joint on each outer edge so it wraps). The joint width is **assumed**; Riad does not state one. The installed-floor vignette shows hairline joints.
 - 64 px per inch.
 
+## Revit settings (apply to every map)
+
+Texture Editor values, identical for each image so the chips, relief and joints stay registered:
+
+| setting | value |
+|---|---|
+| Sample Size width | **8'-0"** (96 in) |
+| Sample Size height | **4'-0"** (48 in) |
+| Offset X / Y | 0 / 0 |
+| Rotation | 0 |
+| Repeat horizontal / vertical | Tile / Tile |
+| Link texture transforms | on |
+
+Slots:
+
+- **Generic appearance:** `Riad_Turron_Honed_24x24_Color.png` in Generic > Image; `Riad_Turron_Honed_24x24_Bump16.png` in Bump > Image, Amount about 0.2 (honed). The Generic Bump slot takes a height image only, so the normal map is not used here.
+- **PBR (Prism) appearance:** colour in the base/albedo colour slot; `Riad_Turron_Honed_24x24_Normal16_OpenGL.png` in the Relief Pattern / surface normal slot with type set to **Normal**, scale 1.0. Use either the normal map or the bump, not both, since Revit's relief slot holds one image. The 2026-11-11 reeded-glass work confirmed that Revit 2025 PBR relief accepts a normal-type image. The exact UI labels for an opaque PBR appearance are not verified in this repo yet. If relief looks lit from the wrong side, tick Invert on the image.
+
+The image is 4 x 2 tiles at 64 px/in. If the Sample Size is not 96 x 48 in, tiles render the wrong size and the 2:1 image is distorted.
+
 ## Non-repetition
 
 Riad publishes only one flat straight-on face. A square tile has 8 symmetries (4 rotations, each mirrored or not), and terrazzo has no direction, so each of the 8 cells uses a different one: no cell is a copy of another. The layout was chosen by exhaustive search so that, at every joint and every four-way corner, including across the wrap, the two (or four) cells present different source edges and corners. Without that, a strip of chips meets its own mirror image across the joint and reads as a kaleidoscope; the first build did exactly that and was rejected. Each cell also has a ±1.5% tone shift.
