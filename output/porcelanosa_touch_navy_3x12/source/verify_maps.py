@@ -16,8 +16,8 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 PX_PER_MM = 4
-MOD = (302.0, 82.0)
-N = (6, 12)
+MOD = (82.0, 302.0)      # vertical stack: module width 82, height 302 (mm)
+N = (12, 6)              # pieces across, rows
 NAMES = ["TouchNavy_Flat", "TouchNavy_Textured"]
 
 
@@ -117,13 +117,13 @@ def main():
     Hm = int(MOD[1] * PX_PER_MM)
     gates["joint_layout_same_module_lines"] = inter > 0.75 and bool(b0[::Hm].mean() > 0.9 and b1[::Hm].mean() > 0.9)
     # pattern file
-    pat = open(os.path.join(ROOT, "pattern", "TouchNavy_80x300_Stack.pat"), encoding="ascii").read().splitlines()
+    pat = open(os.path.join(ROOT, "pattern", "TouchNavy_80x300_VerticalStack.pat"), encoding="ascii").read().splitlines()
     gates["pat_units_mm"] = pat[0].strip().upper() == ";%UNITS=MM"
     gates["pat_type_model"] = any(l.strip().upper() == ";%TYPE=MODEL" for l in pat)
     lines = [[float(x) for x in l.split(",")] for l in pat if l and l[0].isdigit()]
     out["pattern"]["grids"] = lines
-    gates["pat_course_spacing_82mm"] = lines[0][:5] == [0, 0, 0, 0, MOD[1]]
-    gates["pat_stack_302mm"] = lines[1] == [90, 0, 0, 0, MOD[0]]
+    gates["pat_horizontal_joints_302mm"] = lines[0][:5] == [0, 0, 0, 0, MOD[1]]
+    gates["pat_vertical_joints_82mm"] = lines[1] == [90, 0, 0, 0, MOD[0]]
     # stack bond in the maps: vertical joint centreline columns (multiples of 302 mm) are joint in every course
     Wm = int(MOD[0] * PX_PER_MM)
     gates["maps_stack_bond_vertical_joints"] = bool(b0[:, ::Wm].mean() > 0.9 and b1[:, ::Wm].mean() > 0.9)

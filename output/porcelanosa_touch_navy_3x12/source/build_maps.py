@@ -11,8 +11,9 @@ Facts (tech sheet references/tech_100333142.pdf): face 3 19/128 x 11 13/16 in = 
 "Each box contains flat pieces and pieces with the various textures in a random percentage."
 Joint width is NOT stated: 2.0 mm is assumed (module 302 x 82 mm).
 
-Layout: STACK BOND (user instruction 2026-11-13: stacked, not common/running bond), pieces
-horizontal, joints continuous both ways, 6 pieces x 12 courses = 1812 x 984 mm.
+Layout: VERTICAL STACK BOND (user instructions 2026-11-13: stacked, not common bond; then
+'use vertical stack'). The atlas is built with pieces horizontal and the finished height and
+colour are rotated 90 deg, so the delivered maps have pieces standing 80 wide x 300 tall, joints continuous both ways, 6 pieces x 12 courses = 1812 x 984 mm.
 4 px/mm. Every map is periodic, so it tiles seamlessly; the 12-course count is even so
 any whole number of modules wraps.
 
@@ -44,7 +45,8 @@ MOD_L, MOD_H = TILE_L + JOINT, TILE_H + JOINT
 N_ACROSS, N_ROWS = 6, 12               # 1812 x 984 mm (4 across repeated visibly in stack bond)
 MOD_LP, MOD_HP = int(MOD_L * PX_PER_MM), int(MOD_H * PX_PER_MM)
 W, H = N_ACROSS * MOD_LP, N_ROWS * MOD_HP
-SAMPLE_MM = (N_ACROSS * MOD_L, N_ROWS * MOD_H)
+SAMPLE_MM = (N_ACROSS * MOD_L, N_ROWS * MOD_H)   # before the vertical rotation
+VERTICAL = True          # user instruction 2026-11-13: vertical stack (pieces standing)
 
 # ------------------------------------------------------------------ relief (mm)
 GROUT_FLOOR = -1.20      # joint surface relative to the flat glaze face
@@ -421,13 +423,21 @@ def main():
     base = np.median([meas["pieces"][k]["median_rgb"] for k in meas["pieces"]], axis=0)
     flat_pieces = [np.asarray(Image.open(os.path.join(HERE, "pieces", k + ".png")).convert("L"), dtype=np.float64) for k in flats]
     report = {"sample_size_mm": SAMPLE_MM, "pixels": [W, H], "px_per_mm": PX_PER_MM,
-              "tile_mm": [TILE_L, TILE_H], "joint_mm_assumed": JOINT, "layout": "stack bond, pieces horizontal",
+              "tile_mm": [TILE_L, TILE_H], "joint_mm_assumed": JOINT, "layout": ("stack bond, pieces VERTICAL (80 wide x 300 tall)" if VERTICAL else "stack bond, pieces horizontal"), "sample_size_mm_final": ([N_ROWS * MOD_H, N_ACROSS * MOD_L] if VERTICAL else [N_ACROSS * MOD_L, N_ROWS * MOD_H]),
               "base_srgb_from_swatch": [round(float(c), 1) for c in base], "grout_srgb_assumed": GROUT_SRGB,
               "flat_pieces_for_clouding": flats, "seed": SEED, "materials": {}}
     for kind in ("flat", "textured"):
         rng = np.random.default_rng(SEED + (0 if kind == "flat" else 1))
         h, col, face, texdep, plog, stats, layout = build(kind, base, flat_pieces, rng)
+        del face, texdep
         name = "TouchNavy_" + kind.capitalize()
+        if VERTICAL:
+            # Stand every piece up: rotate the finished height and colour 90 deg CCW, then derive
+            # the normal map from the rotated height, so normals are correct for the new frame.
+            # Each piece's moulded texture turns with the piece, as it does when laid vertically.
+            h = np.ascontiguousarray(np.rot90(h))
+            col = np.ascontiguousarray(np.rot90(col))
+        Ho, Wo = h.shape
         lo, hi = h.min(), h.max()
         bump = (h - lo) / (hi - lo)
         nrm = normal_from_height(h)
@@ -439,12 +449,12 @@ def main():
         write_png16(p_bump, bump, rgb=False)
         write_png16(p_nrm, (nrm + 1) / 2, rgb=True)
         # ---------------- previews
-        sz = (W // 4, H // 4)
+        sz = (Wo // 4, Ho // 4)
         save_jpg(srgb, out_path("source", "_PREVIEW_" + name + "_Color.jpg"), sz)
         g = shade(nrm, 180, 15)
         save_jpg(g, out_path("source", "_PREVIEW_" + name + "_grazing15_from_left.jpg"), sz)
         # 2x2 wrap at reduced size
-        small = np.asarray(Image.fromarray(np.clip(np.round(srgb * 255), 0, 255).astype(np.uint8)).resize((W // 8, H // 8), Image.LANCZOS))
+        small = np.asarray(Image.fromarray(np.clip(np.round(srgb * 255), 0, 255).astype(np.uint8)).resize((Wo // 8, Ho // 8), Image.LANCZOS))
         Image.fromarray(np.tile(small, (2, 2, 1))).save(out_path("source", "_PREVIEW_" + name + "_wrap2x2.jpg"), quality=90)
         # full-res close-up at the four-way wrap corner, colour lit by grazing light
         cy, cx = 0, 0
@@ -453,7 +463,7 @@ def main():
         lit = cr * (0.35 + 0.9 * shade(nr, 180, 20))[..., None]
         save_jpg(lit, out_path("source", "_PREVIEW_" + name + "_wrapcorner_grazing_300x600mm.jpg"), (1200, 600))
         # room-scale: 3x3 repeats, about 3.6 x 3.0 m
-        room = np.tile(np.asarray(Image.fromarray(np.clip(np.round(srgb * 255), 0, 255).astype(np.uint8)).resize((W // 12, H // 12), Image.LANCZOS)), (3, 3, 1))
+        room = np.tile(np.asarray(Image.fromarray(np.clip(np.round(srgb * 255), 0, 255).astype(np.uint8)).resize((Wo // 12, Ho // 12), Image.LANCZOS)), (3, 3, 1))
         Image.fromarray(room).save(out_path("source", "_PREVIEW_" + name + "_room_3x3.jpg"), quality=90)
         rep = {"files": {}, "relief": stats, "bump_range_mm": [float(lo), float(hi)],
                "bump_mm_per_full_range": float(hi - lo), "pieces": plog,
@@ -471,8 +481,12 @@ def main():
                 r, k = next(c for c, v in layout.items() if v == t)
                 x0 = k * MOD_LP
                 y0 = r * MOD_HP
-                patch_n = np.roll(nrm, -x0, 1)[y0:y0 + MOD_HP, :MOD_LP]
-                patch_c = np.roll(srgb, -x0, 1)[y0:y0 + MOD_HP, :MOD_LP]
+                if VERTICAL:   # old (y, x) -> new (W-1-x, y)
+                    patch_n = nrm[W - x0 - MOD_LP:W - x0, y0:y0 + MOD_HP]
+                    patch_c = srgb[W - x0 - MOD_LP:W - x0, y0:y0 + MOD_HP]
+                else:
+                    patch_n = nrm[y0:y0 + MOD_HP, x0:x0 + MOD_LP]
+                    patch_c = srgb[y0:y0 + MOD_HP, x0:x0 + MOD_LP]
                 lit = patch_c * (0.35 + 0.9 * shade(patch_n, 160, 15))[..., None]
                 save_jpg(lit, out_path("source", "_PREVIEW_piece_" + t + "_grazing.jpg"))
         for p in (p_col, p_bump, p_nrm):

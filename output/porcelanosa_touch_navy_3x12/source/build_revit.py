@@ -11,7 +11,7 @@ Materials (all four are deliverables):
   Touch Navy 3x12 Gloss - Textured             Generic appearance, colour image + bump image
   Touch Navy 3x12 Gloss - Flat (PBR Normal)    PBR Opaque, colour image + normal map
   Touch Navy 3x12 Gloss - Textured (PBR Normal) PBR Opaque, colour image + normal map
-All carry the model pattern TouchNavy_80x300_Stack (stack bond) as surface foreground pattern.
+All carry the model pattern TouchNavy_80x300_VerticalStack as surface foreground pattern.
 
 Not done here: no ADSKLIB (Material Browser only, no API route), no Transfer Project
 Standards, no ray-traced render. The JSON is written first and the error re-raised:
@@ -28,9 +28,9 @@ from Autodesk.Revit import DB
 from System.Collections.Generic import List
 
 # ---------------------------------------------------------------- job constants
-SAMPLE_MM = (1812.0, 984.0)            # 6 pieces x 302 mm, 12 courses x 82 mm
-MOD_MM = (302.0, 82.0)
-PATTERN_NAME = 'TouchNavy_80x300_Stack'
+SAMPLE_MM = (984.0, 1812.0)            # vertical stack: 12 pieces x 82 mm wide, 6 rows x 302 mm tall
+MOD_MM = (82.0, 302.0)                 # module width x height, pieces standing
+PATTERN_NAME = 'TouchNavy_80x300_VerticalStack'
 GRAPHICS_RGB = (45, 64, 78)            # swatch median, sRGB
 PATTERN_RGB = (125, 125, 125)        # mid grey: dark grey vanished on the navy shading (first run)
 GLOSS = 0.92                           # Generic glossiness (gloss glaze, estimate)
@@ -194,7 +194,7 @@ def make_pattern(doc):
     g2 = DB.FillGrid()
     g2.Angle = math.pi / 2.0
     g2.Origin = DB.UV(0, 0)
-    g2.Offset = MOD_MM[0] / 304.8          # stack bond: continuous vertical joints every 302 mm
+    g2.Offset = MOD_MM[0] / 304.8          # continuous vertical joints every 82 mm
     g2.Shift = 0.0
     grids = List[DB.FillGrid]()
     grids.Add(g1)
@@ -216,7 +216,7 @@ def build_material(doc, app, cfg, pattern):
     material.SurfaceForegroundPatternId = pattern.Id
     material.SurfaceForegroundPatternColor = DB.Color(*PATTERN_RGB)
     desc = ('Touch Navy gloss ceramic wall tile, ' + cfg['kind'].lower() + ' pieces, 80 x 300 mm, '
-            '2 mm joint (assumed), stack bond. Texture Sample Size 1812 x 984 mm.')
+            '2 mm joint (assumed), vertical stack (pieces standing). Texture Sample Size 984 mm wide x 1812 mm tall.')
     for key, value in [(DB.BuiltInParameter.ALL_MODEL_DESCRIPTION, desc),
                        (DB.BuiltInParameter.ALL_MODEL_MANUFACTURER, MANUFACTURER),
                        (DB.BuiltInParameter.ALL_MODEL_MODEL, MODEL),
@@ -319,8 +319,8 @@ def read_pattern(doc):
                               'offset_mm': round(g.Offset * 304.8, 4), 'shift_mm': round(g.Shift * 304.8, 4),
                               'segments_mm': [round(s * 304.8, 4) for s in g.GetSegments()]})
             ok = (fp.Target == DB.FillPatternTarget.Model and len(grids) == 2
-                  and grids[0]['angle_deg'] == 0 and abs(grids[0]['offset_mm'] - 82) < 1e-3
-                  and abs(grids[1]['angle_deg'] - 90) < 1e-4 and abs(grids[1]['offset_mm'] - 302) < 1e-3
+                  and grids[0]['angle_deg'] == 0 and abs(grids[0]['offset_mm'] - 302) < 1e-3
+                  and abs(grids[1]['angle_deg'] - 90) < 1e-4 and abs(grids[1]['offset_mm'] - 82) < 1e-3
                   and abs(grids[1]['shift_mm']) < 1e-3 and grids[1]['segments_mm'] == [])
             return {'name': PATTERN_NAME, 'target_model': fp.Target == DB.FillPatternTarget.Model,
                     'grids': grids, 'matches_pat_file': ok}

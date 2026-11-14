@@ -43,4 +43,4 @@ Colour: the piece medians are sRGB (44-46, 63-65, 77-79), with a median of **(45
 
 ## Layout
 
-**Stack bond, pieces horizontal.** The user gave this instruction on 2026-11-13 ("stacked pattern not common bond"), and it overrides the swatch, which shows a half running bond. Maps and model pattern follow the user's layout. The swatch was used only for piece faces and textures.
+**Vertical stack, pieces standing (80 wide x 300 tall).** The user's instructions on 2026-11-13 were "stacked pattern not common bond", then "use vertical stack". They override the swatch, which shows a horizontal half running bond. Maps and model pattern follow the user's layout; the swatch was used only for piece faces and textures. The texture rows above describe each piece in its own frame, long side first.

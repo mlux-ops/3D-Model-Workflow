@@ -1,0 +1,365 @@
+{
+  "adsklib": {
+    "reason": "Material Browser export only; no Revit API route.", 
+    "status": "PENDING"
+  }, 
+  "assignments": {
+    "flat_generic": {
+      "generic_bump_amount": 0.29999999999999999, 
+      "generic_bump_map": "UnifiedBitmap <- TouchNavy_Flat_Bump16.png", 
+      "generic_diffuse": "UnifiedBitmap <- TouchNavy_Flat_Color.png", 
+      "generic_glossiness": 0.92000000000000004, 
+      "generic_reflectivity_at_0deg": 0.059999999999999998, 
+      "generic_reflectivity_at_90deg": 0.90000000000000002
+    }, 
+    "flat_pbr": {
+      "opaque_albedo": "UnifiedBitmap <- TouchNavy_Flat_Color.png", 
+      "opaque_emission": false, 
+      "opaque_f0": 0.040000000000000001, 
+      "opaque_translucency": false, 
+      "surface_anisotropy": 0.0, 
+      "surface_normal": "BumpMap(normal) <- TouchNavy_Flat_Normal16_OpenGL.png", 
+      "surface_roughness": 0.080000000000000002
+    }, 
+    "textured_generic": {
+      "generic_bump_amount": 0.29999999999999999, 
+      "generic_bump_map": "UnifiedBitmap <- TouchNavy_Textured_Bump16.png", 
+      "generic_diffuse": "UnifiedBitmap <- TouchNavy_Textured_Color.png", 
+      "generic_glossiness": 0.92000000000000004, 
+      "generic_reflectivity_at_0deg": 0.059999999999999998, 
+      "generic_reflectivity_at_90deg": 0.90000000000000002
+    }, 
+    "textured_pbr": {
+      "opaque_albedo": "UnifiedBitmap <- TouchNavy_Textured_Color.png", 
+      "opaque_emission": false, 
+      "opaque_f0": 0.040000000000000001, 
+      "opaque_translucency": false, 
+      "surface_anisotropy": 0.0, 
+      "surface_normal": "BumpMap(normal) <- TouchNavy_Textured_Normal16_OpenGL.png", 
+      "surface_roughness": 0.080000000000000002
+    }
+  }, 
+  "exports": {
+    "grazing": "exported"
+  }, 
+  "failed_gates": {
+    "flat_generic": [], 
+    "flat_pbr": [], 
+    "textured_generic": [], 
+    "textured_pbr": []
+  }, 
+  "notes": [
+    {
+      "light_grazing": [
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "full flat_generic"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "close flat_generic"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "oblique flat_generic"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "full flat_pbr"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "close flat_pbr"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "oblique flat_pbr"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "full textured_generic"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "close textured_generic"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "oblique textured_generic"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "full textured_pbr"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "close textured_pbr"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "oblique textured_pbr"
+        }, 
+        {
+          "altitude_deg": 15.0, 
+          "azimuth_deg": 180.0, 
+          "view": "pattern shaded flat_generic"
+        }
+      ]
+    }
+  ], 
+  "pattern": {
+    "grids": [
+      {
+        "angle_deg": 0.0, 
+        "offset_mm": 82.0, 
+        "origin_mm": [
+          0.0, 
+          0.0
+        ], 
+        "segments_mm": [], 
+        "shift_mm": 0.0
+      }, 
+      {
+        "angle_deg": 90.0, 
+        "offset_mm": 302.0, 
+        "origin_mm": [
+          0.0, 
+          0.0
+        ], 
+        "segments_mm": [], 
+        "shift_mm": 0.0
+      }
+    ], 
+    "matches_pat_file": true, 
+    "name": "TouchNavy_80x300_Stack", 
+    "target_model": true
+  }, 
+  "project_warnings": [], 
+  "qa_images": [
+    "grazing - 3D View - close flat_generic.png", 
+    "grazing - 3D View - close flat_pbr.png", 
+    "grazing - 3D View - close textured_generic.png", 
+    "grazing - 3D View - close textured_pbr.png", 
+    "grazing - 3D View - full flat_generic.png", 
+    "grazing - 3D View - full flat_pbr.png", 
+    "grazing - 3D View - full textured_generic.png", 
+    "grazing - 3D View - full textured_pbr.png", 
+    "grazing - 3D View - oblique flat_generic.png", 
+    "grazing - 3D View - oblique flat_pbr.png", 
+    "grazing - 3D View - oblique textured_generic.png", 
+    "grazing - 3D View - oblique textured_pbr.png", 
+    "grazing - 3D View - pattern shaded flat_generic.png"
+  ], 
+  "reopened": true, 
+  "revit_build": "25.4.50.35", 
+  "revit_pass": true, 
+  "revit_version": "2025", 
+  "run_dir": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12", 
+  "rvt_path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12\\qa\\TouchNavy_QA_DISPOSABLE_R2025.rvt", 
+  "script": "build_revit.py", 
+  "stage": "complete", 
+  "transfer_project_standards_used": false, 
+  "variants": {
+    "flat_generic": {
+      "color_bitmap": {
+        "file_exists": true, 
+        "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12\\textures\\TouchNavy_Flat_Color.png", 
+        "rotation_deg": 0.0, 
+        "schema": "UnifiedBitmapSchema", 
+        "size_x_mm": 1812.0, 
+        "size_y_mm": 984.0, 
+        "u_repeat": true, 
+        "v_repeat": true
+      }, 
+      "gates": {
+        "bump_amount": true, 
+        "class_ceramic": true, 
+        "color_bound": true, 
+        "color_sample_size": true, 
+        "relief_bound": true, 
+        "relief_sample_size": true, 
+        "schema": true, 
+        "surface_model_pattern": true
+      }, 
+      "generic_bump_amount": 0.29999999999999999, 
+      "generic_glossiness": 0.92000000000000004, 
+      "graphics_rgb": [
+        "45", 
+        "64", 
+        "78"
+      ], 
+      "manufacturer": "L'Antic Colonial (Porcelanosa)", 
+      "material_class": "Ceramic", 
+      "material_name": "Touch Navy 3x12 Gloss - Flat", 
+      "pass": true, 
+      "relief": {
+        "file_exists": true, 
+        "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12\\textures\\TouchNavy_Flat_Bump16.png", 
+        "rotation_deg": 0.0, 
+        "schema": "UnifiedBitmapSchema", 
+        "size_x_mm": 1812.0, 
+        "size_y_mm": 984.0, 
+        "u_repeat": true, 
+        "v_repeat": true
+      }, 
+      "schema": "GenericSchema", 
+      "surface_pattern": "TouchNavy_80x300_Stack", 
+      "surface_pattern_is_model": true
+    }, 
+    "flat_pbr": {
+      "color_bitmap": {
+        "file_exists": true, 
+        "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12\\textures\\TouchNavy_Flat_Color.png", 
+        "rotation_deg": 0.0, 
+        "schema": "UnifiedBitmapSchema", 
+        "size_x_mm": 1812.0, 
+        "size_y_mm": 984.0, 
+        "u_repeat": true, 
+        "v_repeat": true
+      }, 
+      "gates": {
+        "class_ceramic": true, 
+        "color_bound": true, 
+        "color_sample_size": true, 
+        "relief_bound": true, 
+        "relief_is_normal": true, 
+        "relief_sample_size": true, 
+        "schema": true, 
+        "surface_model_pattern": true
+      }, 
+      "graphics_rgb": [
+        "45", 
+        "64", 
+        "78"
+      ], 
+      "manufacturer": "L'Antic Colonial (Porcelanosa)", 
+      "material_class": "Ceramic", 
+      "material_name": "Touch Navy 3x12 Gloss - Flat (PBR Normal)", 
+      "opaque_f0": 0.040000000000000001, 
+      "pass": true, 
+      "relief": {
+        "bumpmap_NormalScale": 1.0, 
+        "bumpmap_Type": 1, 
+        "file_exists": true, 
+        "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12\\textures\\TouchNavy_Flat_Normal16_OpenGL.png", 
+        "rotation_deg": 0.0, 
+        "schema": "BumpMapSchema", 
+        "size_x_mm": 1812.0, 
+        "size_y_mm": 984.0, 
+        "u_repeat": true, 
+        "v_repeat": true
+      }, 
+      "schema": "PrismOpaqueSchema", 
+      "surface_pattern": "TouchNavy_80x300_Stack", 
+      "surface_pattern_is_model": true, 
+      "surface_roughness": 0.080000000000000002
+    }, 
+    "textured_generic": {
+      "color_bitmap": {
+        "file_exists": true, 
+        "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12\\textures\\TouchNavy_Textured_Color.png", 
+        "rotation_deg": 0.0, 
+        "schema": "UnifiedBitmapSchema", 
+        "size_x_mm": 1812.0, 
+        "size_y_mm": 984.0, 
+        "u_repeat": true, 
+        "v_repeat": true
+      }, 
+      "gates": {
+        "bump_amount": true, 
+        "class_ceramic": true, 
+        "color_bound": true, 
+        "color_sample_size": true, 
+        "relief_bound": true, 
+        "relief_sample_size": true, 
+        "schema": true, 
+        "surface_model_pattern": true
+      }, 
+      "generic_bump_amount": 0.29999999999999999, 
+      "generic_glossiness": 0.92000000000000004, 
+      "graphics_rgb": [
+        "45", 
+        "64", 
+        "78"
+      ], 
+      "manufacturer": "L'Antic Colonial (Porcelanosa)", 
+      "material_class": "Ceramic", 
+      "material_name": "Touch Navy 3x12 Gloss - Textured", 
+      "pass": true, 
+      "relief": {
+        "file_exists": true, 
+        "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12\\textures\\TouchNavy_Textured_Bump16.png", 
+        "rotation_deg": 0.0, 
+        "schema": "UnifiedBitmapSchema", 
+        "size_x_mm": 1812.0, 
+        "size_y_mm": 984.0, 
+        "u_repeat": true, 
+        "v_repeat": true
+      }, 
+      "schema": "GenericSchema", 
+      "surface_pattern": "TouchNavy_80x300_Stack", 
+      "surface_pattern_is_model": true
+    }, 
+    "textured_pbr": {
+      "color_bitmap": {
+        "file_exists": true, 
+        "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12\\textures\\TouchNavy_Textured_Color.png", 
+        "rotation_deg": 0.0, 
+        "schema": "UnifiedBitmapSchema", 
+        "size_x_mm": 1812.0, 
+        "size_y_mm": 984.0, 
+        "u_repeat": true, 
+        "v_repeat": true
+      }, 
+      "gates": {
+        "class_ceramic": true, 
+        "color_bound": true, 
+        "color_sample_size": true, 
+        "relief_bound": true, 
+        "relief_is_normal": true, 
+        "relief_sample_size": true, 
+        "schema": true, 
+        "surface_model_pattern": true
+      }, 
+      "graphics_rgb": [
+        "45", 
+        "64", 
+        "78"
+      ], 
+      "manufacturer": "L'Antic Colonial (Porcelanosa)", 
+      "material_class": "Ceramic", 
+      "material_name": "Touch Navy 3x12 Gloss - Textured (PBR Normal)", 
+      "opaque_f0": 0.040000000000000001, 
+      "pass": true, 
+      "relief": {
+        "bumpmap_NormalScale": 1.0, 
+        "bumpmap_Type": 1, 
+        "file_exists": true, 
+        "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\revit-porcelanosa-tile-materials-d54dfc\\output\\porcelanosa_touch_navy_3x12\\textures\\TouchNavy_Textured_Normal16_OpenGL.png", 
+        "rotation_deg": 0.0, 
+        "schema": "BumpMapSchema", 
+        "size_x_mm": 1812.0, 
+        "size_y_mm": 984.0, 
+        "u_repeat": true, 
+        "v_repeat": true
+      }, 
+      "schema": "PrismOpaqueSchema", 
+      "surface_pattern": "TouchNavy_80x300_Stack", 
+      "surface_pattern_is_model": true, 
+      "surface_roughness": 0.080000000000000002
+    }
+  }, 
+  "zero_project_warnings": true
+}
