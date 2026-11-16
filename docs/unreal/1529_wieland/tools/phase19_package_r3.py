@@ -24,6 +24,13 @@ DOCS = P.DOCS
 R2 = DOCS + "/review/phase20/round2"
 MEDIA = DOCS + "/review/phase20/final_extension"
 
+def sha256_file(path):
+    h=hashlib.sha256()
+    with open(path,'rb') as source:
+        for chunk in iter(lambda:source.read(1024*1024),b''):
+            h.update(chunk)
+    return h.hexdigest()
+
 def current_request():
     # The renderer archives the request after all requested videos finish.
     live = DOCS + '/owner_review/paths/RENDER_REQUEST'
@@ -35,7 +42,7 @@ def current_request():
         return json.load(stream)
 
 
-def assert_mp4(video, planned_frames):
+def assert_mp4(video, planned_frames, fps=30):
     # Decoder-backed frame count, independent of the renderer's JSON sidecar.
     probe = subprocess.run([FFMPEG + 'ffprobe.exe', '-v', 'error',
         '-count_frames', '-select_streams', 'v:0',
@@ -46,9 +53,9 @@ def assert_mp4(video, planned_frames):
         raise RuntimeError('MP4 has no unique video stream: ' + video)
     s = streams[0]
     if (s.get('codec_name') != 'h264' or s.get('width') != 1920
-        or s.get('height') != 1080 or s.get('avg_frame_rate') != '30/1'
+        or s.get('height') != 1080 or s.get('avg_frame_rate') != '%s/1' % fps
         or int(s.get('nb_read_frames', -1)) != planned_frames
-        or abs(float(s.get('duration', 0.0)) - planned_frames / 30) > 0.1):
+        or abs(float(s.get('duration', 0.0)) - planned_frames / fps) > 0.1):
         raise RuntimeError('MP4 decoded video format/frame mismatch: ' + video)
 
 
@@ -84,7 +91,19 @@ def files():
         raise RuntimeError('r3 requires exactly one successful render result for each of seven requested paths')
     if any(row.get('refused') or row.get('error') or row.get('failed') for row in rows):
         raise RuntimeError('r3 cannot include refused, failed or incomplete owner path')
+    delivery_manifest=DOCS+'/delivery/owner_videos_23fps_manifest.json'
+    if not os.path.isfile(delivery_manifest):
+        raise RuntimeError('Owner requested 23fps final videos: conversion manifest is missing')
+    with open(delivery_manifest,encoding='utf-8') as stream:converted_manifest=json.load(stream)
+    if converted_manifest.get('target_fps')!=23 or converted_manifest.get('resolution')!=[1920,1080]:
+        raise RuntimeError('Delivery manifest does not specify 1080p constant 23fps')
+    if converted_manifest.get('pending'):
+        raise RuntimeError('r3 cannot ship until all seven 23fps videos have been converted')
+    output_by_name={x['name']:x for x in converted_manifest.get('completed',[])}
+    if len(output_by_name)!=7 or set(output_by_name)!=set(expected):
+        raise RuntimeError('Converted 23fps deliveries do not contain exact seven owner paths')
     out.append((result_file,'video_paths/RENDER_RESULTS.json'))
+    out.append((delivery_manifest,'video_paths/23FPS_DELIVERY_MANIFEST.json'))
     for result in rows:
         name=result['name']
         if name not in results['requested_names'] or name.startswith('_test_'):raise RuntimeError('Unexpected video '+name)
@@ -107,9 +126,26 @@ def files():
         if any(result.get(k) != meta.get(k) for k in ('name', 'frames', 'planned_frames', 'frames_rendered', 'path_sha256')):
             raise RuntimeError('Aggregated video outcome disagrees with sidecar: '+name)
         assert_mp4(video, frame_count)
-        for extension in ('.mp4','.json'):
-            f=DOCS+'/delivery/video_paths/'+filename+extension
-            out.append((f,'video_paths/'+filename+extension))
+        video_23=DOCS+'/delivery/video_paths/'+filename+'_23fps.mp4'
+        sidecar_23=DOCS+'/delivery/video_paths/'+filename+'_23fps.json'
+        if not (os.path.isfile(video_23) and os.path.isfile(sidecar_23)):
+            raise RuntimeError('Final 23fps owner video/metadata missing: '+name)
+        with open(sidecar_23,encoding='utf-8') as stream:converted=json.load(stream)
+        if (converted.get('name')!=name or converted.get('fps')!=23
+            or converted.get('resolution')!=[1920,1080]
+            or converted.get('source_fps')!=30
+            or converted.get('source_frames')!=frame_count
+            or converted.get('source_path_sha256')!=digest
+            or converted.get('source_sha256')!=sha256_file(video)
+            or converted.get('sha256')!=sha256_file(video_23)
+            or converted!=output_by_name[name]):
+            raise RuntimeError('23fps delivery provenance or checksum mismatch: '+name)
+        assert_mp4(video_23, converted['frames'], 23)
+        if abs(converted['duration_seconds']-frame_count/30.0)>1/23+0.002:
+            raise RuntimeError('23fps delivery changed walking-path duration: '+name)
+        out.append((video_23,'video_paths/'+filename+'.mp4'))
+        out.append((sidecar_23,'video_paths/'+filename+'.json'))
+        out.append((sidecar,'video_paths/native_30fps_receipts/'+filename+'.json'))
     return out
 
 

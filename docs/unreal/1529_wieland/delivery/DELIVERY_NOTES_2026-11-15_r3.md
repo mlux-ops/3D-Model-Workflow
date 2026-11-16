@@ -21,7 +21,7 @@ All 27 landmarks from the owner's skyline sightline sheet are represented in the
 
 The detailed surroundings include 682 native façade actors and 180 street elements, as established before the six targeted façade substitutions. The terrain is a copied, bare-earth surface with shadow casting intentionally disabled. The pointed land island adjacent to the inferred street paving is retained as uncovered terrain, following the earlier native geometry investigation.
 
-The final still set is **1920 × 1080**, following the owner's explicit choice, and includes twelve street/design views, D1 path traced with 1,024 samples, two 27-landmark roof-deck panoramas, and two grazing-light material views. The owner's seven saved walking paths are intended as H.264 MP4s at 1920 × 1080 and 30 fps; path-specific render receipts give exact final durations and frame counts.
+The final still set is **1920 × 1080**, following the owner's explicit choice, and includes twelve street/design views, D1 path traced with 1,024 samples, two 27-landmark roof-deck panoramas, and two grazing-light material views. The owner's **November 15 frame-rate revision** requires seven H.264 MP4 delivery files at **1920 × 1080 and constant 23 fps**, preserving the original camera-path duration and walking speed. Unreal's original 30 fps MP4 masters and renderer receipts are retained locally; finished 23 fps delivery MP4s are produced by verified CFR frame conversion, without re-timing the original owner-supplied path JSONs. The packaged 23 fps sidecars identify both the native source frame count and the delivered frame count.
 
 ## Remaining accuracy and condition limitations
 
