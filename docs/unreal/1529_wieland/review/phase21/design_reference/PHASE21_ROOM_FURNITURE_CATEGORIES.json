@@ -1,0 +1,41 @@
+{
+  "schema": "w1529.phase21.source_grounded_contemporary_furnishing_categories.v1",
+  "design_scope": "whole building, inspired by North/B Triplex living and kitchen imagery",
+  "status": "CONCEPT_CATEGORIES_PENDING_ROOM_GEOMETRY_AND_ASSET_VERIFICATION",
+  "source_policy": {
+    "original_north_R14_route_sha256": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d",
+    "local_film_manifest": "LOCAL_VIDEO_SOURCE_CONTACT_MANIFEST.json",
+    "source_reference": "North R14/R15 23fps films and R14 actual native contact sheets",
+    "basement_original_furniture_aesthetic_authority": false,
+    "unreal_calls": 0,
+    "source_files_modified": false
+  },
+  "visually_observed": {
+    "palette": ["warm cream", "soft ivory", "natural light wood", "pale warm stone appearance", "muted terracotta/coral", "fine charcoal/black accents"],
+    "forms": ["low curved sofa", "rounded lounge chair", "pale oval dining table", "slim dark dining chair", "rounded pale stool", "round/disc lighting"],
+    "visible_main_floor_source_clock_30fps_approx": [2200, 2350, 2500, 2800, 2950, 3311, 3350, 3375],
+    "native_R14_contact_confirmed_frames": [3311, 3375],
+    "second_floor_source_limited": true
+  },
+  "proposed_packages_not_existing_inventory": {
+    "living": {"anchors": ["curved ivory sofa", "1-2 rounded accent chairs", "coffee table", "small side tables", "low media/storage unit where appropriate"], "layers": ["rug", "textured cushions", "throw", "art", "books", "ceramic object", "plant"], "priority": "HIGH"},
+    "kitchen": {"anchors": ["scaled backless stools"], "layers": ["small ceramic vessels", "board", "bowl", "coffee/utensil grouping"], "priority": "HIGH"},
+    "dining": {"anchors": ["softly oval pale dining table", "slender dark chairs", "slim sideboard if supported"], "layers": ["low vase", "table setting", "art"], "priority": "HIGH"},
+    "primary_bedroom": {"anchors": ["low upholstered bed", "pair of bedside tables", "reading chair if supported", "bench if supported"], "layers": ["tonal bedding", "rug", "art", "warm lamp"], "priority": "HIGH"},
+    "secondary_guest_bedroom": {"anchors": ["low bed", "compact bedside tables", "optional dresser or desk"], "layers": ["bedding", "small rug", "art", "task or reading light"], "priority": "HIGH"},
+    "office_flex": {"anchors": ["slim wood desk", "ergonomic chair", "small bookshelf", "optional compact sofa"], "layers": ["task lamp", "books", "plant", "art"], "priority": "MEDIUM"},
+    "entry_hall": {"anchors": ["slim console or shelf", "bench if passage allows"], "layers": ["catchall", "art or mirror", "optional runner"], "priority": "MEDIUM"},
+    "bath_powder": {"anchors": ["small stool or storage if spatially supported"], "layers": ["folded towels", "soap", "tray", "one low vessel"], "priority": "LOW"},
+    "basement_rec": {"anchors": ["new contemporary modular sofa", "occasional chair", "low table", "media/reading zone", "optional game setup"], "layers": ["rug", "floor lamp", "books", "art", "organized storage"], "priority": "HIGH", "exclude_original_basement_look": true},
+    "laundry": {"anchors": ["functional bins or baskets"], "layers": ["folded linens", "small closed storage"], "priority": "LOW"},
+    "closet_dressing": {"anchors": ["compact bench if supported"], "layers": ["baskets", "trays"], "priority": "LOW"},
+    "outdoor_terrace": {"anchors": ["pale contemporary weatherproof dining set", "optional lounge grouping"], "layers": ["planters", "lanterns"], "priority": "MEDIUM"}
+  },
+  "design_gates": [
+    "Measure source rooms and verify furniture scale/collision before placing",
+    "Preserve doors, stairs, openings, appliance operation and exit paths",
+    "Verify existing modeled architectural finishes rather than changing them for the styling",
+    "Render native interior views and accept composition separately from collision",
+    "Never infer manufacturer, exact material, or asset existence from low-resolution footage"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "W1529.P21.ExistingFurnitureRemoval.OfflineInventory.v1",
+  "generated_offline_only": true,
+  "source_snapshot": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json",
+  "source_snapshot_sha256": "6a0ea9a333456e0ae56976f2987daff737a812a376152d441de510fad3b3de91",
+  "source_metadata": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase3\\building_inventory_export_2.json",
+  "source_metadata_sha256": "5ecf5c209204c176906ea11d2e9e56054fc5defcba67e3449dc3f0f3d2108909",
+  "metadata_old_sha256": "8c235cabc3405ea1b3bab312f94e2f58fe854875689450e3ca008f5958177e8a",
+  "model_master": "/Game/Wieland1529/L_Site_M4",
+  "snapshot_actors_all_levels": 5181,
+  "metadata_objects": 2585,
+  "mapped_interior_candidate_count": 701,
+  "allow_count": 153,
+  "hold_count": 19,
+  "preserve_count": 529,
+  "source_category_counts": {
+    "Casework": 363,
+    "Generic Models": 168,
+    "Furniture": 148,
+    "Specialty Equipment": 22
+  },
+  "allow_reason_counts": {
+    "REVIT_FURNITURE_LOOSE": 131,
+    "GENERIC_MODEL_LOOSE_LOUNGE_SEATING": 6,
+    "GENERIC_MODEL_CHAIR_SEATPAD": 16
+  },
+  "hold_reason_counts": {
+    "CUSTOM_BANQUETTE_INTEGRATION_UNCERTAIN": 8,
+    "CASEWORK_TRIPOD_STOOL_SOURCE_CLASS": 4,
+    "LOOSE_BICYCLE_OTHER_BELONGINGS": 4,
+    "DISPLAY_BUILT_IN_OR_FREE_STANDING_UNKNOWN": 3
+  },
+  "preserve_reason_counts": {
+    "CASEWORK_INTEGRATED": 359,
+    "INTEGRATED_OR_UNRELATED_GENERIC_MODEL": 142,
+    "FIXED_BATHROOM_ACCESSORY_NOT_FURNITURE": 9,
+    "SPECIALTY_EQUIPMENT_FIXED": 19
+  },
+  "allow_by_unit": {
+    "North penthouse": 24,
+    "South triplex": 38,
+    "South penthouse": 25,
+    "North triplex": 66
+  },
+  "allow_by_floor": {
+    "4th floor": 25,
+    "3rd floor": 24,
+    "1st floor": 70,
+    "2nd floor": 14,
+    "Lower level and grade": 20
+  },
+  "hold_by_unit": {
+    "North penthouse": 4,
+    "South triplex": 5,
+    "South penthouse": 5,
+    "North triplex": 5
+  },
+  "allow_by_unit_floor": {
+    "North penthouse | 4th floor": 12,
+    "North penthouse | 3rd floor": 12,
+    "South triplex | 1st floor": 22,
+    "South triplex | 2nd floor": 7,
+    "South triplex | Lower level and grade": 9,
+    "South penthouse | 4th floor": 13,
+    "South penthouse | 3rd floor": 12,
+    "North triplex | 1st floor": 48,
+    "North triplex | 2nd floor": 7,
+    "North triplex | Lower level and grade": 11
+  },
+  "unmatched_metadata_like_actor_count": 0,
+  "unmatched_metadata_like_actor_sample": [],
+  "protect_all_exterior_surroundings_and_project_combined": true,
+  "classification_method": "Exact unique actor label crosswalk + original category/family + actual existing mesh component visibility and original interior owning level; conservative explicit exclusions",
+  "source_only_caveat": "Saved 2026-11-15 scene census is not a current live Unreal state; all 153 allow paths must pass prime native read-only actor/component/mesh/visibility identity gates immediately before any reversible hide"
+}

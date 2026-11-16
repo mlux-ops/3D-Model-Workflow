@@ -1,0 +1,394 @@
+{
+  "schema": "phase21.1529.room_source_map.offline.v1",
+  "disposition": "SOURCE_UNIT_AND_FURNITURE_ANCHOR_MAP_PASS__ROOM_POLYGONS_AND_NATIVE_CLEARANCE_HOLD",
+  "source_project": "1529 N Wieland Phase3/Phase4 Revit-derived 3D export (source cloud model title 25-006 1527 N Wieland)",
+  "world_units": "centimetres; original UE/source coordinates",
+  "world_origin": "model native UE world, unchanged",
+  "party_wall_source_x_cm": -754.38,
+  "note_on_mirroring": "ZERO mirror formulas or mirrored geometry used in Phase21 outputs; all actor XY/XYZ read directly from named Phase3 source actor row",
+  "unit_labels": "NorthTriplex, SouthTriplex, NorthPenthouse, SouthPenthouse are original Phase4 model ownership labels, not verified cadastral condominium numbers",
+  "B_Triplex_owner_reference": "Owner identifies the previously filmed triplex living/kitchen as the furniture reference; filmed current R14 unit is NorthTriplex. Official B1-to-NorthTriplex permit crosswalk unavailable; label this association provisional, not verified unit title.",
+  "issued_E11_unit_crosswalk": "B2:32 explicitly NorthPenthouse; A2:32 explicitly SouthPenthouse. No certified A1/B1 mapping found in these geometry inventories.",
+  "source_inventory_rows": 2585,
+  "source_geom_rows_retained": 2449,
+  "source_unit_model_floor_records": 12,
+  "source_room_evidence_clusters": 40,
+  "source_bed_anchors": 18,
+  "source_kitchen_sinks": 4,
+  "source_washers": 8,
+  "source_route_centerline_points": 699,
+  "fixed_source_obstacle_boxes": 1323,
+  "native_floor_height_z_cm": {
+    "L": -152.4,
+    "1": 203.2,
+    "2": 528.3,
+    "3": 853.4,
+    "4": 1178.6,
+    "R": 1524.0
+  },
+  "planning_reservations_cm": {
+    "route_centerline_side_each": 45.0,
+    "door_approach_near_AABB": 90.0,
+    "stair_landing_near_AABB": 90.0
+  },
+  "planning_reservation_disclaimer": "Design study minimum buffers, not Chicago Building Code dimensions, egress certification or furnished-fit clearance",
+  "sources": {
+    "source_phase3_actor_aabbs": {
+      "path": "review/phase3/building_groups.csv",
+      "sha256": "89741fa45982f170814d2bb8f849c3ac18b06b2d5d441a69fd02998b4e4ddf73"
+    },
+    "source_phase4_actor_aabbs": {
+      "path": "interior_levels.csv",
+      "sha256": "9d5d82c5b904a28756b5b81878da94afdf225937b898acea64ce4dbacf9ac42d"
+    },
+    "floor_plan_datum": {
+      "path": "owner_review/paths/plans/manifest.json",
+      "sha256": "deaaaf0082b8c763f6520ad30d21478d556ce2b4b5ab02c54a138a197cee5680"
+    },
+    "north_phase11_occupancy_L": {
+      "path": "review/phase11/paths/map_L.json",
+      "sha256": "c5e79b9371084fa4c0b3fc0e98b594c1e5b2dd50fa88d1af128f0990d8e21f28"
+    },
+    "north_phase11_occupancy_1": {
+      "path": "review/phase11/paths/map_1.json",
+      "sha256": "5e3f4445a76e88ea49245a228fefe5a26565a53336173af2913b9c9c63ca8e8f"
+    },
+    "north_phase11_occupancy_2": {
+      "path": "review/phase11/paths/map_2.json",
+      "sha256": "452515226fce99e92a723410a2f2695f645e62c60027b07c263c90b5637e69e9"
+    },
+    "north_phase11_occupancy_3": {
+      "path": "review/phase11/paths/map_3.json",
+      "sha256": "b9a8a28e057a4e989ddc57be538bf70626bd7dc76012b32d1cdaca0b6557965c"
+    },
+    "north_phase11_occupancy_4": {
+      "path": "review/phase11/paths/map_4.json",
+      "sha256": "3315505831b5cd9422073779d39733940f8140c7cec9adad2788e2a9a3962cf9"
+    },
+    "north_phase11_occupancy_R": {
+      "path": "review/phase11/paths/map_R.json",
+      "sha256": "07acee08e9671526ada114ca9f6501f46a2d13269a29cb98272336312b2fc9f6"
+    },
+    "north_triplex_owner_path": {
+      "path": "owner_review/paths/North Triplex R14 Basement Laundry Bath Stair Lighting Corrected.json",
+      "sha256": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d"
+    },
+    "south_penthouse_owner_path": {
+      "path": "owner_review/paths/South Penthouse R14 Third Fourth Roof Focus Corrected.json",
+      "sha256": "19058e66512a1bd11992ac7d85ff3075e34aa420bf65f3392d33f5961e50e85c"
+    },
+    "south_triplex_original_lower_owner_path": {
+      "path": "owner_review/paths/Basement Tour.json",
+      "sha256": "f1bd361a80f951a934b21af351ec07744494498a39a4b278a206007ae3daa0fc"
+    },
+    "north_penthouse_phase11_measured_route": {
+      "path": "review/phase11/paths/penthouse_route.json",
+      "sha256": "0f9bf9574b3cdb95cf773b6179ff862eacd6157a29a51f6bb23a0eeeffc86e2b"
+    },
+    "source_stair_north_triplex": {
+      "path": "review/phase11/paths/triplex_legs.json",
+      "sha256": "c7acd542478809cc38da995e28c5711c9bd13e7041f0edce12f08b33b5f6813a"
+    },
+    "source_stair_north_penthouse": {
+      "path": "review/phase11/paths/penthouse_legs.json",
+      "sha256": "a36c81b6a796121695192db7973b06403fb9ec4fa213184284ffdf2751d0c62d"
+    },
+    "owner_2026_11_16_source_evidence": {
+      "path": "review/phase20/atlas_integration/evidence_qa/basement_paths_r04/AGENT_HANDOFF_READ_ME.md",
+      "sha256": "123e8c8c0f67eefa3d4f23d4e5806e438099857db58e763958018974ae1cf5cf"
+    },
+    "source_verified_electrical_half_identity": {
+      "path": "review/phase20/atlas_integration/source_rcp_r16/registration_r03/READ_ME_FIRST_R03.md",
+      "sha256": "7a14f3e080d4648ebc2919976cee91a43820e60f9372f7b5b9b87132adfcd248"
+    }
+  },
+  "route_sources": [
+    {
+      "unit": "NorthTriplex",
+      "source": "north_triplex_owner_path",
+      "path": "owner_review/paths/North Triplex R14 Basement Laundry Bath Stair Lighting Corrected.json",
+      "sha256": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d",
+      "native_body_passage_certified": false,
+      "status": "R14_OWNER_AUTHORED_DIAGNOSTIC",
+      "floor_owner_points": 249
+    },
+    {
+      "unit": "SouthPenthouse",
+      "source": "south_penthouse_owner_path",
+      "path": "owner_review/paths/South Penthouse R14 Third Fourth Roof Focus Corrected.json",
+      "sha256": "19058e66512a1bd11992ac7d85ff3075e34aa420bf65f3392d33f5961e50e85c",
+      "native_body_passage_certified": false,
+      "status": "R14_OWNER_AUTHORED_DIAGNOSTIC",
+      "floor_owner_points": 366
+    },
+    {
+      "unit": "SouthTriplex",
+      "source": "south_triplex_original_lower_owner_path",
+      "path": "owner_review/paths/Basement Tour.json",
+      "sha256": "f1bd361a80f951a934b21af351ec07744494498a39a4b278a206007ae3daa0fc",
+      "native_body_passage_certified": false,
+      "status": "ORIGINAL_SOUTH_BASEMENT_ONLY",
+      "floor_owner_points": 45
+    },
+    {
+      "unit": "NorthPenthouse",
+      "source": "north_penthouse_phase11_measured_route",
+      "path": "review/phase11/paths/penthouse_route.json",
+      "sha256": "0f9bf9574b3cdb95cf773b6179ff862eacd6157a29a51f6bb23a0eeeffc86e2b",
+      "native_body_passage_certified": false,
+      "status": "PHASE11_NORTH_MEASURED_CAMERA_ROUTE",
+      "floor_owner_points": 39
+    }
+  ],
+  "source_unit_floor_counts": [
+    {
+      "unit": "NorthTriplex",
+      "floor": "L",
+      "floor_z_cm": -152.4,
+      "source_actors": 172,
+      "walls": 40,
+      "doors": 15,
+      "furniture_to_remove": 11,
+      "casework": 5,
+      "plumbing": 4,
+      "source_actor_x_min_cm": -1512.6,
+      "source_actor_y_min_cm": -3115.0,
+      "source_actor_x_max_cm": -726.9,
+      "source_actor_y_max_cm": 3.4,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "R14_OWNER_AUTHORED_DIAGNOSTIC",
+      "phase11_grid": "NORTH_GRID_NATIVE_RAY"
+    },
+    {
+      "unit": "NorthTriplex",
+      "floor": "1",
+      "floor_z_cm": 203.2,
+      "source_actors": 328,
+      "walls": 19,
+      "doors": 4,
+      "furniture_to_remove": 32,
+      "casework": 105,
+      "plumbing": 10,
+      "source_actor_x_min_cm": -1440.6,
+      "source_actor_y_min_cm": -3023.6,
+      "source_actor_x_max_cm": -735.5,
+      "source_actor_y_max_cm": -300.5,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "R14_OWNER_AUTHORED_DIAGNOSTIC",
+      "phase11_grid": "NORTH_GRID_NATIVE_RAY"
+    },
+    {
+      "unit": "NorthTriplex",
+      "floor": "2",
+      "floor_z_cm": 528.3,
+      "source_actors": 213,
+      "walls": 31,
+      "doors": 15,
+      "furniture_to_remove": 7,
+      "casework": 4,
+      "plumbing": 16,
+      "source_actor_x_min_cm": -1494.2,
+      "source_actor_y_min_cm": -2597.7,
+      "source_actor_x_max_cm": -731.5,
+      "source_actor_y_max_cm": -265.2,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "R14_OWNER_AUTHORED_DIAGNOSTIC",
+      "phase11_grid": "NORTH_GRID_NATIVE_RAY"
+    },
+    {
+      "unit": "SouthTriplex",
+      "floor": "L",
+      "floor_z_cm": -152.4,
+      "source_actors": 178,
+      "walls": 36,
+      "doors": 13,
+      "furniture_to_remove": 9,
+      "casework": 4,
+      "plumbing": 5,
+      "source_actor_x_min_cm": -781.9,
+      "source_actor_y_min_cm": -3115.0,
+      "source_actor_x_max_cm": 1.0,
+      "source_actor_y_max_cm": 3.4,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "ORIGINAL_SOUTH_BASEMENT_ONLY",
+      "phase11_grid": "NO_VERIFIED_SOUTH_GRID"
+    },
+    {
+      "unit": "SouthTriplex",
+      "floor": "1",
+      "floor_z_cm": 203.2,
+      "source_actors": 320,
+      "walls": 19,
+      "doors": 5,
+      "furniture_to_remove": 22,
+      "casework": 106,
+      "plumbing": 10,
+      "source_actor_x_min_cm": -775.6,
+      "source_actor_y_min_cm": -3023.6,
+      "source_actor_x_max_cm": -68.2,
+      "source_actor_y_max_cm": -300.5,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "NO_OWNER_SOURCE_ROUTE",
+      "phase11_grid": "NO_VERIFIED_SOUTH_GRID"
+    },
+    {
+      "unit": "SouthTriplex",
+      "floor": "2",
+      "floor_z_cm": 528.3,
+      "source_actors": 224,
+      "walls": 28,
+      "doors": 15,
+      "furniture_to_remove": 7,
+      "casework": 2,
+      "plumbing": 11,
+      "source_actor_x_min_cm": -770.6,
+      "source_actor_y_min_cm": -2592.4,
+      "source_actor_x_max_cm": -16.3,
+      "source_actor_y_max_cm": -265.2,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "NO_OWNER_SOURCE_ROUTE",
+      "phase11_grid": "NO_VERIFIED_SOUTH_GRID"
+    },
+    {
+      "unit": "NorthPenthouse",
+      "floor": "3",
+      "floor_z_cm": 853.4,
+      "source_actors": 266,
+      "walls": 35,
+      "doors": 17,
+      "furniture_to_remove": 13,
+      "casework": 7,
+      "plumbing": 17,
+      "source_actor_x_min_cm": -1502.4,
+      "source_actor_y_min_cm": -2571.7,
+      "source_actor_x_max_cm": -734.0,
+      "source_actor_y_max_cm": -319.1,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "PHASE11_NORTH_MEASURED_CAMERA_ROUTE",
+      "phase11_grid": "NORTH_GRID_NATIVE_RAY"
+    },
+    {
+      "unit": "NorthPenthouse",
+      "floor": "4",
+      "floor_z_cm": 1178.6,
+      "source_actors": 222,
+      "walls": 17,
+      "doors": 4,
+      "furniture_to_remove": 16,
+      "casework": 42,
+      "plumbing": 10,
+      "source_actor_x_min_cm": -1436.7,
+      "source_actor_y_min_cm": -2571.7,
+      "source_actor_x_max_cm": -733.9,
+      "source_actor_y_max_cm": -301.7,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "PHASE11_NORTH_MEASURED_CAMERA_ROUTE",
+      "phase11_grid": "NORTH_GRID_NATIVE_RAY"
+    },
+    {
+      "unit": "NorthPenthouse",
+      "floor": "R",
+      "floor_z_cm": 1524.0,
+      "source_actors": 30,
+      "walls": 7,
+      "doors": 2,
+      "furniture_to_remove": 0,
+      "casework": 0,
+      "plumbing": 0,
+      "source_actor_x_min_cm": -1434.2,
+      "source_actor_y_min_cm": -2505.7,
+      "source_actor_x_max_cm": -751.8,
+      "source_actor_y_max_cm": -337.2,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "PHASE11_NORTH_MEASURED_CAMERA_ROUTE",
+      "phase11_grid": "NORTH_GRID_NATIVE_RAY"
+    },
+    {
+      "unit": "SouthPenthouse",
+      "floor": "3",
+      "floor_z_cm": 853.4,
+      "source_actors": 137,
+      "walls": 32,
+      "doors": 17,
+      "furniture_to_remove": 13,
+      "casework": 4,
+      "plumbing": 13,
+      "source_actor_x_min_cm": -745.8,
+      "source_actor_y_min_cm": -2571.7,
+      "source_actor_x_max_cm": -73.5,
+      "source_actor_y_max_cm": -319.1,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "R14_OWNER_AUTHORED_DIAGNOSTIC",
+      "phase11_grid": "NO_VERIFIED_SOUTH_GRID"
+    },
+    {
+      "unit": "SouthPenthouse",
+      "floor": "4",
+      "floor_z_cm": 1178.6,
+      "source_actors": 211,
+      "walls": 14,
+      "doors": 4,
+      "furniture_to_remove": 18,
+      "casework": 45,
+      "plumbing": 10,
+      "source_actor_x_min_cm": -764.5,
+      "source_actor_y_min_cm": -2571.7,
+      "source_actor_x_max_cm": -70.8,
+      "source_actor_y_max_cm": -303.0,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "R14_OWNER_AUTHORED_DIAGNOSTIC",
+      "phase11_grid": "NO_VERIFIED_SOUTH_GRID"
+    },
+    {
+      "unit": "SouthPenthouse",
+      "floor": "R",
+      "floor_z_cm": 1524.0,
+      "source_actors": 24,
+      "walls": 9,
+      "doors": 2,
+      "furniture_to_remove": 0,
+      "casework": 0,
+      "plumbing": 0,
+      "source_actor_x_min_cm": -751.8,
+      "source_actor_y_min_cm": -2505.7,
+      "source_actor_x_max_cm": -74.6,
+      "source_actor_y_max_cm": -342.2,
+      "coverage": "source-owner actor AABB extents, NOT a floor/room footprint polygon",
+      "room_polygon_status": "MISSING_REVIT_ROOM_BOUNDARIES",
+      "route_source_status": "R14_OWNER_AUTHORED_DIAGNOSTIC",
+      "phase11_grid": "NO_VERIFIED_SOUTH_GRID"
+    }
+  ],
+  "native_only_holds": [
+    "No Revit Rooms/Areas/Spaces polygons or exact room names in Phase3 actor category inventory",
+    "Phase11 x=-1430..-740 occupancy grids are ONLY surveyed for North geometry; no independently measured South occupancy grids; no reflection accepted",
+    "Source floor slab actors are Common to building and span unit halves; their axis-aligned boxes include possible penetrations and are not exact positive floor support",
+    "Original source furniture is slated for removal; ray-blocked Phase11 cells and existing furniture envelopes are not certified open after removal",
+    "Source route camera centerline is not a person-sized swept-body clearance and not necessarily the shortest egress path",
+    "Imported door AABBs do not establish actual leaf swing, clear opening or full circulation clearance",
+    "Third/fourth/roof rooms other than source beds/kitchen/terrace have unlocated use and polygon, including penthouse indoor living/dining",
+    "Potential native mesh export mismatches and combined wall boxes require prime remeasurement before setting final furniture Z/rotation/clearances"
+  ],
+  "image_files": [
+    "PHASE21_ACTUAL_ACTOR_MAP_FLOOR_L.png",
+    "PHASE21_ACTUAL_ACTOR_MAP_FLOOR_1.png",
+    "PHASE21_ACTUAL_ACTOR_MAP_FLOOR_2.png",
+    "PHASE21_ACTUAL_ACTOR_MAP_FLOOR_3.png",
+    "PHASE21_ACTUAL_ACTOR_MAP_FLOOR_4.png",
+    "PHASE21_ACTUAL_ACTOR_MAP_FLOOR_R.png"
+  ],
+  "editor_calls": 0,
+  "source_model_changes": 0,
+  "source_route_changes": 0
+}
