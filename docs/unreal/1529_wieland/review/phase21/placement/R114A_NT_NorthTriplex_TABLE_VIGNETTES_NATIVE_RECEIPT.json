@@ -1,0 +1,393 @@
+{
+  "schema": "phase21.r111.native_dining_coffee_source_styling.v1",
+  "created_utc": "2026-11-16T23:02:14.729744+00:00",
+  "pid": 12216,
+  "status": "PASS_TABLETOP_VIGNETTES_NATIVE_NAMED_SAVED",
+  "unit": "NorthTriplex",
+  "source_tables": 5,
+  "source_tables_styled": 5,
+  "actual_new_actors": 18,
+  "vignettes": 7,
+  "skipped": [
+    {
+      "label": "P21_NEWFURN_NorthTriplex_COFFEE_StaticMeshActor_1686",
+      "reason": "NO_SEPARATE_FLAT_SOURCE_SURFACE_FOR_VASE"
+    }
+  ],
+  "native_source_sha256": {
+    "R39A_NT_DINING_FIRST_ACTUAL_NATIVE_FURNISHING_RECEIPT.json": "dd260224c4201b3e33a9500e63c8462fc9cee77f820d6b25850209225c7a5bc3",
+    "R39B_NT_LIVING_MID_ACTUAL_NATIVE_FURNISHING_RECEIPT.json": "91ed39ceec341c6b865fc3089b38ef97658eee511340a875b868d00d5af450bf",
+    "R39C_NT_LIVING_FINISH_ACTUAL_NATIVE_FURNISHING_RECEIPT.json": "81c3f77e6c6efabd6c407f046247a862e722f9022e11f419464fc070e4fe7101",
+    "R39D_NT_REMAINING_ACTUAL_NATIVE_FURNISHING_RECEIPT.json": "51789a7d1f8252d46a83604e67d999e8689d3893eaa4aa45f06745e0640056e3"
+  },
+  "actor_records": [
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_189",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_0_LOW_STONE_CENTERPIECE",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_36",
+      "role": "DINING",
+      "mesh": "Cylinder",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_Porcelain__Ivory",
+      "dimensions_cm": [
+        16.0,
+        16.0,
+        3.0
+      ],
+      "position_cm": [
+        -1152.534,
+        -2878.934,
+        280.22
+      ],
+      "source_top_cm": 278.72,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_191",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_0_SCULPTURAL_OLIVE_OBJECT",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_36",
+      "role": "DINING",
+      "mesh": "Sphere",
+      "material": "/Game/Wieland1529/Materials/Candidates/MI_W1529_C_BNQ26_Smoky_Olive_Upholstery",
+      "dimensions_cm": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "position_cm": [
+        -1155.534,
+        -2877.134,
+        284.22
+      ],
+      "source_top_cm": 278.72,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_192",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_0_EARTH_CERAMIC_OBJECT",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_36",
+      "role": "DINING",
+      "mesh": "Sphere",
+      "material": "/Game/Wieland1529/Materials/Candidates/MI_W1529_C_ETH_Fabric_Barrow_Ginger",
+      "dimensions_cm": [
+        5.5,
+        5.5,
+        5.5
+      ],
+      "position_cm": [
+        -1149.534,
+        -2878.934,
+        284.47
+      ],
+      "source_top_cm": 278.72,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_193",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_0_ACCENT_WARM_GOLD_OBJECT",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_36",
+      "role": "DINING",
+      "mesh": "Sphere",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_BNQ26_Satin_Warm_Bronze",
+      "dimensions_cm": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "position_cm": [
+        -1152.534,
+        -2881.434,
+        283.72
+      ],
+      "source_top_cm": 278.72,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_194",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_1_OAK_ART_BOOK",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_45",
+      "role": "BOOKS",
+      "mesh": "Cube",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_ETH_Oak_Natural",
+      "dimensions_cm": [
+        15.0,
+        10.0,
+        2.1
+      ],
+      "position_cm": [
+        -1229.369,
+        -1831.378,
+        234.65
+      ],
+      "source_top_cm": 233.6,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_195",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_1_LINEN_ART_BOOK",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_45",
+      "role": "BOOKS",
+      "mesh": "Cube",
+      "material": "/Game/Wieland1529/Materials/Candidates/MI_W1529_C_Fabric-_Bernhardt_Design_-_White_Linen",
+      "dimensions_cm": [
+        13.8,
+        9.0,
+        1.6
+      ],
+      "position_cm": [
+        -1229.369,
+        -1831.378,
+        236.5
+      ],
+      "source_top_cm": 233.6,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_197",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_2_CERAMIC_SCULPTURAL_VASE",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_45",
+      "role": "VASE",
+      "mesh": "Cylinder",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_Porcelain__Ivory",
+      "dimensions_cm": [
+        9.0,
+        9.0,
+        13.0
+      ],
+      "position_cm": [
+        -1229.369,
+        -1787.378,
+        240.1
+      ],
+      "source_top_cm": 233.6,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_198",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_2_BRONZE_VASE_LIP",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_45",
+      "role": "VASE",
+      "mesh": "Cylinder",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_BNQ26_Satin_Warm_Bronze",
+      "dimensions_cm": [
+        9.4,
+        9.4,
+        1.0
+      ],
+      "position_cm": [
+        -1229.369,
+        -1787.378,
+        247.1
+      ],
+      "source_top_cm": 233.6,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_199",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_3_LOW_STONE_CENTERPIECE",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_61",
+      "role": "DINING",
+      "mesh": "Cylinder",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_Porcelain__Ivory",
+      "dimensions_cm": [
+        16.0,
+        16.0,
+        3.0
+      ],
+      "position_cm": [
+        -1275.565,
+        -1281.411,
+        276.9
+      ],
+      "source_top_cm": 275.4,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_200",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_3_SCULPTURAL_OLIVE_OBJECT",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_61",
+      "role": "DINING",
+      "mesh": "Sphere",
+      "material": "/Game/Wieland1529/Materials/Candidates/MI_W1529_C_BNQ26_Smoky_Olive_Upholstery",
+      "dimensions_cm": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "position_cm": [
+        -1278.565,
+        -1279.611,
+        280.9
+      ],
+      "source_top_cm": 275.4,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_201",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_3_EARTH_CERAMIC_OBJECT",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_61",
+      "role": "DINING",
+      "mesh": "Sphere",
+      "material": "/Game/Wieland1529/Materials/Candidates/MI_W1529_C_ETH_Fabric_Barrow_Ginger",
+      "dimensions_cm": [
+        5.5,
+        5.5,
+        5.5
+      ],
+      "position_cm": [
+        -1272.565,
+        -1281.411,
+        281.15
+      ],
+      "source_top_cm": 275.4,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_202",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_3_ACCENT_WARM_GOLD_OBJECT",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_61",
+      "role": "DINING",
+      "mesh": "Sphere",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_BNQ26_Satin_Warm_Bronze",
+      "dimensions_cm": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "position_cm": [
+        -1275.565,
+        -1283.911,
+        280.4
+      ],
+      "source_top_cm": 275.4,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_203",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_4_OAK_ART_BOOK",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_85",
+      "role": "BOOKS",
+      "mesh": "Cube",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_ETH_Oak_Natural",
+      "dimensions_cm": [
+        15.0,
+        10.0,
+        2.1
+      ],
+      "position_cm": [
+        -1240.257,
+        -2273.388,
+        -115.155
+      ],
+      "source_top_cm": -116.205,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_204",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_4_LINEN_ART_BOOK",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_85",
+      "role": "BOOKS",
+      "mesh": "Cube",
+      "material": "/Game/Wieland1529/Materials/Candidates/MI_W1529_C_Fabric-_Bernhardt_Design_-_White_Linen",
+      "dimensions_cm": [
+        13.8,
+        9.0,
+        1.6
+      ],
+      "position_cm": [
+        -1240.257,
+        -2273.388,
+        -113.305
+      ],
+      "source_top_cm": -116.205,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_205",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_5_CERAMIC_SCULPTURAL_VASE",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_85",
+      "role": "VASE",
+      "mesh": "Cylinder",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_Porcelain__Ivory",
+      "dimensions_cm": [
+        9.0,
+        9.0,
+        13.0
+      ],
+      "position_cm": [
+        -1196.257,
+        -2273.388,
+        -109.705
+      ],
+      "source_top_cm": -116.205,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_206",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_5_BRONZE_VASE_LIP",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_85",
+      "role": "VASE",
+      "mesh": "Cylinder",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_BNQ26_Satin_Warm_Bronze",
+      "dimensions_cm": [
+        9.4,
+        9.4,
+        1.0
+      ],
+      "position_cm": [
+        -1196.257,
+        -2273.388,
+        -102.705
+      ],
+      "source_top_cm": -116.205,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_207",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_6_OAK_ART_BOOK",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_87",
+      "role": "BOOKS",
+      "mesh": "Cube",
+      "material": "/Game/Wieland1529/Materials/Rebuilt/MI_W1529_R_ETH_Oak_Natural",
+      "dimensions_cm": [
+        15.0,
+        10.0,
+        2.1
+      ],
+      "position_cm": [
+        -1238.664,
+        -2105.323,
+        -115.155
+      ],
+      "source_top_cm": -116.205,
+      "collision_off": true
+    },
+    {
+      "actor": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_208",
+      "label": "P21_TABLETOP_R114A_NT_NorthTriplex_6_LINEN_ART_BOOK",
+      "source_table": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21.L_W1529_NorthTriplex_P21:PersistentLevel.StaticMeshActor_87",
+      "role": "BOOKS",
+      "mesh": "Cube",
+      "material": "/Game/Wieland1529/Materials/Candidates/MI_W1529_C_Fabric-_Bernhardt_Design_-_White_Linen",
+      "dimensions_cm": [
+        13.8,
+        9.0,
+        1.6
+      ],
+      "position_cm": [
+        -1238.664,
+        -2105.323,
+        -113.305
+      ],
+      "source_top_cm": -116.205,
+      "collision_off": true
+    }
+  ],
+  "named_saved_unit": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_NorthTriplex_P21",
+  "saved_map_sha256": "646c0b40bb6e09f694791658622d1b6721a4a8aed82efca6876473a18cba5eee",
+  "originals_and_other_unit_maps_unchanged": true,
+  "material_assets_modified": 0,
+  "new_asset_imports": 0,
+  "save_all": false,
+  "window_operations": 0,
+  "error": null
+}
