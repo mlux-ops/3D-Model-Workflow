@@ -37,7 +37,8 @@ def run():
         if actor.get_level().get_outermost().get_name()!=R15:
             raise RuntimeError("Unexpected R15 actor level "+label)
         oldmesh=component.get_editor_property("static_mesh")
-        if oldmesh is None or label not in oldmesh.get_path_name():
+        expected_suffix=label.removeprefix("R15_PART_")
+        if oldmesh is None or expected_suffix not in oldmesh.get_path_name():
             raise RuntimeError("Unexpected source mesh for "+label)
         copied=unreal.load_asset(asset)
         if copied is None:raise RuntimeError("Not imported "+asset)
