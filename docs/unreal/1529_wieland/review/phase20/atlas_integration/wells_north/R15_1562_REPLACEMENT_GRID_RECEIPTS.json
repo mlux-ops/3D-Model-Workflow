@@ -1,0 +1,314 @@
+{
+  "strategy": "Swap four grouped R15 grid actor meshes to copy-only versions lacking E1562 triangles, then enable separate imported 1562 GLB once, at P17 777737 pivot; never leave full original grid parts visible simultaneously.",
+  "new_1562_mesh": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wells_north\\P17RZ_777737_1562_Wells_Foxtrot_Frontage_REPLACEMENT.glb",
+  "source_1562_actor": "P17Z_777737",
+  "source_1562_pivot_cm": [
+    -8959.23,
+    -5016.7,
+    57.54
+  ],
+  "r15_grid_actor_offset_cm": [
+    15482.32,
+    5053.7,
+    0.0
+  ],
+  "parts": [
+    {
+      "original_actor_label": "R15_PART_opaque_xm06_yp02_part01",
+      "source_npz": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase7\\fit\\raw\\R15_PART_opaque_xm06_yp02_part01.npz",
+      "copy_glb": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wells_north\\R15_PART_opaque_xm06_yp02_part01_WITHOUT_1562_COPY.glb",
+      "copy_bytes": 172912,
+      "action": "replace_with_copy",
+      "original_actor_transform_cm": [
+        15482.32,
+        5053.7,
+        0.0
+      ],
+      "original_triangles": 4514,
+      "removed_1562_triangles": 80,
+      "remaining_triangles": 4434,
+      "removed_source_slots": [
+        {
+          "index": 0,
+          "name": "R15S_A_E1562_brick_common"
+        },
+        {
+          "index": 1,
+          "name": "R15S_A_E1562_limestone"
+        },
+        {
+          "index": 2,
+          "name": "R15S_A_E1562_metal"
+        }
+      ],
+      "retained_source_slots": [
+        {
+          "source_slot": 3,
+          "slot_name": "R15S_WLD_CTX_BLDG_brick_common_003",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_sexkaitb_UV",
+          "triangles": 218
+        },
+        {
+          "source_slot": 4,
+          "slot_name": "R15S_A_wells_1548_304917_0_metal",
+          "source_material": "/Game/Wieland/R14/A_wells_1548_304917_0_metal",
+          "triangles": 34
+        },
+        {
+          "source_slot": 5,
+          "slot_name": "R15S_A_wells_1548_304917_0_wells_paint_gray",
+          "source_material": "/Game/Wieland/R14/A_wells_1548_304917_0_wells_paint_gray",
+          "triangles": 16
+        },
+        {
+          "source_slot": 6,
+          "slot_name": "R15S_A_wells_1548_304917_0_wells_stone",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_limestone_continuous_World",
+          "triangles": 4
+        },
+        {
+          "source_slot": 7,
+          "slot_name": "R15S_A_wells_1550_815219_0_limestone",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_limestone_continuous_World",
+          "triangles": 48
+        },
+        {
+          "source_slot": 8,
+          "slot_name": "R15S_WLD_CTX_BLDG_concrete_003",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_concrete_floor_03_UV",
+          "triangles": 20
+        },
+        {
+          "source_slot": 9,
+          "slot_name": "R15S_A_wells_1550_815219_0_roof",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_bitumen_UV",
+          "triangles": 2
+        },
+        {
+          "source_slot": 10,
+          "slot_name": "R15S_A_wells_1550_815219_0_metal",
+          "source_material": "/Game/Wieland/R14/A_wells_1550_815219_0_metal",
+          "triangles": 516
+        },
+        {
+          "source_slot": 11,
+          "slot_name": "R15S_A_wells_1550_815219_0_wells_paint_gray",
+          "source_material": "/Game/Wieland/R14/A_wells_1550_815219_0_wells_paint_gray",
+          "triangles": 120
+        },
+        {
+          "source_slot": 12,
+          "slot_name": "R15S_A_wells_1550_815219_0_wells_stone",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_limestone_continuous_World",
+          "triangles": 24
+        },
+        {
+          "source_slot": 13,
+          "slot_name": "R15S_A_wells_1552_304450_0_brick_red",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_sexkaitb_UV",
+          "triangles": 612
+        },
+        {
+          "source_slot": 14,
+          "slot_name": "R15S_A_wells_1552_304450_0_limestone",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_limestone_continuous_World",
+          "triangles": 72
+        },
+        {
+          "source_slot": 15,
+          "slot_name": "R15S_A_wells_1552_304450_0_roof",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_bitumen_UV",
+          "triangles": 8
+        },
+        {
+          "source_slot": 16,
+          "slot_name": "R15S_A_wells_1552_304450_0_metal",
+          "source_material": "/Game/Wieland/R14/A_wells_1552_304450_0_metal",
+          "triangles": 876
+        },
+        {
+          "source_slot": 17,
+          "slot_name": "R15S_A_wells_1552_304450_0_wells_awning",
+          "source_material": "/Game/Wieland/R14/A_wells_1552_304450_0_wells_awning",
+          "triangles": 24
+        },
+        {
+          "source_slot": 18,
+          "slot_name": "R15S_A_wells_1552_304450_0_wells_stone",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_limestone_continuous_World",
+          "triangles": 72
+        },
+        {
+          "source_slot": 19,
+          "slot_name": "R15S_WLD_CTX_BLDG_brick_buff",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_yellow_brick_UV",
+          "triangles": 254
+        },
+        {
+          "source_slot": 20,
+          "slot_name": "R15S_WLD_CTX_BLDG_limestone",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_limestone_continuous_World",
+          "triangles": 640
+        },
+        {
+          "source_slot": 21,
+          "slot_name": "R15S_WLD_CTX_BLDG_concrete",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_concrete_floor_03_UV",
+          "triangles": 36
+        },
+        {
+          "source_slot": 22,
+          "slot_name": "R15S_WLD_CTX_BLDG_metal",
+          "source_material": "/Game/Wieland/R14/WLD_CTX_BLDG_metal",
+          "triangles": 838
+        }
+      ],
+      "critical_import_note": "The GLB preserves R15 mesh-local metre coords and ORIGINAL R15 actor transform. Match retained source slots by the explicit slotNN names; do not automatically reuse compacted GLB slot indices on original actor."
+    },
+    {
+      "original_actor_label": "R15_PART_opaque_xm07_yp02_part01",
+      "source_npz": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase7\\fit\\raw\\R15_PART_opaque_xm07_yp02_part01.npz",
+      "copy_glb": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wells_north\\R15_PART_opaque_xm07_yp02_part01_WITHOUT_1562_COPY.glb",
+      "copy_bytes": 8636,
+      "action": "replace_with_copy",
+      "original_actor_transform_cm": [
+        15482.32,
+        5053.7,
+        0.0
+      ],
+      "original_triangles": 316,
+      "removed_1562_triangles": 308,
+      "remaining_triangles": 8,
+      "removed_source_slots": [
+        {
+          "index": 0,
+          "name": "R15S_A_E1562_brick_common"
+        },
+        {
+          "index": 1,
+          "name": "R15S_A_E1562_limestone"
+        },
+        {
+          "index": 3,
+          "name": "R15S_A_E1562_roof"
+        },
+        {
+          "index": 4,
+          "name": "R15S_A_E1562_metal"
+        },
+        {
+          "index": 5,
+          "name": "R15S_A_E1562_door_paint"
+        }
+      ],
+      "retained_source_slots": [
+        {
+          "source_slot": 2,
+          "slot_name": "R15S_WLD_CTX_BLDG_concrete_001",
+          "source_material": "/Game/Wieland/R15_Materials/Production/MI_R15_concrete_floor_03_UV",
+          "triangles": 8
+        }
+      ],
+      "critical_import_note": "The GLB preserves R15 mesh-local metre coords and ORIGINAL R15 actor transform. Match retained source slots by the explicit slotNN names; do not automatically reuse compacted GLB slot indices on original actor."
+    },
+    {
+      "original_actor_label": "R15_PART_glass_xm06_yp02_part01",
+      "source_npz": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase7\\fit\\raw\\R15_PART_glass_xm06_yp02_part01.npz",
+      "copy_glb": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wells_north\\R15_PART_glass_xm06_yp02_part01_WITHOUT_1562_COPY.glb",
+      "copy_bytes": 18852,
+      "action": "replace_with_copy",
+      "original_actor_transform_cm": [
+        15482.32,
+        5053.7,
+        0.0
+      ],
+      "original_triangles": 390,
+      "removed_1562_triangles": 2,
+      "remaining_triangles": 388,
+      "removed_source_slots": [
+        {
+          "index": 0,
+          "name": "R15S_A_E1562_glass"
+        }
+      ],
+      "retained_source_slots": [
+        {
+          "source_slot": 1,
+          "slot_name": "R15S_A_wells_1548_304917_0_glaze_1",
+          "source_material": "/Game/Wieland/R15_Materials/MI_R15_Glass_Blue",
+          "triangles": 2
+        },
+        {
+          "source_slot": 2,
+          "slot_name": "R15S_A_wells_1550_815219_0_glass",
+          "source_material": "/Game/Wieland/R15_Materials/MI_R15_Glass_Clear",
+          "triangles": 48
+        },
+        {
+          "source_slot": 3,
+          "slot_name": "R15S_A_wells_1550_815219_0_glaze_0",
+          "source_material": "/Game/Wieland/R15_Materials/MI_R15_Glass_Blue",
+          "triangles": 24
+        },
+        {
+          "source_slot": 4,
+          "slot_name": "R15S_A_wells_1550_815219_0_glaze_2",
+          "source_material": "/Game/Wieland/R15_Materials/MI_R15_Glass_Blue",
+          "triangles": 12
+        },
+        {
+          "source_slot": 5,
+          "slot_name": "R15S_A_wells_1552_304450_0_glass",
+          "source_material": "/Game/Wieland/R15_Materials/MI_R15_Glass_Clear",
+          "triangles": 72
+        },
+        {
+          "source_slot": 6,
+          "slot_name": "R15S_A_wells_1552_304450_0_glaze_0",
+          "source_material": "/Game/Wieland/R15_Materials/MI_R15_Glass_Blue",
+          "triangles": 24
+        },
+        {
+          "source_slot": 7,
+          "slot_name": "R15S_A_wells_1552_304450_0_glaze_1",
+          "source_material": "/Game/Wieland/R15_Materials/MI_R15_Glass_Blue",
+          "triangles": 36
+        },
+        {
+          "source_slot": 8,
+          "slot_name": "R15S_WLD_CTX_BLDG_glass",
+          "source_material": "/Game/Wieland/R15_Materials/MI_R15_Glass_Clear",
+          "triangles": 170
+        }
+      ],
+      "critical_import_note": "The GLB preserves R15 mesh-local metre coords and ORIGINAL R15 actor transform. Match retained source slots by the explicit slotNN names; do not automatically reuse compacted GLB slot indices on original actor."
+    },
+    {
+      "original_actor_label": "R15_PART_glass_xm07_yp02_part01",
+      "source_npz": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase7\\fit\\raw\\R15_PART_glass_xm07_yp02_part01.npz",
+      "copy_glb": null,
+      "copy_bytes": 0,
+      "action": "hide_actor_entirely",
+      "original_actor_transform_cm": [
+        15482.32,
+        5053.7,
+        0.0
+      ],
+      "original_triangles": 22,
+      "removed_1562_triangles": 22,
+      "remaining_triangles": 0,
+      "removed_source_slots": [
+        {
+          "index": 0,
+          "name": "R15S_A_E1562_glass"
+        },
+        {
+          "index": 1,
+          "name": "R15S_A_E1562_glass_dim"
+        }
+      ],
+      "retained_source_slots": [],
+      "critical_import_note": "The GLB preserves R15 mesh-local metre coords and ORIGINAL R15 actor transform. Match retained source slots by the explicit slotNN names; do not automatically reuse compacted GLB slot indices on original actor."
+    }
+  ]
+}
