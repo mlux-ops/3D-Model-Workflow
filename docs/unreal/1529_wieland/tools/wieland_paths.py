@@ -211,6 +211,10 @@ def plan(p):
     stretch ends at a pause, at a floor change, and at the end of the path."""
     fps = int(p["fps"])
     v = float(p["speed_m_per_s"]) * 100.0
+    look_ahead_cm = float(p.get("look_ahead_cm", LOOK_AHEAD_CM))
+    look_tau_s = float(p.get("look_tau_s", LOOK_TAU_S))
+    if not (50.0 <= look_ahead_cm <= 400.0 and 0.2 <= look_tau_s <= 2.5):
+        raise ValueError("Camera smoothing settings out of supported bounds")
     segs = _segments(p)
     pts_meta = p["points"]
     locs, seg_of = [], []
@@ -279,7 +283,7 @@ def plan(p):
             pitch = float(look.get("pitch_deg", 0.0))
         else:
             ahead, dist, j = q, 0.0, f
-            while j + 1 < len(locs) and dist < LOOK_AHEAD_CM:
+            while j + 1 < len(locs) and dist < look_ahead_cm:
                 dist += math.dist(locs[j], locs[j + 1])
                 j += 1
                 ahead = locs[j]
@@ -296,8 +300,8 @@ def plan(p):
                 yaw += 360.0
         yaws.append(yaw)
         pitches.append(pitch)
-    yaws = _smooth(yaws, LOOK_TAU_S * fps)
-    pitches = _smooth(pitches, LOOK_TAU_S * fps)
+    yaws = _smooth(yaws, look_tau_s * fps)
+    pitches = _smooth(pitches, look_tau_s * fps)
     frames = [{"f": f, "loc": [round(c, 2) for c in q], "rot": [round(pi, 3), round(ya, 3), 0.0], "segment": seg_of[f]}
               for f, (q, pi, ya) in enumerate(zip(locs, pitches, yaws))]
     steps = [math.dist(a["loc"], b["loc"]) for a, b in zip(frames, frames[1:])] or [0.0]
