@@ -1,0 +1,81 @@
+{
+  "schema": "phase20.r18.bath_native_static_visual_receipt.v1",
+  "created_utc": "2026-11-16T10:25:00.823913+00:00",
+  "world": "/Game/Wieland1529/L_Site_M4",
+  "scene_mutations": false,
+  "route_mutations": false,
+  "source_revisions_applied": 0,
+  "capture_kind": "Native Unreal editor viewport temporary transform returned to original, plus independently identified offscreen Lit diagnostic. No native Movie Render Queue frame replacements.",
+  "original_north_sha256": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d",
+  "original_south_sha256": "19058e66512a1bd11992ac7d85ff3075e34aa420bf65f3392d33f5961e50e85c",
+  "captures": [
+    {
+      "bath": "north",
+      "path": "docs/unreal/1529_wieland/review/phase20/prime_r07_native/R18_BATH_NATIVE_OFFSCREEN_PROBE/R18_NORTH_R14_POINT168_VIEWPORT_FOV84_PROBE.png",
+      "sha256": "c796605fad2629c3ce0af2f12b118da2dc250a2668664c0fd0e8f0d49428f5b8",
+      "size_bytes": 3118882,
+      "pixel_resolution": [
+        2038,
+        1130
+      ],
+      "eye_xyz_cm": [
+        -1271,
+        -2438,
+        688
+      ],
+      "camera_yaw_pitch_deg": [
+        -171.21,
+        -42.24
+      ],
+      "visual_observation": "Viewport capture preserves existing 84-degree editor camera and scene post-process; visually sink/toilet/window dominate and mirror/shower not verified."
+    },
+    {
+      "bath": "south",
+      "path": "docs/unreal/1529_wieland/review/phase20/prime_r07_native/R18_BATH_NATIVE_OFFSCREEN_PROBE/R18_SOUTH_R14_POINT18_VIEWPORT_FOV84_PROBE.png",
+      "sha256": "47b77ea1b91749266c594b1f9836e3b5c6b54f9215f59638380333c02e838d30",
+      "size_bytes": 3472636,
+      "pixel_resolution": [
+        2038,
+        1130
+      ],
+      "eye_xyz_cm": [
+        -263,
+        -2335,
+        1013
+      ],
+      "camera_yaw_pitch_deg": [
+        -46.98,
+        -30.38
+      ],
+      "visual_observation": "Viewport shows vanity cabinet/toilet/window; no verified mirror, sconce or shower."
+    },
+    {
+      "bath": "south_offscreen",
+      "path": "docs/unreal/1529_wieland/review/phase20/prime_r07_native/R18_BATH_NATIVE_OFFSCREEN_PROBE/R18_SOUTH_R14_POINT18_ORIGINAL_EYE_CORRECTED_SINK_AIM_NATIVE_1920x1080.png",
+      "sha256": "ec6014603db2518ae6abfbf976fd02c6c444a47d1804889965b2a75525596b95",
+      "size_bytes": 1928373,
+      "pixel_resolution": [
+        1920,
+        1080
+      ],
+      "eye_xyz_cm": [
+        -263,
+        -2335,
+        1013
+      ],
+      "camera_yaw_pitch_deg": [
+        -46.98,
+        -30.38
+      ],
+      "visual_observation": "Offscreen Lit scene capture, severe overexposure, not matched source EV and not suitable for visual acceptance."
+    }
+  ],
+  "acceptance": "HOLD",
+  "blocking_evidence": [
+    "No verified sink triangle ray intersection at candidate target",
+    "North door full-body original access obstructed",
+    "No room-valid continuous entry/exit path",
+    "Native views do not visually establish complete requested vanity/mirror/sconce/shower sequence",
+    "No new accepted owner route or final film"
+  ]
+}

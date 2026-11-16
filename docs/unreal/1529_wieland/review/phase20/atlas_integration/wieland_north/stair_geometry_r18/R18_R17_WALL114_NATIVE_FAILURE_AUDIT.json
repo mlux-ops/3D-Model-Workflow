@@ -1,0 +1,4615 @@
+{
+  "schema": "phase20.north.r18.offline_native_r17_failure_audit.v1",
+  "R17_source_result": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wieland_north\\stair_geometry_r17\\R17_WALL114_LOCAL_XY_NATIVE_PROOF_RESULT.json",
+  "R17_source_sha256": "077a54b30c825af650ea541cbf8581844a7cb5e09c7fa5453cd1c9b695723a9a",
+  "R14_source_sha256": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d",
+  "read_only_no_unreal_calls": true,
+  "R17_probe_support_definition": "First blocking line hit from foot+75cm down to foot-65cm, require surface delta Z within +-12cm and normal_z>=0.6.",
+  "R17_wall_bounds_aabb_center_cm": [
+    -862.5,
+    -1965.7,
+    -32.42
+  ],
+  "R17_wall_bounds_aabb_extent_cm": [
+    6.03,
+    117.87,
+    119.98
+  ],
+  "R17_wall_contact_world_cm": [
+    -868.53,
+    -1920.0,
+    -65.34
+  ],
+  "R17_stage1_count": 24,
+  "R17_stage2_connected_count": 0,
+  "native_hit_failure_counts_over_all_station_rows": {
+    "floor_z_outside_plusminus_12cm": 94,
+    "down_hit_normal_not_upward": 1,
+    "full_body_hit": 20,
+    "non_riser_body_hit": 20
+  },
+  "per_dx_summary": {
+    "-20.0": {
+      "candidates": 5,
+      "total_critical_support_ok": 0,
+      "total_critical_floor_z_ok": 0,
+      "total_critical_surface_normal_up_ok": 25,
+      "total_critical_nonriser_body_clear": 25,
+      "candidates_all_five_support_ok": 0,
+      "candidates_all_five_nonriser_clear": 5,
+      "candidates_all_five_full_body_clear": 5
+    },
+    "-15.0": {
+      "candidates": 5,
+      "total_critical_support_ok": 0,
+      "total_critical_floor_z_ok": 0,
+      "total_critical_surface_normal_up_ok": 25,
+      "total_critical_nonriser_body_clear": 25,
+      "candidates_all_five_support_ok": 0,
+      "candidates_all_five_nonriser_clear": 5,
+      "candidates_all_five_full_body_clear": 5
+    },
+    "-10.0": {
+      "candidates": 5,
+      "total_critical_support_ok": 0,
+      "total_critical_floor_z_ok": 0,
+      "total_critical_surface_normal_up_ok": 25,
+      "total_critical_nonriser_body_clear": 25,
+      "candidates_all_five_support_ok": 0,
+      "candidates_all_five_nonriser_clear": 5,
+      "candidates_all_five_full_body_clear": 5
+    },
+    "-5.0": {
+      "candidates": 5,
+      "total_critical_support_ok": 5,
+      "total_critical_floor_z_ok": 6,
+      "total_critical_surface_normal_up_ok": 24,
+      "total_critical_nonriser_body_clear": 25,
+      "candidates_all_five_support_ok": 0,
+      "candidates_all_five_nonriser_clear": 5,
+      "candidates_all_five_full_body_clear": 5
+    },
+    "0.0": {
+      "candidates": 4,
+      "total_critical_support_ok": 20,
+      "total_critical_floor_z_ok": 20,
+      "total_critical_surface_normal_up_ok": 20,
+      "total_critical_nonriser_body_clear": 0,
+      "candidates_all_five_support_ok": 4,
+      "candidates_all_five_nonriser_clear": 0,
+      "candidates_all_five_full_body_clear": 0
+    }
+  },
+  "offset_matrix": [
+    {
+      "dx_cm": -20.0,
+      "dy_cm": -20.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -20.0,
+      "dy_cm": -10.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -20.0,
+      "dy_cm": 0.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -20.0,
+      "dy_cm": 10.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -20.0,
+      "dy_cm": 20.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": -20.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": -10.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": 0.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": 10.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": 20.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": -20.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": -10.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": 0.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": 10.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": 20.0,
+      "support_pass_5": 0,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        -20.77
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": -20.0,
+      "support_pass_5": 1,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -82.81,
+        -81.88
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        0.83,
+        1.04
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        0.24,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": -10.0,
+      "support_pass_5": 1,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -81.88
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        1.04
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": 0.0,
+      "support_pass_5": 1,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -81.88
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        1.04
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": 10.0,
+      "support_pass_5": 1,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -81.88
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        1.04
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": 20.0,
+      "support_pass_5": 1,
+      "nonriser_clear_5": 5,
+      "fullbody_clear_5": 5,
+      "surface_z_by_frame_cm": [
+        -103.69,
+        -103.69,
+        -103.69,
+        -103.69,
+        -81.88
+      ],
+      "foot_residual_by_frame_cm": [
+        -16.68,
+        -18.01,
+        -19.13,
+        -20.05,
+        1.04
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": 0.0,
+      "dy_cm": -20.0,
+      "support_pass_5": 5,
+      "nonriser_clear_5": 0,
+      "fullbody_clear_5": 0,
+      "surface_z_by_frame_cm": [
+        -81.88,
+        -81.88,
+        -81.88,
+        -81.88,
+        -81.88
+      ],
+      "foot_residual_by_frame_cm": [
+        5.13,
+        3.8,
+        2.68,
+        1.76,
+        1.04
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": 0.0,
+      "dy_cm": -10.0,
+      "support_pass_5": 5,
+      "nonriser_clear_5": 0,
+      "fullbody_clear_5": 0,
+      "surface_z_by_frame_cm": [
+        -81.88,
+        -81.88,
+        -81.88,
+        -81.88,
+        -81.88
+      ],
+      "foot_residual_by_frame_cm": [
+        5.13,
+        3.8,
+        2.68,
+        1.76,
+        1.04
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": 0.0,
+      "dy_cm": 10.0,
+      "support_pass_5": 5,
+      "nonriser_clear_5": 0,
+      "fullbody_clear_5": 0,
+      "surface_z_by_frame_cm": [
+        -81.88,
+        -81.88,
+        -81.88,
+        -81.88,
+        -81.88
+      ],
+      "foot_residual_by_frame_cm": [
+        5.13,
+        3.8,
+        2.68,
+        1.76,
+        1.04
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    },
+    {
+      "dx_cm": 0.0,
+      "dy_cm": 20.0,
+      "support_pass_5": 5,
+      "nonriser_clear_5": 0,
+      "fullbody_clear_5": 0,
+      "surface_z_by_frame_cm": [
+        -81.88,
+        -81.88,
+        -81.88,
+        -81.88,
+        -81.88
+      ],
+      "foot_residual_by_frame_cm": [
+        5.13,
+        3.8,
+        2.68,
+        1.76,
+        1.04
+      ],
+      "normal_z_by_frame": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "support_actor_by_frame": [
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+      ]
+    }
+  ],
+  "candidates_full": [
+    {
+      "dx_cm": -20.0,
+      "dy_cm": -20.0,
+      "offset_length_cm": 28.284,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -904.56,
+            -1940.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -903.35,
+            -1940.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -902.32,
+            -1940.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -901.49,
+            -1940.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -900.84,
+            -1940.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -20.0,
+      "dy_cm": -10.0,
+      "offset_length_cm": 22.361,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -904.56,
+            -1930.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -903.35,
+            -1930.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -902.32,
+            -1930.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -901.49,
+            -1930.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -900.84,
+            -1930.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -20.0,
+      "dy_cm": 0.0,
+      "offset_length_cm": 20.0,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -904.56,
+            -1920.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -903.35,
+            -1920.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -902.32,
+            -1920.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -901.49,
+            -1920.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -900.84,
+            -1920.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -20.0,
+      "dy_cm": 10.0,
+      "offset_length_cm": 22.361,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -904.56,
+            -1910.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -903.35,
+            -1910.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -902.32,
+            -1910.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -901.49,
+            -1910.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -900.84,
+            -1910.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -20.0,
+      "dy_cm": 20.0,
+      "offset_length_cm": 28.284,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -904.56,
+            -1900.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -903.35,
+            -1900.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -902.32,
+            -1900.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -901.49,
+            -1900.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -900.84,
+            -1900.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": -20.0,
+      "offset_length_cm": 25.0,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -899.56,
+            -1940.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -898.35,
+            -1940.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -897.32,
+            -1940.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -896.49,
+            -1940.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -895.84,
+            -1940.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": -10.0,
+      "offset_length_cm": 18.028,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -899.56,
+            -1930.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -898.35,
+            -1930.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -897.32,
+            -1930.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -896.49,
+            -1930.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -895.84,
+            -1930.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": 0.0,
+      "offset_length_cm": 15.0,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -899.56,
+            -1920.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -898.35,
+            -1920.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -897.32,
+            -1920.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -896.49,
+            -1920.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -895.84,
+            -1920.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": 10.0,
+      "offset_length_cm": 18.028,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -899.56,
+            -1910.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -898.35,
+            -1910.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -897.32,
+            -1910.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -896.49,
+            -1910.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -895.84,
+            -1910.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -15.0,
+      "dy_cm": 20.0,
+      "offset_length_cm": 25.0,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -899.56,
+            -1900.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -898.35,
+            -1900.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -897.32,
+            -1900.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -896.49,
+            -1900.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -895.84,
+            -1900.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": -20.0,
+      "offset_length_cm": 22.361,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -894.56,
+            -1940.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -893.35,
+            -1940.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -892.32,
+            -1940.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -891.49,
+            -1940.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -890.84,
+            -1940.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": -10.0,
+      "offset_length_cm": 14.142,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -894.56,
+            -1930.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -893.35,
+            -1930.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -892.32,
+            -1930.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -891.49,
+            -1930.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -890.84,
+            -1930.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": 0.0,
+      "offset_length_cm": 10.0,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -894.56,
+            -1920.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -893.35,
+            -1920.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -892.32,
+            -1920.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -891.49,
+            -1920.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -890.84,
+            -1920.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": 10.0,
+      "offset_length_cm": 14.142,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -894.56,
+            -1910.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -893.35,
+            -1910.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -892.32,
+            -1910.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -891.49,
+            -1910.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -890.84,
+            -1910.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -10.0,
+      "dy_cm": 20.0,
+      "offset_length_cm": 22.361,
+      "support_ok_count": 0,
+      "support_z_tolerance_ok_count": 0,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -894.56,
+            -1900.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -893.35,
+            -1900.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -892.32,
+            -1900.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -891.49,
+            -1900.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -890.84,
+            -1900.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.77,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": -20.0,
+      "offset_length_cm": 20.616,
+      "support_ok_count": 1,
+      "support_z_tolerance_ok_count": 2,
+      "support_normal_ok_count": 4,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 3,
+        "down_hit_normal_not_upward": 1
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -889.56,
+            -1940.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -888.35,
+            -1940.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -887.32,
+            -1940.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -886.49,
+            -1940.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            -0.97,
+            0.0,
+            0.24
+          ],
+          "native_support_surface_z_cm": -82.81,
+          "native_surface_minus_foot_cm": 0.83,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": false,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "down_hit_normal_not_upward"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -885.84,
+            -1940.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.04,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": []
+        }
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": -10.0,
+      "offset_length_cm": 11.18,
+      "support_ok_count": 1,
+      "support_z_tolerance_ok_count": 1,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 4
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -889.56,
+            -1930.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -888.35,
+            -1930.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -887.32,
+            -1930.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -886.49,
+            -1930.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -885.84,
+            -1930.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.04,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": []
+        }
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": 0.0,
+      "offset_length_cm": 5.0,
+      "support_ok_count": 1,
+      "support_z_tolerance_ok_count": 1,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 4
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -889.56,
+            -1920.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -888.35,
+            -1920.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -887.32,
+            -1920.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -886.49,
+            -1920.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -885.84,
+            -1920.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.04,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": []
+        }
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": 10.0,
+      "offset_length_cm": 11.18,
+      "support_ok_count": 1,
+      "support_z_tolerance_ok_count": 1,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 4
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -889.56,
+            -1910.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -888.35,
+            -1910.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -887.32,
+            -1910.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -886.49,
+            -1910.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -885.84,
+            -1910.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.04,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": []
+        }
+      ]
+    },
+    {
+      "dx_cm": -5.0,
+      "dy_cm": 20.0,
+      "offset_length_cm": 20.616,
+      "support_ok_count": 1,
+      "support_z_tolerance_ok_count": 1,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 5,
+      "full_body_clear_count": 5,
+      "all_five_support_ok": false,
+      "all_five_nonriser_clear": true,
+      "all_five_fullbody_clear": true,
+      "failure_reason_station_counts": {
+        "floor_z_outside_plusminus_12cm": 4
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -889.56,
+            -1900.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -16.68,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -888.35,
+            -1900.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -18.01,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -887.32,
+            -1900.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -19.13,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -886.49,
+            -1900.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -103.69,
+          "native_surface_minus_foot_cm": -20.05,
+          "native_support_pass": false,
+          "native_z_tolerance_pass": false,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": [
+            "floor_z_outside_plusminus_12cm"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -885.84,
+            -1900.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.04,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": null,
+          "riser_masked_capsule_first_hit": null,
+          "eye_up_hit": null,
+          "failure_causes": []
+        }
+      ]
+    },
+    {
+      "dx_cm": 0.0,
+      "dy_cm": -20.0,
+      "offset_length_cm": 20.0,
+      "support_ok_count": 5,
+      "support_z_tolerance_ok_count": 5,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 0,
+      "full_body_clear_count": 0,
+      "all_five_support_ok": true,
+      "all_five_nonriser_clear": false,
+      "all_five_fullbody_clear": false,
+      "failure_reason_station_counts": {
+        "full_body_hit": 5,
+        "non_riser_body_hit": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -884.56,
+            -1940.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 5.13,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -883.35,
+            -1940.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 3.8,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -882.32,
+            -1940.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 2.68,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -881.49,
+            -1940.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.76,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -880.84,
+            -1940.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.04,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": 0.0,
+      "dy_cm": -10.0,
+      "offset_length_cm": 10.0,
+      "support_ok_count": 5,
+      "support_z_tolerance_ok_count": 5,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 0,
+      "full_body_clear_count": 0,
+      "all_five_support_ok": true,
+      "all_five_nonriser_clear": false,
+      "all_five_fullbody_clear": false,
+      "failure_reason_station_counts": {
+        "full_body_hit": 5,
+        "non_riser_body_hit": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -884.56,
+            -1930.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 5.13,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -883.35,
+            -1930.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 3.8,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -882.32,
+            -1930.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 2.68,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -881.49,
+            -1930.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.76,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -880.84,
+            -1930.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.04,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": 0.0,
+      "dy_cm": 10.0,
+      "offset_length_cm": 10.0,
+      "support_ok_count": 5,
+      "support_z_tolerance_ok_count": 5,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 0,
+      "full_body_clear_count": 0,
+      "all_five_support_ok": true,
+      "all_five_nonriser_clear": false,
+      "all_five_fullbody_clear": false,
+      "failure_reason_station_counts": {
+        "full_body_hit": 5,
+        "non_riser_body_hit": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -884.56,
+            -1910.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 5.13,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -883.35,
+            -1910.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 3.8,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -882.32,
+            -1910.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 2.68,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -881.49,
+            -1910.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.76,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -880.84,
+            -1910.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.04,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        }
+      ]
+    },
+    {
+      "dx_cm": 0.0,
+      "dy_cm": 20.0,
+      "offset_length_cm": 20.0,
+      "support_ok_count": 5,
+      "support_z_tolerance_ok_count": 5,
+      "support_normal_ok_count": 5,
+      "non_riser_body_clear_count": 0,
+      "full_body_clear_count": 0,
+      "all_five_support_ok": true,
+      "all_five_nonriser_clear": false,
+      "all_five_fullbody_clear": false,
+      "failure_reason_station_counts": {
+        "full_body_hit": 5,
+        "non_riser_body_hit": 5
+      },
+      "station_samples": [
+        {
+          "frame": 1075,
+          "eye_xyz_cm": [
+            -884.56,
+            -1900.0,
+            72.99
+          ],
+          "foot_z_cm": -87.01,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 5.13,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1076,
+          "eye_xyz_cm": [
+            -883.35,
+            -1900.0,
+            74.32
+          ],
+          "foot_z_cm": -85.68,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 3.8,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1077,
+          "eye_xyz_cm": [
+            -882.32,
+            -1900.0,
+            75.44
+          ],
+          "foot_z_cm": -84.56,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 2.68,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1078,
+          "eye_xyz_cm": [
+            -881.49,
+            -1900.0,
+            76.36
+          ],
+          "foot_z_cm": -83.64,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.76,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        },
+        {
+          "frame": 1079,
+          "eye_xyz_cm": [
+            -880.84,
+            -1900.0,
+            77.08
+          ],
+          "foot_z_cm": -82.92,
+          "native_support_hit_actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+          "native_support_actor_label_class": "stair_mesh_riser_label",
+          "native_support_surface_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "native_support_surface_z_cm": -81.88,
+          "native_surface_minus_foot_cm": 1.04,
+          "native_support_pass": true,
+          "native_z_tolerance_pass": true,
+          "native_surface_normal_pass": true,
+          "full_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "riser_masked_capsule_first_hit": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+          "eye_up_hit": null,
+          "failure_causes": [
+            "full_body_hit",
+            "non_riser_body_hit"
+          ]
+        }
+      ]
+    }
+  ],
+  "route_candidate_status": "HOLD_NO_FULL_BODY_AND_NATIVE_SUPPORT_CONTINUOUS_PASS"
+}

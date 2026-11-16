@@ -1,0 +1,95 @@
+{
+  "schema": "phase20.r17.bath_source_station_native_proof_request.v1",
+  "status": "HOLD_NO_VISUALLY_AND_PHYSICALLY_ACCEPTED_NEW_STATION",
+  "reference_native_receipt": "../bath_camera_geometry_r16/R16_BATH_NATIVE_STATION_FLOOR_LOS_CAPSULE_RECEIPT.json",
+  "source_routes": {
+    "north_R14_sha256": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d",
+    "south_R14_sha256": "19058e66512a1bd11992ac7d85ff3075e34aa420bf65f3392d33f5961e50e85c"
+  },
+  "native_visual_settings": {
+    "resolution": [1920, 1080],
+    "horizontal_fov_deg": 84,
+    "exposure": "MATCH_R16_SOURCE_SCREENSHOTS",
+    "camera_source": "original_R14_owner_point",
+    "model_mutations": false,
+    "source_path_mutations": false,
+    "native_proof_not_executed_by_worker": true
+  },
+  "target_basis": "top of exact source-lavatory native world AABB; NOT a proved source mesh surface hit",
+  "north": {
+    "level": "second_floor",
+    "original_failed_point_169_eye_cm": [-1284, -2432, 688],
+    "target_actor": "L_W1529_NorthTriplex.StaticMeshActor_110",
+    "physical_sink_aabb_top_z_cm": 612.19,
+    "old_target_z_cm": 694.74,
+    "primary_test": {
+      "original_point_index": 168,
+      "eye_cm": [-1271, -2438, 688],
+      "sink_target_aabb_top_cm": [-1353.51, -2450.76, 612.19],
+      "yaw_deg": -171.21,
+      "pitch_deg": -42.24,
+      "native_floor_pass": true,
+      "static_19cm_capsule_pass": true,
+      "immediate_adjacent_capsule_sweeps_pass": true,
+      "anchor_166_to_168_capsule_pass": false,
+      "room_valid": null,
+      "rendered_composition_accepted": false
+    },
+    "backup_test": {
+      "original_point_index": 167,
+      "eye_cm": [-1257, -2436, 688],
+      "sink_target_aabb_top_cm": [-1353.51, -2450.76, 612.19],
+      "yaw_deg": -171.30,
+      "pitch_deg": -37.83,
+      "native_floor_pass": true,
+      "static_19cm_capsule_pass": true,
+      "approach_166_to_167_capsule_pass": false
+    },
+    "consecutive_required_native_sweeps_original_point_indices": [
+      [164, 165], [165, 166], [166, 167], [167, 168], [168, 169]
+    ],
+    "known_obstruction": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_12",
+    "mirror_verified": false
+  },
+  "south": {
+    "level": "third_floor",
+    "original_failed_point_20_eye_cm": [-261, -2383, 1013],
+    "target_actor": "L_W1529_SouthPenthouse.StaticMeshActor_1758",
+    "physical_sink_aabb_top_z_cm": 920.44,
+    "old_target_z_cm": 998.48,
+    "primary_test": {
+      "original_point_index": 18,
+      "eye_cm": [-263, -2335, 1013],
+      "sink_target_aabb_top_cm": [-155.27, -2450.45, 920.44],
+      "yaw_deg": -46.98,
+      "pitch_deg": -30.38,
+      "native_floor_pass": true,
+      "static_19cm_capsule_pass": true,
+      "immediate_adjacent_capsule_sweeps_pass": true,
+      "anchor_20_to_18_capsule_pass": true,
+      "room_valid": null,
+      "rendered_composition_accepted": false
+    },
+    "closest_backup_test": {
+      "original_point_index": 19,
+      "eye_cm": [-263, -2361, 1013],
+      "sink_target_aabb_top_cm": [-155.27, -2450.45, 920.44],
+      "yaw_deg": -39.70,
+      "pitch_deg": -33.47,
+      "native_floor_pass": true,
+      "static_19cm_capsule_pass": true
+    },
+    "consecutive_required_native_sweeps_original_point_indices": [
+      [16, 17], [17, 18], [18, 19], [19, 20], [20, 21], [21, 22]
+    ],
+    "room_enclosure_still_unverified": true,
+    "mirror_sconce_shower_source_verified": false
+  },
+  "acceptance": [
+    "Target triangle and mesh actor first hit at intended visible sink surface",
+    "Eye center and all connected body sweeps clear of door wall glass fixtures and headroom",
+    "Camera eye is demonstrably within source bathroom",
+    "Actual native 1920x1080 FOV84 matched exposure photograph gives legible sink and vanity context",
+    "Only source-proven sconces showers mirrors may be named as present"
+  ]
+}

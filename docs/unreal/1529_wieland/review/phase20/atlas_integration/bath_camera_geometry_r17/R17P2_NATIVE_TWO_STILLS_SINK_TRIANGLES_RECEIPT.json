@@ -1,0 +1,222 @@
+{
+  "schema": "phase20.r17p2.source_sink_native_triangle_and_viewport_stills.v1",
+  "created_utc": "2026-11-16T10:26:00.629336+00:00",
+  "world": "/Game/Wieland1529/L_Site_M4.L_Site_M4",
+  "source_sha256": {
+    "NORTH_R14_POINT168": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d",
+    "SOUTH_R14_POINT18": "19058e66512a1bd11992ac7d85ff3075e34aa420bf65f3392d33f5961e50e85c"
+  },
+  "source_exposure": "UNMODIFIED_EDITOR_EXPOSURE; EXTERNAL_MATCH_TO_R16_SOURCE_EV_REQUIRED",
+  "viewport_fov_initial": 84.0,
+  "render_settings": {
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fov_deg": 84.0
+  },
+  "model_or_level_actor_changed": false,
+  "source_routes_changed": false,
+  "native_stills": [
+    {
+      "name": "NORTH_R14_POINT168",
+      "owner_R14_point": 168,
+      "eye_cm": [
+        -1271.0,
+        -2438.0,
+        688.0
+      ],
+      "sink_source_actor": "/Game/Wieland1529/Interiors/Levels/L_W1529_NorthTriplex.L_W1529_NorthTriplex:PersistentLevel.StaticMeshActor_110",
+      "aabb_top_aim_cm": [
+        -1353.51,
+        -2450.76,
+        612.19
+      ],
+      "native_aim_pitch_yaw": [
+        -42.24,
+        -171.209
+      ],
+      "source_L0_mesh_intersection": {
+        "triangles_in_lod0": 6904,
+        "triangles_tested": 6904,
+        "first_source_mesh_triangle_on_aim": {
+          "triangle_id_LOD0": 675,
+          "source_mesh_path": "/Game/Wieland1529/Interiors/Meshes/SM_W1529_R_Plumbing_Fixtures_Sink-Lavatory-KOHLER-Kathryn-K-2330_Not_a_Type_-_See_.SM_W1529_R_Plumbing_Fixtures_Sink-Lavatory-KOHLER-Kathryn-K-2330_Not_a_Type_-_See_",
+          "component_path": "/Game/Wieland1529/Interiors/Levels/L_W1529_NorthTriplex.L_W1529_NorthTriplex:PersistentLevel.StaticMeshActor_110.StaticMeshComponent0",
+          "impact_cm": [
+            -1366.2162,
+            -2452.725,
+            600.5156
+          ],
+          "normal_world": [
+            -0.0981,
+            -0.0,
+            -0.9952
+          ],
+          "distance_cm": 130.1402,
+          "barycentric_uv": [
+            0.42858,
+            0.27629
+          ],
+          "triangle_vertices_world_cm": [
+            [
+              -1365.5839,
+              -2450.5354,
+              600.4532
+            ],
+            [
+              -1365.5839,
+              -2468.1874,
+              600.4532
+            ],
+            [
+              -1367.8726,
+              -2431.0786,
+              600.6788
+            ]
+          ]
+        },
+        "status": "SOURCE_TRIANGLE_HIT"
+      },
+      "world_collision_first_hit": {
+        "actor_path": "/Game/Wieland1529/Interiors/Levels/L_W1529_NorthTriplex.L_W1529_NorthTriplex:PersistentLevel.StaticMeshActor_110",
+        "actor_label": "Plumbing_Fixtures_Sink-Lavatory-KOHLER-Kathryn-K-2330_Not_a_Type_-_See_Type_Catalog",
+        "component": "StaticMeshComponent0",
+        "impact_cm": [
+          -1366.216,
+          -2452.725,
+          600.516
+        ],
+        "distance_cm": 130.14,
+        "initial_overlap": false,
+        "face_index": 257
+      },
+      "world_collision_hits": [
+        {
+          "actor_path": "/Game/Wieland1529/Interiors/Levels/L_W1529_NorthTriplex.L_W1529_NorthTriplex:PersistentLevel.StaticMeshActor_110",
+          "actor_label": "Plumbing_Fixtures_Sink-Lavatory-KOHLER-Kathryn-K-2330_Not_a_Type_-_See_Type_Catalog",
+          "component": "StaticMeshComponent0",
+          "impact_cm": [
+            -1366.216,
+            -2452.725,
+            600.516
+          ],
+          "distance_cm": 130.14,
+          "initial_overlap": false,
+          "face_index": 257
+        }
+      ],
+      "source_mesh_triangle_occluded_by_other_world_hit": false,
+      "known_access_hold": "Original owner 166 -> 167 body sweep hits an existing closed door",
+      "visible_sink_face_certified": false,
+      "source_exposure_match_certified": false,
+      "viewpoint_release": "HOLD",
+      "capture_file": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\bath_camera_geometry_r17\\R17P2_NORTH_R14_POINT168_FOV84_1920x1080.png",
+      "capture_exists": true,
+      "capture_bytes": 2598869,
+      "capture_status": "CAPTURED_DIAGNOSTIC_HOLD_VISUAL_EXPOSURE_REVIEW"
+    },
+    {
+      "name": "SOUTH_R14_POINT18",
+      "owner_R14_point": 18,
+      "eye_cm": [
+        -263.0,
+        -2335.0,
+        1013.0
+      ],
+      "sink_source_actor": "/Game/Wieland1529/Interiors/Levels/L_W1529_SouthPenthouse.L_W1529_SouthPenthouse:PersistentLevel.StaticMeshActor_1758",
+      "aabb_top_aim_cm": [
+        -155.27,
+        -2450.45,
+        920.44
+      ],
+      "native_aim_pitch_yaw": [
+        -30.378,
+        -46.981
+      ],
+      "source_L0_mesh_intersection": {
+        "triangles_in_lod0": 4163,
+        "triangles_tested": 4163,
+        "first_source_mesh_triangle_on_aim": {
+          "triangle_id_LOD0": 862,
+          "source_mesh_path": "/Game/Wieland1529/Interiors/Meshes/SM_W1529_R_Plumbing_Fixtures_Sink-Drop_In-Under_Mount-KOHLER-Iron_Plains-K-5400_No.SM_W1529_R_Plumbing_Fixtures_Sink-Drop_In-Under_Mount-KOHLER-Iron_Plains-K-5400_No",
+          "component_path": "/Game/Wieland1529/Interiors/Levels/L_W1529_SouthPenthouse.L_W1529_SouthPenthouse:PersistentLevel.StaticMeshActor_1758.StaticMeshComponent0",
+          "impact_cm": [
+            -146.5535,
+            -2459.7911,
+            912.9509
+          ],
+          "normal_world": [
+            0.382,
+            -0.2663,
+            -0.885
+          ],
+          "distance_cm": 197.8444,
+          "barycentric_uv": [
+            0.00562,
+            0.365
+          ],
+          "triangle_vertices_world_cm": [
+            [
+              -147.3504,
+              -2458.3393,
+              912.1701
+            ],
+            [
+              -141.8468,
+              -2465.0203,
+              916.556
+            ],
+            [
+              -145.2519,
+              -2462.2139,
+              914.2418
+            ]
+          ]
+        },
+        "status": "SOURCE_TRIANGLE_HIT"
+      },
+      "world_collision_first_hit": {
+        "actor_path": "/Game/Wieland1529/Interiors/Levels/L_W1529_SouthPenthouse.L_W1529_SouthPenthouse:PersistentLevel.StaticMeshActor_1769",
+        "actor_label": "Casework_Countertop144_Countertop",
+        "component": "StaticMeshComponent0",
+        "impact_cm": [
+          -177.729,
+          -2426.381,
+          939.737
+        ],
+        "distance_cm": 144.877,
+        "initial_overlap": false,
+        "face_index": 50
+      },
+      "world_collision_hits": [
+        {
+          "actor_path": "/Game/Wieland1529/Interiors/Levels/L_W1529_SouthPenthouse.L_W1529_SouthPenthouse:PersistentLevel.StaticMeshActor_1769",
+          "actor_label": "Casework_Countertop144_Countertop",
+          "component": "StaticMeshComponent0",
+          "impact_cm": [
+            -177.729,
+            -2426.381,
+            939.737
+          ],
+          "distance_cm": 144.877,
+          "initial_overlap": false,
+          "face_index": 50
+        }
+      ],
+      "source_mesh_triangle_occluded_by_other_world_hit": true,
+      "known_access_hold": "South room containment unverified",
+      "visible_sink_face_certified": false,
+      "source_exposure_match_certified": false,
+      "viewpoint_release": "HOLD",
+      "diagnostic_hold": "HOLD_OCCLUDED_BY_FIRST_WORLD_HIT",
+      "capture_file": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\bath_camera_geometry_r17\\R17P2_SOUTH_R14_POINT18_FOV84_1920x1080.png",
+      "capture_exists": true,
+      "capture_bytes": 2727025,
+      "capture_status": "CAPTURED_DIAGNOSTIC_HOLD_VISUAL_EXPOSURE_REVIEW"
+    }
+  ],
+  "status": "HOLD_PENDING_VISUAL_SOURCE_EXPOSURE_AND_ROOM_APPROVAL",
+  "room_containment_or_connected_capsule_probes_executed": false,
+  "viewport_restored_readback": true
+}

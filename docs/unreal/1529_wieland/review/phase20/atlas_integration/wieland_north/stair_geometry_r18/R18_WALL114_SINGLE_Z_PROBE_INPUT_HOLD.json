@@ -1,0 +1,509 @@
+{
+  "schema": "phase20.north.r18.single_vertical_wall114_native_probe_input.v1",
+  "status": "UNVERIFIED_NATIVE_HOLD_NOT_A_ROUTE_OR_RENDER_CANDIDATE",
+  "R14_source_path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\North Triplex R14 Basement Laundry Bath Stair Lighting Corrected.json",
+  "R14_sha256": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d",
+  "planner_sha256": "2421f9e61ecc7d3c9233bec934544f4b2e19fb6bf1973b6dcad29a43d88b0877",
+  "R17_wall114_result_path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wieland_north\\stair_geometry_r17\\R17_WALL114_LOCAL_XY_NATIVE_PROOF_RESULT.json",
+  "R17_wall114_result_sha256": "077a54b30c825af650ea541cbf8581844a7cb5e09c7fa5453cd1c9b695723a9a",
+  "native_tread_surface_witnesses": [
+    {
+      "frame": 1075,
+      "dy_cm": -10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38"
+    },
+    {
+      "frame": 1076,
+      "dy_cm": -10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38"
+    },
+    {
+      "frame": 1077,
+      "dy_cm": -10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+    },
+    {
+      "frame": 1078,
+      "dy_cm": -10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+    },
+    {
+      "frame": 1079,
+      "dy_cm": -10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+    },
+    {
+      "frame": 1075,
+      "dy_cm": 10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38"
+    },
+    {
+      "frame": 1076,
+      "dy_cm": 10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38"
+    },
+    {
+      "frame": 1077,
+      "dy_cm": 10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+    },
+    {
+      "frame": 1078,
+      "dy_cm": 10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+    },
+    {
+      "frame": 1079,
+      "dy_cm": 10.0,
+      "measured_world_z_cm": -81.88,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17"
+    }
+  ],
+  "native_upper_tread_surface_world_z_cm": -81.88,
+  "modeled_eye_above_tread_cm": 160.0,
+  "single_target_eye_world_z_cm": 78.12,
+  "original_critical_Z_cm": {
+    "1075": 72.99,
+    "1076": 74.32,
+    "1077": 75.44,
+    "1078": 76.36,
+    "1079": 77.08
+  },
+  "bounded_probe_frames_inclusive": [
+    1067,
+    1083
+  ],
+  "nonzero_delta_frames_inclusive": [
+    1069,
+    1081
+  ],
+  "full_target_eye_z_frames_inclusive": [
+    1075,
+    1079
+  ],
+  "peak_trial_elevation_change_cm": 5.13,
+  "maximum_trial_camera_step_per_frame_cm": 2.927,
+  "maximum_original_camera_step_same_window_cm": 2.031,
+  "geometry_note": "Source XY and all original route records stay unchanged. In-memory Z-only target exactly matches native flat upper tread Z + measured source eye offset. Smooth taper is a hypothesis requiring an actual native swept body and foot-support acceptance.",
+  "source_route_file_mutated": false,
+  "candidate_route_file_created": false,
+  "native_UE_calls": 0,
+  "frames": [
+    {
+      "frame": 1067,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -895.44,
+        -1920.0,
+        61.01
+      ],
+      "trial_eye_xyz_cm": [
+        -895.44,
+        -1920.0,
+        61.01
+      ],
+      "delta_eye_z_cm": 0.0,
+      "R14_pitch_yaw_roll_deg": [
+        16.207,
+        677.029,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1068,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -894.09,
+        -1920.0,
+        62.5
+      ],
+      "trial_eye_xyz_cm": [
+        -894.09,
+        -1920.0,
+        62.5
+      ],
+      "delta_eye_z_cm": 0.0,
+      "R14_pitch_yaw_roll_deg": [
+        16.185,
+        676.554,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1069,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -892.73,
+        -1920.0,
+        64.0
+      ],
+      "trial_eye_xyz_cm": [
+        -892.73,
+        -1920.0,
+        64.284
+      ],
+      "delta_eye_z_cm": 0.284,
+      "R14_pitch_yaw_roll_deg": [
+        16.163,
+        676.073,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1070,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -891.36,
+        -1920.0,
+        65.5
+      ],
+      "trial_eye_xyz_cm": [
+        -891.36,
+        -1920.0,
+        66.517
+      ],
+      "delta_eye_z_cm": 1.017,
+      "R14_pitch_yaw_roll_deg": [
+        16.141,
+        675.585,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1071,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -890.0,
+        -1920.0,
+        67.0
+      ],
+      "trial_eye_xyz_cm": [
+        -890.0,
+        -1920.0,
+        69.019
+      ],
+      "delta_eye_z_cm": 2.019,
+      "R14_pitch_yaw_roll_deg": [
+        16.119,
+        675.092,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1072,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -888.64,
+        -1920.0,
+        68.5
+      ],
+      "trial_eye_xyz_cm": [
+        -888.64,
+        -1920.0,
+        71.611
+      ],
+      "delta_eye_z_cm": 3.111,
+      "R14_pitch_yaw_roll_deg": [
+        16.098,
+        674.592,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1073,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -887.27,
+        -1920.0,
+        70.0
+      ],
+      "trial_eye_xyz_cm": [
+        -887.27,
+        -1920.0,
+        74.113
+      ],
+      "delta_eye_z_cm": 4.113,
+      "R14_pitch_yaw_roll_deg": [
+        16.078,
+        674.086,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1074,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -885.91,
+        -1920.0,
+        71.5
+      ],
+      "trial_eye_xyz_cm": [
+        -885.91,
+        -1920.0,
+        76.346
+      ],
+      "delta_eye_z_cm": 4.846,
+      "R14_pitch_yaw_roll_deg": [
+        16.058,
+        673.575,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1075,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -884.56,
+        -1920.0,
+        72.99
+      ],
+      "trial_eye_xyz_cm": [
+        -884.56,
+        -1920.0,
+        78.12
+      ],
+      "delta_eye_z_cm": 5.13,
+      "R14_pitch_yaw_roll_deg": [
+        16.038,
+        673.059,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1076,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -883.35,
+        -1920.0,
+        74.32
+      ],
+      "trial_eye_xyz_cm": [
+        -883.35,
+        -1920.0,
+        78.12
+      ],
+      "delta_eye_z_cm": 3.8,
+      "R14_pitch_yaw_roll_deg": [
+        16.018,
+        672.538,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1077,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -882.32,
+        -1920.0,
+        75.44
+      ],
+      "trial_eye_xyz_cm": [
+        -882.32,
+        -1920.0,
+        78.12
+      ],
+      "delta_eye_z_cm": 2.68,
+      "R14_pitch_yaw_roll_deg": [
+        15.999,
+        672.012,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1078,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -881.49,
+        -1920.0,
+        76.36
+      ],
+      "trial_eye_xyz_cm": [
+        -881.49,
+        -1920.0,
+        78.12
+      ],
+      "delta_eye_z_cm": 1.76,
+      "R14_pitch_yaw_roll_deg": [
+        15.98,
+        671.481,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1079,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -880.84,
+        -1920.0,
+        77.08
+      ],
+      "trial_eye_xyz_cm": [
+        -880.84,
+        -1920.0,
+        78.12
+      ],
+      "delta_eye_z_cm": 1.04,
+      "R14_pitch_yaw_roll_deg": [
+        15.962,
+        670.945,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1080,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -880.37,
+        -1920.0,
+        77.59
+      ],
+      "trial_eye_xyz_cm": [
+        -880.37,
+        -1920.0,
+        78.36
+      ],
+      "delta_eye_z_cm": 0.77,
+      "R14_pitch_yaw_roll_deg": [
+        15.943,
+        670.405,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1081,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -880.09,
+        -1920.0,
+        77.9
+      ],
+      "trial_eye_xyz_cm": [
+        -880.09,
+        -1920.0,
+        78.17
+      ],
+      "delta_eye_z_cm": 0.27,
+      "R14_pitch_yaw_roll_deg": [
+        15.926,
+        669.86,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1082,
+      "source_segment": 33,
+      "source_eye_xyz_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "trial_eye_xyz_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "delta_eye_z_cm": 0.0,
+      "R14_pitch_yaw_roll_deg": [
+        15.908,
+        669.311,
+        0.0
+      ],
+      "no_xy_change": true
+    },
+    {
+      "frame": 1083,
+      "source_segment": 34,
+      "source_eye_xyz_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "trial_eye_xyz_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "delta_eye_z_cm": 0.0,
+      "R14_pitch_yaw_roll_deg": [
+        15.891,
+        668.756,
+        0.0
+      ],
+      "no_xy_change": true
+    }
+  ]
+}

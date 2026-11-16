@@ -1,0 +1,80 @@
+{
+  "schema": "phase20.r18.north_rear_bath.source_door_treatment.v1",
+  "date": "2026-11-16",
+  "decision": "HOLD_NO_PHYSICALLY_PROVEN_OPEN_DOOR_OR_ROOM_ENTRY",
+  "proposed_scene_action": "NONE",
+  "exact_actor": {
+    "label": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_12",
+    "path": "/Game/Wieland1529/Interiors/Levels/L_W1529_NorthTriplex.L_W1529_NorthTriplex:PersistentLevel.StaticMeshActor_1303",
+    "asset": "/Game/Wieland1529/Interiors/Meshes/SM_W1529_R_Doors_Single-Flush1_30__x_96__-_IN_UNIT_4.SM_W1529_R_Doors_Single-Flush1_30__x_96__-_IN_UNIT_4",
+    "original_world_location_cm": [-1218.256524, -2433.935502, 528.319992],
+    "original_pitch_yaw_roll_deg": [0, -90, 0],
+    "original_scale": [1, 1, 1],
+    "source_components": [{
+      "name": "StaticMeshComponent0",
+      "visible": true,
+      "material_slots": ["BM_White_Dove_-_Semi_Gloss", "BM_White_Dove_-_Eggshell"]
+    }],
+    "separate_movable_leaf": "NOT_FOUND_IN_RECORDED_ACTOR_HIERARCHY",
+    "separate_jamb_or_leaf_actor_nearby": "NOT_FOUND_IN_SAVED_NEARBY_ACTOR_ORIGIN_INVENTORY",
+    "LOD0_leaf_frame_topology": "NOT_EXPORTED_OR_MEASURED"
+  },
+  "original_owner_R14_route": {
+    "source_sha256": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d",
+    "point_165_cm": [-1192, -2425, 688],
+    "point_166_cm": [-1234, -2433, 688],
+    "point_167_cm": [-1257, -2436, 688],
+    "R17_native_reported_body_capsule_blockers": ["165_to_166", "166_to_167"],
+    "R16_native_wall_co_hit": {
+      "actor": "Walls_Basic_Wall_C1010_Interior_Partition__3-5_8__Stud_with_2_GYP__3",
+      "path": "/Game/Wieland1529/Interiors/Levels/L_W1529_NorthTriplex.L_W1529_NorthTriplex:PersistentLevel.StaticMeshActor_1302",
+      "evidence": "R16 anchor-to-candidate capsule sweep also hit this wall; not proof that it blocks precisely 165-166"
+    },
+    "body_radius_cm": 19,
+    "body_full_height_cm": 162,
+    "through_door_frame_path_clear": null,
+    "through_door_frame_path_clear_status": "UNPROVEN_AFTER_EXCLUDING_ONLY_DOOR_ACTOR"
+  },
+  "temporary_render_only_hide": {
+    "technical_feasibility": "PREVIOUSLY_EXECUTED_AND_RESTORED_ON_EXACT_ACTOR",
+    "evidence": [
+      "review/phase20/prime_r07_native/walkthrough_doors_R11_NORTH_R14_RESUME_R03.json",
+      "review/phase20/prime_r07_native/walkthrough_doors_R11_NORTH_R15_INTEGRATED_PROOF.json"
+    ],
+    "prior_state": {"temp_hidden": false, "is_hidden_ed": false, "hidden_game": false},
+    "prior_restored": true,
+    "physical_interpretation": "WHOLE_IMPORTED_CLOSED_DOOR_ASSEMBLY_HIDDEN_FOR_CAMERA_ONLY; NOT_A_MODELED_OPEN_LEAF",
+    "visual_limitations": [
+      "The combined imported component may contain both leaf and frame; hiding it may remove the frame too.",
+      "Editor-only hide is not evidence of disabled collision or a 19 cm capsule-clear route.",
+      "A viewer could perceive an opening that is not physically modeled; must be disclosed in any proof or delivered film."
+    ],
+    "prime_only_conditional_procedure": [
+      "Verify original exact actor identity, mesh, transform and three hidden flags before any capture.",
+      "First perform source-grounded native 19 cm radius, 162 cm high capsule sweeps 164-165, 165-166, 166-167, 167-168, 168-169 with the door excluded ONLY as a diagnostic, while keeping all walls and frames present.",
+      "If wall/frame still blocks, HOLD; temporary hide cannot certify entry.",
+      "If a visualization-only isolated proof is explicitly designated, prime may temporarily hide this one whole actor, document the artifice, and restore the original flags in a finally block; verify restoration after render.",
+      "Do not Save All or save the level with the actor hidden, alter collision as a proxy for physical opening, or rotate the combined imported mesh."
+    ],
+    "performed_in_R18": false
+  },
+  "release_gates": [
+    "Actual separate leaf/hinge and fixed jamb geometry established from source mesh or model",
+    "Open-leaf swing and closed-to-open frame visually proven without rotating frame",
+    "19 cm body capsule and headroom clear across every original approach segment and return, including walls and frame",
+    "All temporary editor-only visibility state restored with receipt",
+    "Native 1080p video proof and truthful treatment note"
+  ],
+  "evidence_basis": [
+    "review/phase20/atlas_integration/ue_snapshot_20261115.json",
+    "review/phase20/atlas_integration/acceptance/bath_door_r09/R09_DOOR_OFFLINE_NO_ACT.json",
+    "review/phase20/atlas_integration/acceptance/bath_door_r09/R09_DOOR_ROLLBACK_TEMPLATE.json",
+    "review/phase20/atlas_integration/bath_camera_geometry_r16/R16_BATH_NATIVE_STATION_FLOOR_LOS_CAPSULE_RECEIPT.json",
+    "review/phase20/atlas_integration/bath_camera_geometry_r17/R17_BATH_NATIVE_VISUAL_AND_CLEARANCE_HOLD.md",
+    "review/phase20/prime_r07_native/walkthrough_doors_R11_NORTH_R15_INTEGRATED_PROOF.json"
+  ],
+  "source_assets_modified": false,
+  "source_routes_modified": false,
+  "unreal_calls": 0,
+  "new_render_or_level_saves": 0
+}

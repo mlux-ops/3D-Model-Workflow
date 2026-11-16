@@ -1,0 +1,1746 @@
+{
+  "schema": "phase20.north.r18.wall114_single_z_native_proof.v1",
+  "utc": "2026-11-16T10:27:26.607897+00:00",
+  "editor_world": "/Game/Wieland1529/L_Site_M4.L_Site_M4",
+  "source_sha": {
+    "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\North Triplex R14 Basement Laundry Bath Stair Lighting Corrected.json": "8de00e849eb5de92aa65c83deee4122c556ea8d4ec4d779b202136406453555d",
+    "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\tools\\wieland_paths.py": "2421f9e61ecc7d3c9233bec934544f4b2e19fb6bf1973b6dcad29a43d88b0877",
+    "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wieland_north\\stair_geometry_r18\\R18_WALL114_SINGLE_Z_PROBE_INPUT_HOLD.json": "b9dcd2437baadd54de6a68f1ea5ffbf16d936e557c2540ac0de033c1969ebd27",
+    "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wieland_north\\stair_geometry_r18\\R18_R17_WALL114_NATIVE_FAILURE_AUDIT.json": "73cccff0363c58e2850cf1cd122eddc99aa7dd84540e3267952de75362931995"
+  },
+  "read_only": true,
+  "ue_actor_edits": 0,
+  "source_route_edits": 0,
+  "ue_saves": 0,
+  "renders": 0,
+  "source_original_frames_count": 6714,
+  "single_z_hypothesis": true,
+  "unchanged_xy": true,
+  "tested_window_frames": [
+    1067,
+    1083
+  ],
+  "full_19cm_radius_capsule_height_cm": 162.0,
+  "local_sweep_count": 16,
+  "local_fullbody_bad_count": 2,
+  "local_nonriser_bad_count": 0,
+  "native_floor_sample_bad_count": 9,
+  "native_up_eye_ray_bad_count": 0,
+  "camera_movement_bad_count": 0,
+  "local_16_sweep_approval_screen": false,
+  "whole_route_approval": false,
+  "native_collision_uncertainty": "Query channel is the same as R17. Surfaces without collision cannot be certified by no-hit traces. Local success would require wider source route/body/tread and scene-camera visual proof.",
+  "all_sweeps": [
+    {
+      "from_frame": 1067,
+      "to_frame": 1068,
+      "candidate_first_eye_cm": [
+        -895.44,
+        -1920.0,
+        61.01
+      ],
+      "candidate_next_eye_cm": [
+        -894.09,
+        -1920.0,
+        62.5
+      ],
+      "original_first_eye_cm": [
+        -895.44,
+        -1920.0,
+        61.01
+      ],
+      "original_next_eye_cm": [
+        -894.09,
+        -1920.0,
+        62.5
+      ],
+      "candidate_step_cm": 2.011,
+      "original_step_cm": 2.011,
+      "full_body_first_hit": {
+        "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "distance_cm": 0.0,
+        "initial_overlap": true,
+        "impact_xyz_cm": [
+          -886.311,
+          -1920.0,
+          -82.078
+        ],
+        "impact_normal": [
+          -0.518,
+          0.0,
+          0.856
+        ]
+      },
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": {
+        "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "distance_cm": 0.0,
+        "initial_overlap": true,
+        "impact_xyz_cm": [
+          -886.311,
+          -1920.0,
+          -82.078
+        ],
+        "impact_normal": [
+          -0.518,
+          0.0,
+          0.856
+        ]
+      },
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -98.99,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -4.702,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 79.702,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -895.44,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -98.245,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -5.447,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 80.447,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -894.765,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -97.5,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -6.192,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 81.192,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -894.09,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1068,
+      "to_frame": 1069,
+      "candidate_first_eye_cm": [
+        -894.09,
+        -1920.0,
+        62.5
+      ],
+      "candidate_next_eye_cm": [
+        -892.73,
+        -1920.0,
+        64.284
+      ],
+      "original_first_eye_cm": [
+        -894.09,
+        -1920.0,
+        62.5
+      ],
+      "original_next_eye_cm": [
+        -892.73,
+        -1920.0,
+        64.0
+      ],
+      "candidate_step_cm": 2.243,
+      "original_step_cm": 2.025,
+      "full_body_first_hit": {
+        "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "distance_cm": 0.0,
+        "initial_overlap": true,
+        "impact_xyz_cm": [
+          -886.311,
+          -1920.0,
+          -82.078
+        ],
+        "impact_normal": [
+          -0.425,
+          0.0,
+          0.905
+        ]
+      },
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": {
+        "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+        "distance_cm": 0.0,
+        "initial_overlap": true,
+        "impact_xyz_cm": [
+          -886.311,
+          -1920.0,
+          -82.078
+        ],
+        "impact_normal": [
+          -0.425,
+          0.0,
+          0.905
+        ]
+      },
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -97.5,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -6.192,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 81.192,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -894.09,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -96.608,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -7.084,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 82.084,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -893.41,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -95.716,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -7.976,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 82.976,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -892.73,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1069,
+      "to_frame": 1070,
+      "candidate_first_eye_cm": [
+        -892.73,
+        -1920.0,
+        64.284
+      ],
+      "candidate_next_eye_cm": [
+        -891.36,
+        -1920.0,
+        66.517
+      ],
+      "original_first_eye_cm": [
+        -892.73,
+        -1920.0,
+        64.0
+      ],
+      "original_next_eye_cm": [
+        -891.36,
+        -1920.0,
+        65.5
+      ],
+      "candidate_step_cm": 2.62,
+      "original_step_cm": 2.031,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": null,
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -95.716,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -7.976,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 82.976,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -892.73,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -94.6,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -9.092,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 84.092,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -892.045,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -93.483,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -10.209,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 85.209,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -891.36,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1070,
+      "to_frame": 1071,
+      "candidate_first_eye_cm": [
+        -891.36,
+        -1920.0,
+        66.517
+      ],
+      "candidate_next_eye_cm": [
+        -890.0,
+        -1920.0,
+        69.019
+      ],
+      "original_first_eye_cm": [
+        -891.36,
+        -1920.0,
+        65.5
+      ],
+      "original_next_eye_cm": [
+        -890.0,
+        -1920.0,
+        67.0
+      ],
+      "candidate_step_cm": 2.848,
+      "original_step_cm": 2.025,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": null,
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -93.483,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -10.209,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 85.209,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -891.36,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -92.232,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -11.46,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 86.46,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -890.68,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": false,
+          "foot_z_cm": -90.981,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -12.711,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 87.711,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -890.0,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1071,
+      "to_frame": 1072,
+      "candidate_first_eye_cm": [
+        -890.0,
+        -1920.0,
+        69.019
+      ],
+      "candidate_next_eye_cm": [
+        -888.64,
+        -1920.0,
+        71.611
+      ],
+      "original_first_eye_cm": [
+        -890.0,
+        -1920.0,
+        67.0
+      ],
+      "original_next_eye_cm": [
+        -888.64,
+        -1920.0,
+        68.5
+      ],
+      "candidate_step_cm": 2.927,
+      "original_step_cm": 2.025,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": null,
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": false,
+          "foot_z_cm": -90.981,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -12.711,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 87.711,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -890.0,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": false,
+          "foot_z_cm": -89.685,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -14.007,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 89.007,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -889.32,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": false,
+          "foot_z_cm": -88.389,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -15.303,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 90.303,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -888.64,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1072,
+      "to_frame": 1073,
+      "candidate_first_eye_cm": [
+        -888.64,
+        -1920.0,
+        71.611
+      ],
+      "candidate_next_eye_cm": [
+        -887.27,
+        -1920.0,
+        74.113
+      ],
+      "original_first_eye_cm": [
+        -888.64,
+        -1920.0,
+        68.5
+      ],
+      "original_next_eye_cm": [
+        -887.27,
+        -1920.0,
+        70.0
+      ],
+      "candidate_step_cm": 2.853,
+      "original_step_cm": 2.031,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": null,
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": false,
+          "foot_z_cm": -88.389,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -15.303,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 90.303,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -888.64,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": false,
+          "foot_z_cm": -87.138,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -16.554,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 91.554,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -887.955,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": false,
+          "foot_z_cm": -85.887,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -17.805,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 92.805,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -887.27,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1073,
+      "to_frame": 1074,
+      "candidate_first_eye_cm": [
+        -887.27,
+        -1920.0,
+        74.113
+      ],
+      "candidate_next_eye_cm": [
+        -885.91,
+        -1920.0,
+        76.346
+      ],
+      "original_first_eye_cm": [
+        -887.27,
+        -1920.0,
+        70.0
+      ],
+      "original_next_eye_cm": [
+        -885.91,
+        -1920.0,
+        71.5
+      ],
+      "candidate_step_cm": 2.615,
+      "original_step_cm": 2.025,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": null,
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": false,
+          "foot_z_cm": -85.887,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -17.805,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 92.805,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -887.27,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": false,
+          "foot_z_cm": -84.77,
+          "hit_surface_z_cm": -103.692,
+          "surface_minus_foot_cm": -18.921,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 93.921,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -886.59,
+              -1920.0,
+              -103.692
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -83.654,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 1.776,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 73.224,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -885.91,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1074,
+      "to_frame": 1075,
+      "candidate_first_eye_cm": [
+        -885.91,
+        -1920.0,
+        76.346
+      ],
+      "candidate_next_eye_cm": [
+        -884.56,
+        -1920.0,
+        78.12
+      ],
+      "original_first_eye_cm": [
+        -885.91,
+        -1920.0,
+        71.5
+      ],
+      "original_next_eye_cm": [
+        -884.56,
+        -1920.0,
+        72.99
+      ],
+      "candidate_step_cm": 2.229,
+      "original_step_cm": 2.011,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": null,
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -83.654,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 1.776,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 73.224,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -885.91,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -82.767,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.889,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.111,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -885.235,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -884.56,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1075,
+      "to_frame": 1076,
+      "candidate_first_eye_cm": [
+        -884.56,
+        -1920.0,
+        78.12
+      ],
+      "candidate_next_eye_cm": [
+        -883.35,
+        -1920.0,
+        78.12
+      ],
+      "original_first_eye_cm": [
+        -884.56,
+        -1920.0,
+        72.99
+      ],
+      "original_next_eye_cm": [
+        -883.35,
+        -1920.0,
+        74.32
+      ],
+      "candidate_step_cm": 1.21,
+      "original_step_cm": 1.798,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": {
+        "actor": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+        "distance_cm": 0.455,
+        "initial_overlap": false,
+        "impact_xyz_cm": [
+          -868.533,
+          -1920.0,
+          -65.343
+        ],
+        "impact_normal": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -884.56,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -883.955,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -883.35,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1076,
+      "to_frame": 1077,
+      "candidate_first_eye_cm": [
+        -883.35,
+        -1920.0,
+        78.12
+      ],
+      "candidate_next_eye_cm": [
+        -882.32,
+        -1920.0,
+        78.12
+      ],
+      "original_first_eye_cm": [
+        -883.35,
+        -1920.0,
+        74.32
+      ],
+      "original_next_eye_cm": [
+        -882.32,
+        -1920.0,
+        75.44
+      ],
+      "candidate_step_cm": 1.03,
+      "original_step_cm": 1.522,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": {
+        "actor": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+        "distance_cm": 0.0,
+        "initial_overlap": true,
+        "impact_xyz_cm": [
+          -868.533,
+          -1920.0,
+          -65.344
+        ],
+        "impact_normal": [
+          -0.786,
+          0.0,
+          0.619
+        ]
+      },
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -883.35,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -882.835,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -882.32,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1077,
+      "to_frame": 1078,
+      "candidate_first_eye_cm": [
+        -882.32,
+        -1920.0,
+        78.12
+      ],
+      "candidate_next_eye_cm": [
+        -881.49,
+        -1920.0,
+        78.12
+      ],
+      "original_first_eye_cm": [
+        -882.32,
+        -1920.0,
+        75.44
+      ],
+      "original_next_eye_cm": [
+        -881.49,
+        -1920.0,
+        76.36
+      ],
+      "candidate_step_cm": 0.83,
+      "original_step_cm": 1.239,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": {
+        "actor": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+        "distance_cm": 0.0,
+        "initial_overlap": true,
+        "impact_xyz_cm": [
+          -868.533,
+          -1920.0,
+          -65.344
+        ],
+        "impact_normal": [
+          -0.733,
+          0.0,
+          0.68
+        ]
+      },
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -882.32,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -881.905,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -881.49,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1078,
+      "to_frame": 1079,
+      "candidate_first_eye_cm": [
+        -881.49,
+        -1920.0,
+        78.12
+      ],
+      "candidate_next_eye_cm": [
+        -880.84,
+        -1920.0,
+        78.12
+      ],
+      "original_first_eye_cm": [
+        -881.49,
+        -1920.0,
+        76.36
+      ],
+      "original_next_eye_cm": [
+        -880.84,
+        -1920.0,
+        77.08
+      ],
+      "candidate_step_cm": 0.65,
+      "original_step_cm": 0.97,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": {
+        "actor": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+        "distance_cm": 0.0,
+        "initial_overlap": true,
+        "impact_xyz_cm": [
+          -868.533,
+          -1920.0,
+          -65.344
+        ],
+        "impact_normal": [
+          -0.687,
+          0.0,
+          0.727
+        ]
+      },
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -881.49,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -881.165,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.84,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1079,
+      "to_frame": 1080,
+      "candidate_first_eye_cm": [
+        -880.84,
+        -1920.0,
+        78.12
+      ],
+      "candidate_next_eye_cm": [
+        -880.37,
+        -1920.0,
+        78.36
+      ],
+      "original_first_eye_cm": [
+        -880.84,
+        -1920.0,
+        77.08
+      ],
+      "original_next_eye_cm": [
+        -880.37,
+        -1920.0,
+        77.59
+      ],
+      "candidate_step_cm": 0.528,
+      "original_step_cm": 0.694,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": {
+        "actor": "Walls_Basic_Wall_C1010_Interior_Partition__3-1_2__Stud_W__2_GYP__114",
+        "distance_cm": 0.0,
+        "initial_overlap": true,
+        "impact_xyz_cm": [
+          -868.533,
+          -1920.0,
+          -65.344
+        ],
+        "impact_normal": [
+          -0.649,
+          0.0,
+          0.761
+        ]
+      },
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -81.88,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.002,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.998,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.84,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.76,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": -0.118,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 75.118,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.605,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.64,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": -0.238,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 75.238,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.37,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1080,
+      "to_frame": 1081,
+      "candidate_first_eye_cm": [
+        -880.37,
+        -1920.0,
+        78.36
+      ],
+      "candidate_next_eye_cm": [
+        -880.09,
+        -1920.0,
+        78.17
+      ],
+      "original_first_eye_cm": [
+        -880.37,
+        -1920.0,
+        77.59
+      ],
+      "original_next_eye_cm": [
+        -880.09,
+        -1920.0,
+        77.9
+      ],
+      "candidate_step_cm": 0.338,
+      "original_step_cm": 0.418,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": null,
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -81.64,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": -0.238,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 75.238,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.37,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.735,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": -0.143,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 75.143,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.23,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.83,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": -0.048,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 75.048,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.09,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1081,
+      "to_frame": 1082,
+      "candidate_first_eye_cm": [
+        -880.09,
+        -1920.0,
+        78.17
+      ],
+      "candidate_next_eye_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "original_first_eye_cm": [
+        -880.09,
+        -1920.0,
+        77.9
+      ],
+      "original_next_eye_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "candidate_step_cm": 0.192,
+      "original_step_cm": 0.135,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": null,
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -81.83,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": -0.048,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 75.048,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.09,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -81.915,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.037,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_38",
+            "distance_cm": 74.963,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.045,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -82.0,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.122,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.878,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.0,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "from_frame": 1082,
+      "to_frame": 1083,
+      "candidate_first_eye_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "candidate_next_eye_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "original_first_eye_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "original_next_eye_cm": [
+        -880.0,
+        -1920.0,
+        78.0
+      ],
+      "candidate_step_cm": 0.0,
+      "original_step_cm": 0.0,
+      "full_body_first_hit": null,
+      "riser_excluded_first_hit": null,
+      "original_full_body_first_hit": null,
+      "native_floor_samples_start_mid_end": [
+        {
+          "supported": true,
+          "foot_z_cm": -82.0,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.122,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.878,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.0,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -82.0,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.122,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.878,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.0,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "supported": true,
+          "foot_z_cm": -82.0,
+          "hit_surface_z_cm": -81.878,
+          "surface_minus_foot_cm": 0.122,
+          "down_first_hit": {
+            "actor": "Runs_Non-Monolithic_Run_2__Tread_1__Nosing_1_4__Riser_17",
+            "distance_cm": 74.878,
+            "initial_overlap": false,
+            "impact_xyz_cm": [
+              -880.0,
+              -1920.0,
+              -81.878
+            ],
+            "impact_normal": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "eye_up_80cm_first_hits_start_mid_end": [
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "decision": "HOLD_LOCAL_GEOMETRY_FAILED"
+}
