@@ -1,0 +1,2416 @@
+{
+  "schema": "W1529.R16.Native90RollRotationBatch.v1",
+  "mode": "APPLY_BATCH",
+  "utc": "2026-11-16T09:35:58.832105+00:00",
+  "master": "/Game/Wieland1529/L_Site_M4",
+  "lighting_sublevel": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+  "source_manifest_sha256": "cd1eb6f70600fa2fadcc906cff239aa5debab3d1aab92fd3cb4d043d4700ee4c",
+  "counts_before": {
+    "UNROTATED_SOURCE": 109,
+    "CORRECTED_NEGATIVE_90_ROLL": 11
+  },
+  "exclusion_R04_additions": [
+    "TRIMLESS_R04_ADD_001",
+    "TRIMLESS_R04_ADD_002"
+  ],
+  "r12_holds_preserved_count": 13,
+  "original_pointlights_preserved_count": 240,
+  "selected": [
+    "TRIMLESS_R04_NorthPenthouse_3_029",
+    "TRIMLESS_R04_NorthPenthouse_3_030",
+    "TRIMLESS_R04_NorthPenthouse_3_031",
+    "TRIMLESS_R04_NorthPenthouse_3_032",
+    "TRIMLESS_R04_NorthPenthouse_3_033",
+    "TRIMLESS_R04_NorthPenthouse_3_034",
+    "TRIMLESS_R04_NorthPenthouse_3_035",
+    "TRIMLESS_R04_NorthPenthouse_3_036",
+    "TRIMLESS_R04_NorthPenthouse_3_037",
+    "TRIMLESS_R04_NorthPenthouse_3_038"
+  ],
+  "changed": [
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_029",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_36",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_029_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1186.665,
+            -1023.442,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_029"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1191.745,
+              -1023.387,
+              1142.2
+            ],
+            "max_cm": [
+              -1181.585,
+              -1020.442,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_37",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_029_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1186.665,
+            -1023.442,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_029"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1191.925,
+              -1023.442,
+              1142.02
+            ],
+            "max_cm": [
+              -1181.405,
+              -1023.377,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_38",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_029_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1186.665,
+            -1023.442,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_029"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1190.515,
+              -1020.342,
+              1143.43
+            ],
+            "max_cm": [
+              -1182.815,
+              -1020.342,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_36",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_029_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1186.665,
+            -1023.442,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_029"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1191.745,
+              -1028.522,
+              1147.335
+            ],
+            "max_cm": [
+              -1181.585,
+              -1018.362,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_37",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_029_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1186.665,
+            -1023.442,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_029"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1191.925,
+              -1028.702,
+              1147.28
+            ],
+            "max_cm": [
+              -1181.405,
+              -1018.182,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_38",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_029_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1186.665,
+            -1023.442,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_029"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1190.515,
+              -1027.292,
+              1150.38
+            ],
+            "max_cm": [
+              -1182.815,
+              -1019.592,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    },
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_030",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_39",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_030_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1104.652,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_030"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1109.732,
+              -790.183,
+              1142.2
+            ],
+            "max_cm": [
+              -1099.572,
+              -787.238,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_40",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_030_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1104.652,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_030"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1109.912,
+              -790.238,
+              1142.02
+            ],
+            "max_cm": [
+              -1099.392,
+              -790.173,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_41",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_030_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1104.652,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_030"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1108.502,
+              -787.138,
+              1143.43
+            ],
+            "max_cm": [
+              -1100.802,
+              -787.138,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_39",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_030_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1104.652,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_030"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1109.732,
+              -795.318,
+              1147.335
+            ],
+            "max_cm": [
+              -1099.572,
+              -785.158,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_40",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_030_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1104.652,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_030"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1109.912,
+              -795.498,
+              1147.28
+            ],
+            "max_cm": [
+              -1099.392,
+              -784.978,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_41",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_030_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1104.652,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_030"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1108.502,
+              -794.088,
+              1150.38
+            ],
+            "max_cm": [
+              -1100.802,
+              -786.388,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    },
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_031",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_42",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_031_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1282.364,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_031"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1287.444,
+              -790.183,
+              1142.2
+            ],
+            "max_cm": [
+              -1277.284,
+              -787.238,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_43",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_031_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1282.364,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_031"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1287.624,
+              -790.238,
+              1142.02
+            ],
+            "max_cm": [
+              -1277.104,
+              -790.173,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_44",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_031_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1282.364,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_031"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1286.214,
+              -787.138,
+              1143.43
+            ],
+            "max_cm": [
+              -1278.514,
+              -787.138,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_42",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_031_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1282.364,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_031"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1287.444,
+              -795.318,
+              1147.335
+            ],
+            "max_cm": [
+              -1277.284,
+              -785.158,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_43",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_031_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1282.364,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_031"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1287.624,
+              -795.498,
+              1147.28
+            ],
+            "max_cm": [
+              -1277.104,
+              -784.978,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_44",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_031_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1282.364,
+            -790.238,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_031"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1286.214,
+              -794.088,
+              1150.38
+            ],
+            "max_cm": [
+              -1278.514,
+              -786.388,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    },
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_032",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_45",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_032_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1103.322,
+            -460.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_032"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1108.402,
+              -459.983,
+              1142.2
+            ],
+            "max_cm": [
+              -1098.242,
+              -457.038,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_46",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_032_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1103.322,
+            -460.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_032"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1108.582,
+              -460.038,
+              1142.02
+            ],
+            "max_cm": [
+              -1098.062,
+              -459.973,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_47",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_032_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1103.322,
+            -460.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_032"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1107.172,
+              -456.938,
+              1143.43
+            ],
+            "max_cm": [
+              -1099.472,
+              -456.938,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_45",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_032_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1103.322,
+            -460.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_032"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1108.402,
+              -465.118,
+              1147.335
+            ],
+            "max_cm": [
+              -1098.242,
+              -454.958,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_46",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_032_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1103.322,
+            -460.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_032"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1108.582,
+              -465.298,
+              1147.28
+            ],
+            "max_cm": [
+              -1098.062,
+              -454.778,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_47",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_032_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -1103.322,
+            -460.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_032"
+          ],
+          "bounds": {
+            "min_cm": [
+              -1107.172,
+              -463.888,
+              1150.38
+            ],
+            "max_cm": [
+              -1099.472,
+              -456.188,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    },
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_033",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_48",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_033_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -714.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_033"
+          ],
+          "bounds": {
+            "min_cm": [
+              -953.858,
+              -713.983,
+              1142.2
+            ],
+            "max_cm": [
+              -943.698,
+              -711.038,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_49",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_033_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -714.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_033"
+          ],
+          "bounds": {
+            "min_cm": [
+              -954.038,
+              -714.038,
+              1142.02
+            ],
+            "max_cm": [
+              -943.518,
+              -713.973,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_50",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_033_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -714.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_033"
+          ],
+          "bounds": {
+            "min_cm": [
+              -952.628,
+              -710.938,
+              1143.43
+            ],
+            "max_cm": [
+              -944.928,
+              -710.938,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_48",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_033_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -714.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_033"
+          ],
+          "bounds": {
+            "min_cm": [
+              -953.858,
+              -719.118,
+              1147.335
+            ],
+            "max_cm": [
+              -943.698,
+              -708.958,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_49",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_033_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -714.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_033"
+          ],
+          "bounds": {
+            "min_cm": [
+              -954.038,
+              -719.298,
+              1147.28
+            ],
+            "max_cm": [
+              -943.518,
+              -708.778,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_50",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_033_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -714.038,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_033"
+          ],
+          "bounds": {
+            "min_cm": [
+              -952.628,
+              -717.888,
+              1150.38
+            ],
+            "max_cm": [
+              -944.928,
+              -710.188,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    },
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_034",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_51",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_034_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -896.918,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_034"
+          ],
+          "bounds": {
+            "min_cm": [
+              -953.858,
+              -896.863,
+              1142.2
+            ],
+            "max_cm": [
+              -943.698,
+              -893.918,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_52",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_034_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -896.918,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_034"
+          ],
+          "bounds": {
+            "min_cm": [
+              -954.038,
+              -896.918,
+              1142.02
+            ],
+            "max_cm": [
+              -943.518,
+              -896.853,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_53",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_034_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -896.918,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_034"
+          ],
+          "bounds": {
+            "min_cm": [
+              -952.628,
+              -893.818,
+              1143.43
+            ],
+            "max_cm": [
+              -944.928,
+              -893.818,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_51",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_034_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -896.918,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_034"
+          ],
+          "bounds": {
+            "min_cm": [
+              -953.858,
+              -901.998,
+              1147.335
+            ],
+            "max_cm": [
+              -943.698,
+              -891.838,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_52",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_034_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -896.918,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_034"
+          ],
+          "bounds": {
+            "min_cm": [
+              -954.038,
+              -902.178,
+              1147.28
+            ],
+            "max_cm": [
+              -943.518,
+              -891.658,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_53",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_034_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -896.918,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_034"
+          ],
+          "bounds": {
+            "min_cm": [
+              -952.628,
+              -900.768,
+              1150.38
+            ],
+            "max_cm": [
+              -944.928,
+              -893.068,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    },
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_035",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_54",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_035_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -1079.798,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_035"
+          ],
+          "bounds": {
+            "min_cm": [
+              -953.858,
+              -1079.743,
+              1142.2
+            ],
+            "max_cm": [
+              -943.698,
+              -1076.798,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_55",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_035_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -1079.798,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_035"
+          ],
+          "bounds": {
+            "min_cm": [
+              -954.038,
+              -1079.798,
+              1142.02
+            ],
+            "max_cm": [
+              -943.518,
+              -1079.733,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_56",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_035_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -1079.798,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_035"
+          ],
+          "bounds": {
+            "min_cm": [
+              -952.628,
+              -1076.698,
+              1143.43
+            ],
+            "max_cm": [
+              -944.928,
+              -1076.698,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_54",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_035_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -1079.798,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_035"
+          ],
+          "bounds": {
+            "min_cm": [
+              -953.858,
+              -1084.878,
+              1147.335
+            ],
+            "max_cm": [
+              -943.698,
+              -1074.718,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_55",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_035_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -1079.798,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_035"
+          ],
+          "bounds": {
+            "min_cm": [
+              -954.038,
+              -1085.058,
+              1147.28
+            ],
+            "max_cm": [
+              -943.518,
+              -1074.538,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_56",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_035_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -948.778,
+            -1079.798,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_035"
+          ],
+          "bounds": {
+            "min_cm": [
+              -952.628,
+              -1083.648,
+              1150.38
+            ],
+            "max_cm": [
+              -944.928,
+              -1075.948,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    },
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_036",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_57",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_036_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -972.988,
+            -1293.158,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_036"
+          ],
+          "bounds": {
+            "min_cm": [
+              -978.068,
+              -1293.103,
+              1142.2
+            ],
+            "max_cm": [
+              -967.908,
+              -1290.158,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_58",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_036_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -972.988,
+            -1293.158,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_036"
+          ],
+          "bounds": {
+            "min_cm": [
+              -978.248,
+              -1293.158,
+              1142.02
+            ],
+            "max_cm": [
+              -967.728,
+              -1293.093,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_59",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_036_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -972.988,
+            -1293.158,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_036"
+          ],
+          "bounds": {
+            "min_cm": [
+              -976.838,
+              -1290.058,
+              1143.43
+            ],
+            "max_cm": [
+              -969.138,
+              -1290.058,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_57",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_036_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -972.988,
+            -1293.158,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_036"
+          ],
+          "bounds": {
+            "min_cm": [
+              -978.068,
+              -1298.238,
+              1147.335
+            ],
+            "max_cm": [
+              -967.908,
+              -1288.078,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_58",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_036_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -972.988,
+            -1293.158,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_036"
+          ],
+          "bounds": {
+            "min_cm": [
+              -978.248,
+              -1298.418,
+              1147.28
+            ],
+            "max_cm": [
+              -967.728,
+              -1287.898,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_59",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_036_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -972.988,
+            -1293.158,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_036"
+          ],
+          "bounds": {
+            "min_cm": [
+              -976.838,
+              -1297.008,
+              1150.38
+            ],
+            "max_cm": [
+              -969.138,
+              -1289.308,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    },
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_037",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_60",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_037_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1519.853,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_037"
+          ],
+          "bounds": {
+            "min_cm": [
+              -968.702,
+              -1519.798,
+              1142.2
+            ],
+            "max_cm": [
+              -958.542,
+              -1516.853,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_61",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_037_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1519.853,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_037"
+          ],
+          "bounds": {
+            "min_cm": [
+              -968.882,
+              -1519.853,
+              1142.02
+            ],
+            "max_cm": [
+              -958.362,
+              -1519.788,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_62",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_037_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1519.853,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_037"
+          ],
+          "bounds": {
+            "min_cm": [
+              -967.472,
+              -1516.753,
+              1143.43
+            ],
+            "max_cm": [
+              -959.772,
+              -1516.753,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_60",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_037_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1519.853,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_037"
+          ],
+          "bounds": {
+            "min_cm": [
+              -968.702,
+              -1524.933,
+              1147.335
+            ],
+            "max_cm": [
+              -958.542,
+              -1514.773,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_61",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_037_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1519.853,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_037"
+          ],
+          "bounds": {
+            "min_cm": [
+              -968.882,
+              -1525.113,
+              1147.28
+            ],
+            "max_cm": [
+              -958.362,
+              -1514.593,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_62",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_037_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1519.853,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_037"
+          ],
+          "bounds": {
+            "min_cm": [
+              -967.472,
+              -1523.703,
+              1150.38
+            ],
+            "max_cm": [
+              -959.772,
+              -1516.003,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    },
+    {
+      "id": "TRIMLESS_R04_NorthPenthouse_3_038",
+      "source_revision": "R04",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_63",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_038_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1702.733,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_038"
+          ],
+          "bounds": {
+            "min_cm": [
+              -968.702,
+              -1702.678,
+              1142.2
+            ],
+            "max_cm": [
+              -958.542,
+              -1699.733,
+              1152.36
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_64",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_038_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1702.733,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_038"
+          ],
+          "bounds": {
+            "min_cm": [
+              -968.882,
+              -1702.733,
+              1142.02
+            ],
+            "max_cm": [
+              -958.362,
+              -1702.668,
+              1152.54
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_65",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_038_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1702.733,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_038"
+          ],
+          "bounds": {
+            "min_cm": [
+              -967.472,
+              -1699.633,
+              1143.43
+            ],
+            "max_cm": [
+              -959.772,
+              -1699.633,
+              1151.13
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_63",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_038_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1702.733,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_038"
+          ],
+          "bounds": {
+            "min_cm": [
+              -968.702,
+              -1707.813,
+              1147.335
+            ],
+            "max_cm": [
+              -958.542,
+              -1697.653,
+              1150.28
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_64",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_038_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1702.733,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_038"
+          ],
+          "bounds": {
+            "min_cm": [
+              -968.882,
+              -1707.993,
+              1147.28
+            ],
+            "max_cm": [
+              -958.362,
+              -1697.473,
+              1147.345
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_65",
+          "label": "TRIMLESS_R04_NorthPenthouse_3_038_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -963.622,
+            -1702.733,
+            1147.28
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R04",
+            "TRIMLESS_R04_NorthPenthouse_3_038"
+          ],
+          "bounds": {
+            "min_cm": [
+              -967.472,
+              -1706.583,
+              1150.38
+            ],
+            "max_cm": [
+              -959.772,
+              -1698.883,
+              1150.38
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1148.08
+    }
+  ],
+  "named_saves": [
+    "/Game/Wieland1529/Lighting/L_Trimless4in_R04"
+  ],
+  "status": "APPLIED_VERIFIED_NAMED_SAVE",
+  "before_backup": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wells_north\\lighting_r16_ceiling_visual\\R16_NATIVE_IMMUTABLE_ACTOR_ROTATION_BEFORE.json",
+  "before_backup_sha256": "d28cc7e97fd9c1929ce4b33c6e6d35625534fadbcae0b78620b08bc0604c1325",
+  "counts_after": {
+    "UNROTATED_SOURCE": 99,
+    "CORRECTED_NEGATIVE_90_ROLL": 21
+  },
+  "pointlight_actor_mutations": 0,
+  "held_R12_source_actor_mutations": 0,
+  "unverified_R04_ADD_actor_mutations": 0,
+  "receipt": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wells_north\\lighting_r16_ceiling_visual\\R16_NATIVE_ROTATION_BATCH_006.json"
+}

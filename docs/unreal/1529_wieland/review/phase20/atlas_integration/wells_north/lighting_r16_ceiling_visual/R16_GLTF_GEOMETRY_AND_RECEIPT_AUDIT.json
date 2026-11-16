@@ -1,0 +1,227 @@
+{
+  "schema": "w1529.r16.offline_glb_4f_geometry.v1",
+  "r04_original_glb": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wells_north\\lighting_r04\\Trimless_4in_101p6mm_Aperture_R04.glb",
+  "r04_glb_sha256": "2989f27967d8fac95c6463b5e4726d8cdf61c226342127d0629b97d336d161a0",
+  "gltf_generator": "https://github.com/mikedh/trimesh",
+  "gltf_declared_up_axis": "Y per glTF convention; scene node transforms must be inspected before UE import",
+  "glb_scene_nodes": 3,
+  "components": [
+    {
+      "node": "Plaster_flush_transition_4in",
+      "node_index": 0,
+      "ancestors": [],
+      "mesh_name": "Plaster_flush_transition_4in",
+      "primitive_index": 0,
+      "position_local_m_bounds": [
+        [
+          -0.05260000005364418,
+          -0.05260000005364418,
+          0.0
+        ],
+        [
+          0.05260000005364418,
+          0.05260000005364418,
+          0.0006500000017695129
+        ]
+      ],
+      "node_transformed_m_bounds": [
+        [
+          -0.05260000005364418,
+          -0.05260000005364418,
+          0.0
+        ],
+        [
+          0.05260000005364418,
+          0.05260000005364418,
+          0.0006500000017695129
+        ]
+      ],
+      "node_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "material_name": "00_Plaster_flush_transition_4in",
+      "baseColorFactor": [
+        0.9490196078431372,
+        0.9450980392156862,
+        0.9254901960784314,
+        1.0
+      ]
+    },
+    {
+      "node": "Dark_deep_conical_baffle",
+      "node_index": 1,
+      "ancestors": [],
+      "mesh_name": "Dark_deep_conical_baffle",
+      "primitive_index": 0,
+      "position_local_m_bounds": [
+        [
+          -0.05079999938607216,
+          -0.05079999938607216,
+          0.0005499999970197678
+        ],
+        [
+          0.05079999938607216,
+          0.05079999938607216,
+          0.029999999329447746
+        ]
+      ],
+      "node_transformed_m_bounds": [
+        [
+          -0.05079999938607216,
+          -0.05079999938607216,
+          0.0005499999970197678
+        ],
+        [
+          0.05079999938607216,
+          0.05079999938607216,
+          0.029999999329447746
+        ]
+      ],
+      "node_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "material_name": "01_Dark_deep_conical_baffle",
+      "baseColorFactor": [
+        0.07058823529411765,
+        0.07058823529411765,
+        0.07058823529411765,
+        1.0
+      ]
+    },
+    {
+      "node": "Warm_diffuser",
+      "node_index": 2,
+      "ancestors": [],
+      "mesh_name": "Warm_diffuser",
+      "primitive_index": 0,
+      "position_local_m_bounds": [
+        [
+          -0.03849999979138374,
+          -0.03849999979138374,
+          0.03099999949336052
+        ],
+        [
+          0.03849999979138374,
+          0.03849999979138374,
+          0.03099999949336052
+        ]
+      ],
+      "node_transformed_m_bounds": [
+        [
+          -0.03849999979138374,
+          -0.03849999979138374,
+          0.03099999949336052
+        ],
+        [
+          0.03849999979138374,
+          0.03849999979138374,
+          0.03099999949336052
+        ]
+      ],
+      "node_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "material_name": "02_Warm_diffuser",
+      "baseColorFactor": [
+        0.9215686274509803,
+        0.8196078431372549,
+        0.6588235294117647,
+        1.0
+      ]
+    }
+  ],
+  "glb_scene_m_bounds": [
+    [
+      -0.05260000005364418,
+      -0.05260000005364418,
+      0.0
+    ],
+    [
+      0.05260000005364418,
+      0.05260000005364418,
+      0.03099999949336052
+    ]
+  ],
+  "source_authoring_intent": "R04 builder: opening at local Z=0, 50.8mm radius, +Z recessed into roof; ring +0..0.65mm; baffle +0.55..30mm; diffuser +31mm",
+  "r12_placement": "3 imported static mesh parts all at ceiling underside minus 0.8cm; no rotation; scale 1",
+  "unreal_import_transforms_are_not_in_offline_glb": "Need runtime GetBounds, per-actor world transforms, normals and material slots",
+  "r12_source_schedule_sha256": "32fbac1efc452499558abbb7d4209860ecbe8f04f8a61bb98a9fd4210a579ba2",
+  "r12_schedule_count": 40,
+  "r12_readback_r02_sha256": "ad73a723d4688890f1e91c4d266d67ed6e9b534a1e1afa12367feec517cc9230",
+  "r12_readback_status": "VERIFIED_27_INSTALLED_13_UNCHANGED",
+  "r12_readback_statuses": {
+    "PASS_INSTALLED": 27,
+    "PASS_ORIGINAL_HOLD": 13
+  },
+  "r12_verified_installed": 27,
+  "r12_verified_original_holds": 13
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "W1529.R16.CorrectedVsOriginalNativeCeilingComparisonPlan.v1",
+  "purpose": "Two matched native stills to validate the -90 degree corrected 4-inch trimless fixture before any batch conversion",
+  "master_world": "/Game/Wieland1529/L_Site_M4",
+  "lighting_sublevel": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+  "source_manifest_sha256": "cd1eb6f70600fa2fadcc906cff239aa5debab3d1aab92fd3cb4d043d4700ee4c",
+  "successful_pilot_receipt": "R16_NATIVE_ROTATION_BATCH_004.json",
+  "successful_pilot_receipt_sha256": "b365f4c14a9f6b648b6f1abb2a17b73d1a6c2a70efb853ff0d0482344d39aa97",
+  "one_corrected_119_uncorrected": true,
+  "same_native_room_component": 2,
+  "same_measured_ceiling_underside_z_cm": 1457.007,
+  "source_center_spacing_cm": 162.56,
+  "source_center_spacing_ft": 5.33333,
+  "same_camera_relative_offset_cm": [35.0, 0.0, -35.0],
+  "same_aim_relative_to_underface_cm": [0.0, 0.0, -0.9],
+  "capture": {
+    "width": 1920,
+    "height": 1080,
+    "fov_degrees": 45.0,
+    "exposure_method": "Manual",
+    "fixed_ev100": 10.0,
+    "exposure_compensation_ev": 0.0,
+    "white_balance_kelvin": 5600,
+    "auto_exposure": false,
+    "tonemapper_color_grading": "same settings for both captures",
+    "native_unreal_render": true,
+    "required_source_census_before_capture": {
+      "R04_93_plus_R12_27_total_groups": 120,
+      "corrected_groups": 1,
+      "original_unrotated_groups": 119,
+      "untouched_R12_HOLD": 13
+    },
+    "overdark_fallback": "If both frames underexpose, re-capture both with EV100=9 at the same locked setting; never adjust only one camera"
+  },
+  "stations": [
+    {
+      "station_id": "S1_original_093",
+      "group_id": "TRIMLESS_R04_SouthPenthouse_4_093",
+      "mesh_labels_prefix": "TRIMLESS_R12_SouthPenthouse_4_093",
+      "expected_roll_degrees": 0.0,
+      "source_fixture_center_xy_cm": [-523.884, -1987.056],
+      "camera_world_xyz_cm": [-488.884, -1987.056, 1422.007],
+      "look_target_world_xyz_cm": [-523.884, -1987.056, 1456.107],
+      "expected_camera_pitch_yaw_roll_deg": [44.25378747, 180.0, 0.0],
+      "required_native_image": "R16_093_ORIGINAL_VERTICAL_NATIVE_EV10.png",
+      "roles": [
+        "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_345",
+        "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_346",
+        "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_347"
+      ],
+      "expected_ring_world_dimensions_cm": [10.52, 0.065, 10.52],
+      "expected_ring_low_z_cm": 1450.947,
+      "expected_diffuser_offset_along_world_y_cm": 3.0675
+    },
+    {
+      "station_id": "S2_corrected_094",
+      "group_id": "TRIMLESS_R04_SouthPenthouse_4_094",
+      "mesh_labels_prefix": "TRIMLESS_R12_SouthPenthouse_4_094",
+      "expected_roll_degrees": -90.0,
+      "source_fixture_center_xy_cm": [-361.324, -1987.056],
+      "camera_world_xyz_cm": [-326.324, -1987.056, 1422.007],
+      "look_target_world_xyz_cm": [-361.324, -1987.056, 1456.107],
+      "expected_camera_pitch_yaw_roll_deg": [44.25378747, 180.0, 0.0],
+      "required_native_image": "R16_094_CORRECTED_HORIZONTAL_NATIVE_EV10.png",
+      "roles": [
+        "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_348",
+        "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_349",
+        "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_350"
+      ],
+      "expected_ring_world_dimensions_cm": [10.52, 10.52, 0.065],
+      "expected_ring_low_z_cm": 1456.207,
+      "expected_diffuser_offset_along_world_z_cm": 3.0675
+    }
+  ],
+  "release_gate": "HOLD until two real native fixed-exposure stills, matching capture settings and source/actor proof are reviewed",
+  "prohibited_for_this_proof": "No additional fixture rotations, no PointLight changes, no geometry replacements, no batch application, no level or master saves"
+}

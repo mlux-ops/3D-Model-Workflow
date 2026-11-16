@@ -1,0 +1,274 @@
+{
+  "schema": "W1529.R16.Native90RollRotationBatch.v1",
+  "mode": "APPLY_ONE",
+  "utc": "2026-11-16T09:33:13.919260+00:00",
+  "master": "/Game/Wieland1529/L_Site_M4",
+  "lighting_sublevel": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+  "source_manifest_sha256": "cd1eb6f70600fa2fadcc906cff239aa5debab3d1aab92fd3cb4d043d4700ee4c",
+  "counts_before": {
+    "UNROTATED_SOURCE": 120,
+    "CORRECTED_NEGATIVE_90_ROLL": 0
+  },
+  "exclusion_R04_additions": [
+    "TRIMLESS_R04_ADD_001",
+    "TRIMLESS_R04_ADD_002"
+  ],
+  "r12_holds_preserved_count": 13,
+  "original_pointlights_preserved_count": 240,
+  "selected": [
+    "TRIMLESS_R04_SouthPenthouse_4_094"
+  ],
+  "changed": [
+    {
+      "id": "TRIMLESS_R04_SouthPenthouse_4_094",
+      "source_revision": "R12",
+      "before": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_348",
+          "label": "TRIMLESS_R12_SouthPenthouse_4_094_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -361.324,
+            -1987.056,
+            1456.207
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R12.FourthFloor",
+            "TRIMLESS_R04_SouthPenthouse_4_094"
+          ],
+          "bounds": {
+            "min_cm": [
+              -366.404,
+              -1987.001,
+              1451.127
+            ],
+            "max_cm": [
+              -356.244,
+              -1984.056,
+              1461.287
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_349",
+          "label": "TRIMLESS_R12_SouthPenthouse_4_094_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -361.324,
+            -1987.056,
+            1456.207
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R12.FourthFloor",
+            "TRIMLESS_R04_SouthPenthouse_4_094"
+          ],
+          "bounds": {
+            "min_cm": [
+              -366.584,
+              -1987.056,
+              1450.947
+            ],
+            "max_cm": [
+              -356.064,
+              -1986.991,
+              1461.467
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_350",
+          "label": "TRIMLESS_R12_SouthPenthouse_4_094_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -361.324,
+            -1987.056,
+            1456.207
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R12.FourthFloor",
+            "TRIMLESS_R04_SouthPenthouse_4_094"
+          ],
+          "bounds": {
+            "min_cm": [
+              -365.174,
+              -1983.956,
+              1452.357
+            ],
+            "max_cm": [
+              -357.474,
+              -1983.956,
+              1460.057
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_348",
+          "label": "TRIMLESS_R12_SouthPenthouse_4_094_G00",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -361.324,
+            -1987.056,
+            1456.207
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Dark_deep_conical_baffle.Dark_deep_conical_baffle",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R12.FourthFloor",
+            "TRIMLESS_R04_SouthPenthouse_4_094"
+          ],
+          "bounds": {
+            "min_cm": [
+              -366.404,
+              -1992.136,
+              1456.262
+            ],
+            "max_cm": [
+              -356.244,
+              -1981.976,
+              1459.207
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_349",
+          "label": "TRIMLESS_R12_SouthPenthouse_4_094_G01",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -361.324,
+            -1987.056,
+            1456.207
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Plaster_flush_transition_4in.Plaster_flush_transition_4in",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R12.FourthFloor",
+            "TRIMLESS_R04_SouthPenthouse_4_094"
+          ],
+          "bounds": {
+            "min_cm": [
+              -366.584,
+              -1992.316,
+              1456.207
+            ],
+            "max_cm": [
+              -356.064,
+              -1981.796,
+              1456.272
+            ]
+          }
+        },
+        {
+          "path": "/Game/Wieland1529/Lighting/L_Trimless4in_R04.L_Trimless4in_R04:PersistentLevel.StaticMeshActor_350",
+          "label": "TRIMLESS_R12_SouthPenthouse_4_094_G02",
+          "level": "/Game/Wieland1529/Lighting/L_Trimless4in_R04",
+          "xyz_cm": [
+            -361.324,
+            -1987.056,
+            1456.207
+          ],
+          "rotator": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "static_mesh": "/Game/Wieland1529/Lighting/Trimless4in_R04/Trimless_4in_101p6mm_Aperture_R04/StaticMeshes/Warm_diffuser.Warm_diffuser",
+          "visible": true,
+          "tags": [
+            "W1529.Trimless4in.R12.FourthFloor",
+            "TRIMLESS_R04_SouthPenthouse_4_094"
+          ],
+          "bounds": {
+            "min_cm": [
+              -365.174,
+              -1990.906,
+              1459.307
+            ],
+            "max_cm": [
+              -357.474,
+              -1983.206,
+              1459.307
+            ]
+          }
+        }
+      ],
+      "ceiling_underside_z_cm": 1457.007
+    }
+  ],
+  "named_saves": [
+    "/Game/Wieland1529/Lighting/L_Trimless4in_R04"
+  ],
+  "status": "APPLIED_VERIFIED_NAMED_SAVE",
+  "before_backup": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wells_north\\lighting_r16_ceiling_visual\\R16_NATIVE_IMMUTABLE_ACTOR_ROTATION_BEFORE.json",
+  "before_backup_sha256": "d28cc7e97fd9c1929ce4b33c6e6d35625534fadbcae0b78620b08bc0604c1325",
+  "counts_after": {
+    "UNROTATED_SOURCE": 119,
+    "CORRECTED_NEGATIVE_90_ROLL": 1
+  },
+  "pointlight_actor_mutations": 0,
+  "held_R12_source_actor_mutations": 0,
+  "unverified_R04_ADD_actor_mutations": 0,
+  "receipt": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wells_north\\lighting_r16_ceiling_visual\\R16_NATIVE_ROTATION_BATCH_004.json"
+}
