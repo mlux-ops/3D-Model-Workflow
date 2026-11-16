@@ -15,5 +15,6 @@ Scope: full four-block surroundings with Schiller-to-North photographic subset. 
 | A05 | PENDING | Fresh Phase20 N11–N14 final 1080p views/panorama, D1 1024-sample still, grazing views, frame/video-memory profile | Only after integration passes |
 | A06 | PENDING | Seven owner-requested videos and frame/duration/format inspections | Grade Level first; model final |
 | A07 | PENDING | r3 local+Drive package, evidence and full absolute-path hash inventory | Verify content before superseding r2 |
+| A03a | PENDING | Fresh current-asset 1533 roof XY material neutral pilot capture at 1920x1080 | New unique `pilot_postfix/1533_roof_post_xy_atlas_pilot_realtime.0000.png`; new tool `tools/atlas_pilot_capture.py`. Single native editor camera/render operation with camera, exposure and append restoration and readback. Check for actual streaking before any material edit |
 
 Rules: prime sole editor writer and committer; workers only write their own atlas_integration subfolders. Before each editor/render/delivery mutation mark a journal step PENDING and commit exact paths. No Save All, no production-map/Datasmith mutations, no editor restart/close, no source-photo textures or unlicensed republication, no memory-trigger cancellation. Read back and restore modified settings. Never infer actual demolition from permit status.
