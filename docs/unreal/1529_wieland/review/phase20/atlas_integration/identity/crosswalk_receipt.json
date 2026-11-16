@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-11-15",
+  "gis_count": 134,
+  "region_counts": {
+    "WELLS_SOUTH": 33,
+    "WELLS_NORTH": 35,
+    "WIELAND_SOUTH": 37,
+    "WIELAND_NORTH": 29
+  },
+  "footprint_2025_unique_ids": 134,
+  "county_match_status_counts": {
+    "CENTROID_CANDIDATE_ONLY_2022_VS_2025": 71,
+    "COUNTY_MATCH_UNRESOLVED": 59,
+    "CONFIRMED_SOURCE_SURVEY_AND_RECEIPTS": 4
+  },
+  "atlas_page_count": 25,
+  "atlas_page_joined_count": 24,
+  "atlas_pages_without_city_join": [
+    "W-1543"
+  ],
+  "atlas_pages_joined_to_multiple_polygons": {
+    "S-1512": 2,
+    "S-1515": 2,
+    "S-1550": 2,
+    "S-1561": 3,
+    "W-1527": 2,
+    "W-1526": 2,
+    "W-1533": 3
+  },
+  "city_county_collisions": {},
+  "condition_holds": 25,
+  "corner_slots": 24,
+  "photo_hashes_generated_from_read_only_files": 24,
+  "ue_actor_snapshot": {
+    "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json",
+    "utc": "2026-11-16T03:27:49.940782+00:00",
+    "level": "/Game/Wieland1529/L_Site_M4",
+    "actor_count": 5181,
+    "errors": [],
+    "dirty_maps": [],
+    "dirty_content": []
+  },
+  "ue_receipt_façade_target_count": 682,
+  "ue_snapshot_sha256": "6a0ea9a333456e0ae56976f2987daff737a812a376152d441de510fad3b3de91",
+  "ue_snapshot_read_method": "OFFLINE JSON PARSE ONLY",
+  "source_copyright": "Uncleared; no images copied, edited, downloaded, or embedded.",
+  "limitations": [
+    "City 2025 IDs are footprint candidate IDs, not certified physical street-facade IDs.",
+    "Nonproject Cook County PIN parcel mapping is unavailable. County OBJECTIDs are not PINs.",
+    "City and County crosswalk for nonproject entries uses approximate centroid triage only.",
+    "No current-condition field presence established by issuance or progress of demolition permits.",
+    "No corner-return buildings whose primary mailing address is a cross street were added.",
+    "R15 grid actors may include other objects; actor visibility is not building-specific."
+  ]
+}
