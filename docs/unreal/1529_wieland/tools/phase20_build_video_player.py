@@ -30,10 +30,18 @@ def main():
                     <div class="metadata">1920 × 1080 · {seconds:.1f} seconds · {clip["frames"]} frames · H.264</div>
                 </article>''')
         else:
-            refused = name == "Second Floor"
-            description = ("The original owner path crosses the modeled shower at segments "
-                           "33–34 and 43–44. The path has not been altered."
-                           if refused else "Rendering or converting from Unreal Engine 5.9.")
+            refused = name in ("Second Floor", "Fourth Floor")
+            if name == "Second Floor":
+                description = ("Original path refused at segments 33–34 and 43–44: "
+                               "both cross a parametric shower fixture. Owner revision "
+                               "required; original path preserved.")
+            elif name == "Fourth Floor":
+                description = ("Original path refused at segment 66–67: "
+                               "crosses duplex primary shower glass at approximately "
+                               "(-274, -1141, 1339) cm. Owner revision required; "
+                               "original path preserved.")
+            else:
+                description = "Rendering or converting from Unreal Engine 5.9."
             status = "Path blocked" if refused else "Pending"
             cards.append(f'''
                 <article class="clip pending">
@@ -66,7 +74,7 @@ video {{width:100%;aspect-ratio:16 / 9;display:block;background:#060709}}
 footer {{color:#8e9ba5;margin-top:30px;font-size:.85rem}}
 </style></head><body>
 <header><h1>1529 N. Wieland · Video Review</h1>
-<p>Full HD H.264 delivery videos · constant 23 fps · the original camera paths and walking durations are preserved. Unreal's 30 fps native masters remain separately available. These are local preview files; the final r3 package remains on hold until the blocked Second Floor route is corrected by the owner.</p></header>
+<p>Full HD H.264 delivery videos · constant 23 fps · the original camera paths and walking durations are preserved. Unreal's 30 fps native masters remain separately available. These are local preview files; the final r3 package remains on hold until the blocked Second Floor and Fourth Floor routes are corrected by the owner.</p></header>
 <section class="grid">{cards_html}</section>
 <section class="gallery"><h2>Latest Phase 20 stills</h2>
 <a href="../review/phase20/final_extension/OWNER_PHASE20_STILLS_20261115.jpg">Six-view still sheet</a>
