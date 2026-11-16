@@ -8,7 +8,7 @@ Scope: full four-block surroundings with Schiller-to-North photographic subset. 
 | Step | State | Scope | Result/evidence |
 |---|---|---|---|
 | A00 | DONE | Read task, inspect repository, historical checkpoint and atlas; allocate seven exclusive worker folders | Seven assigned (identity, four zones, evidence QA, acceptance QA); initial read-only repo status includes preexisting untracked media; preserved |
-| A01 | PENDING | Live UE5.9 read-only baseline, active-job reconciliation and full actor/asset/transform/material/visibility snapshot for workers | No editor edits allowed until identity pilot and evidence gates pass |
+| A01 | DONE | Live UE5.9 read-only baseline, active-job reconciliation and full actor/asset/transform/material/visibility snapshot for workers | 5,181 actors; 682 visible NDF; 180 visible NS; 0 dirty map/content packages; no export errors. Full snapshot `ue_snapshot_20261115.json`, SHA256 `6a0ea9a333456e0ae56976f2987daff737a812a376152d441de510fad3b3de91`. Workers received full path |
 | A02 | PENDING | Physical building crosswalk and immediate-neighbor identity verdict | Await identity worker, separate 1525/1527 and 1533-1537 |
 | A03 | PENDING | Pilot architecture translation and independent evidence/geometry reviews | Two immediate neighbors, dated W8 and one Wells frontage |
 | A04 | PENDING | Native serial atlas integration; preserve 682-facade/180-street baseline and all variants | Only if pilot passes |
