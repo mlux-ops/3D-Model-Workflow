@@ -1,0 +1,124 @@
+{
+  "verdict": "REVIEW_ONLY_CANDIDATE_NOT_FIELD_ACCEPTED",
+  "source_sha256": "8aa93cdceedf16d73b265eb21bfa8e9359682bdf2caff7c246b1ec6cb9aeb72f",
+  "source_clean_sha256": "be24f6042972217815206262814e4e6add1be5cc397a28371582d678240e0813",
+  "candidate_native_sha256": "40b0941d4050f5dfef12816abcdce9e21cad15e885beeeb3c98d94997c08ce77",
+  "candidate_glb_sha256": "f81c87f0c0f07b5ae1d15dff1b2381ca878c8a5a4fa3dcf36631cd96d962ecb1",
+  "source_triangles": 3987,
+  "candidate_triangles": 4947,
+  "source_top_local_cm": 1550.05,
+  "candidate_top_local_cm": 1550.05,
+  "pivot_unchanged": true,
+  "retained_non_front_triangles_exact": 3373,
+  "front_triangles_removed": 614,
+  "new_front_triangles": 1574,
+  "arch_count": 3,
+  "arch_profiles": [
+    {
+      "center_u_cm_inferred": -126.697,
+      "center_xyz_local_cm_inferred": [
+        122.001,
+        -1329.651,
+        620.0
+      ],
+      "clear_width_cm_inferred": 110.0,
+      "arch_radius_cm_inferred": 55.0,
+      "local_sill_z_cm_inferred": 480.515,
+      "local_spring_z_cm_inferred": 620.0,
+      "local_head_z_cm_inferred": 675.0,
+      "curve_segments": 32
+    },
+    {
+      "center_u_cm_inferred": 33.303,
+      "center_xyz_local_cm_inferred": [
+        -37.998,
+        -1329.085,
+        620.0
+      ],
+      "clear_width_cm_inferred": 110.0,
+      "arch_radius_cm_inferred": 55.0,
+      "local_sill_z_cm_inferred": 480.515,
+      "local_spring_z_cm_inferred": 620.0,
+      "local_head_z_cm_inferred": 675.0,
+      "curve_segments": 32
+    },
+    {
+      "center_u_cm_inferred": 193.303,
+      "center_xyz_local_cm_inferred": [
+        -197.997,
+        -1328.52,
+        620.0
+      ],
+      "clear_width_cm_inferred": 110.0,
+      "arch_radius_cm_inferred": 55.0,
+      "local_sill_z_cm_inferred": 480.515,
+      "local_spring_z_cm_inferred": 620.0,
+      "local_head_z_cm_inferred": 675.0,
+      "curve_segments": 32
+    }
+  ],
+  "arch_radius_cm_inferred": 55.0,
+  "arc_segments_per_head": 32,
+  "separate_arch_glass": true,
+  "recess_cm": 18.0,
+  "six_material_slots_survived": true,
+  "material_slot_triangle_counts": {
+    "1": 25,
+    "0": 819,
+    "5": 1832,
+    "3": 167,
+    "4": 2102,
+    "2": 2
+  },
+  "no_degenerate_triangles": true,
+  "min_triangle_area_cm2": 0.0008016950639914091,
+  "glb_import_readback_triangles": 4946,
+  "glb_float32_precision_sliver_faces_excluded": 1,
+  "watertight_all_material_submeshes": false,
+  "material_submesh_QC": {
+    "MaterialSlot_0": {
+      "triangles": 818,
+      "watertight": false,
+      "winding_consistent": true,
+      "degenerate_faces": 0
+    },
+    "MaterialSlot_1": {
+      "triangles": 25,
+      "watertight": false,
+      "winding_consistent": true,
+      "degenerate_faces": 0
+    },
+    "MaterialSlot_2": {
+      "triangles": 2,
+      "watertight": false,
+      "winding_consistent": true,
+      "degenerate_faces": 0
+    },
+    "MaterialSlot_3": {
+      "triangles": 167,
+      "watertight": false,
+      "winding_consistent": true,
+      "degenerate_faces": 0
+    },
+    "MaterialSlot_4": {
+      "triangles": 2102,
+      "watertight": false,
+      "winding_consistent": true,
+      "degenerate_faces": 0
+    },
+    "MaterialSlot_5": {
+      "triangles": 1832,
+      "watertight": false,
+      "winding_consistent": true,
+      "degenerate_faces": 0
+    }
+  },
+  "limitations": [
+    "Three arches observed in photo; selected widths/centers/radius/sill/grade inferred",
+    "Export uses source local mesh coords; place at original native pivot exactly once",
+    "No field-current 2026 conditions or image rights clearance",
+    "Component topology may contain open material interfaces; not certified solid for printing",
+    "New front-only candidate needs Unreal scene placement/visibility and photographic QA by prime",
+    "Import GLB color factors are placeholders; final material textures must be diffuse-bound and seamless"
+  ]
+}
