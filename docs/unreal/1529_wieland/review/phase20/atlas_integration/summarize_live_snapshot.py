@@ -26,8 +26,9 @@ nearby = [
      "class": a["class"], "hidden": a["editor_hidden"],
      "components": a["components"]}
     for a in actors
-    if any(term.lower() in (a["label"]+" "+a["path"]+
-      " ".join(c["mesh"] or "" for c in a["components"])).lower()
+    if any(term.lower() in (a["label"]+" "+
+      " ".join((c["mesh"] or "").rsplit("/", 1)[-1]
+               for c in a["components"])).lower()
       for term in terms)
 ]
 summary = {
