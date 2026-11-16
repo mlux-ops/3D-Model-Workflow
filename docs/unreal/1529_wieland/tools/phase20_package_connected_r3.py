@@ -19,13 +19,37 @@ from wieland_paths import safe_name
 NAMES=("Basement First Second Smooth R01","Third Fourth Roof Smooth R01")
 NAME="1529_Wieland_UE5.9_Delivery_2026-11-15_r3_Connected"
 
+def require_stair_acceptance():
+    """A route's walk-only collision check cannot certify the stair sequences."""
+    receipt=DOCS+"/delivery/connected_stair_acceptance.json"
+    if not os.path.isfile(receipt):
+        raise RuntimeError("Missing explicit four-stair visual acceptance receipt; no connected r3 release")
+    with open(receipt,encoding="utf-8") as stream:
+        accepted=json.load(stream)
+    expected={"Basement to First","First to Second","Third to Fourth","Fourth to Roof"}
+    if accepted.get("accepted") is not True:
+        raise RuntimeError("Four-stair visual review is not accepted; connected r3 remains HOLD")
+    records=accepted.get("transitions",[])
+    if {x.get("transition") for x in records}!=expected or len(records)!=4:
+        raise RuntimeError("Require four individually recorded stair transitions")
+    if any(x.get("accepted") is not True or not x.get("evidence") for x in records):
+        raise RuntimeError("A stair transition lacks acceptance or rendered-frame evidence")
+    selected=accepted.get("route_sha256",{})
+    for name in NAMES:
+        source=DOCS+"/owner_review/paths/"+name+".json"
+        if selected.get(name)!=sha256_file(source):
+            raise RuntimeError("Visual acceptance has different route SHA-256: "+name)
+    return receipt
+
 def files():
+    stair_receipt=require_stair_acceptance()
     out=[
-      (DOCS+"/delivery/DELIVERY_NOTES_2026-11-15_r3.md","DELIVERY_NOTES.md"),
+      (stair_receipt,"video_paths/STAIR_ACCEPTANCE.json"),
+      (DOCS+"/delivery/DELIVERY_NOTES_2026-11-15_r3_CONNECTED.md","DELIVERY_NOTES.md"),
       (DOCS+"/owner_review/paths/RENDER_HOW.md","RENDER_HOW.md"),
       (P.D_ROOT+"/"+P.EARLIER+"/LICENCES.csv","LICENCES.csv"),
       (R2+"/landmarks.csv","skyline/landmarks_sheet_vs_model.csv"),
-      (DOCS+"/delivery/OWNER_CONNECTED_23FPS_VIDEO_PLAYER.html","video_paths/PLAYER.html"),
+      (DOCS+"/delivery/OWNER_CONNECTED_23FPS_VIDEO_PLAYER.html","PLAYER.html"),
       (DOCS+"/delivery/connected_routes_build_R01.json","video_paths/ROUTE_BUILD_RECEIPT.json"),
       (DOCS+"/delivery/connected_videos_23fps_status.json","video_paths/RENDER_STATUS.json"),
     ]
@@ -73,13 +97,17 @@ def files():
         assert_mp4(delivery,conv["frames"],23)
         out.extend([
           (path,"video_paths/sources/"+stem+".json"),
-          (delivery,"video_paths/"+stem+".mp4"),
-          (converted,"video_paths/"+stem+".json"),
+          (native,"video_paths/native_30fps/"+stem+".mp4"),
+          (delivery,"video_paths/"+stem+"_23fps.mp4"),
+          (converted,"video_paths/"+stem+"_23fps.json"),
           (source,"video_paths/native_receipts/"+stem+".json")
         ])
     return out
 
 P.files=files
+# Never mark r2 superseded on a mounted sync drive before the connected
+# package's actual Google Drive files have been verified independently.
+P.superseded_note=lambda folder,name: "pending remote Google Drive verification; earlier r2 retained"
 
 if __name__=="__main__":
     sys.exit(P.main([sys.argv[0],NAME]+sys.argv[1:]))

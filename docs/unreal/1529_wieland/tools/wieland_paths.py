@@ -352,9 +352,13 @@ def _passable(hit_actor, hit_component):
     return False
 
 
-def check_sight(p, frames, step_cm=25.0):
+def check_sight(p, frames, step_cm=25.0, include_stairs=False):
     """Line traces along the walked segments at eye height. Returns [] when clear, else a list of refusals
-    {"segment", "from_point", "to_point", "at_cm", "object", "component"} (the first solid hit of each segment)."""
+    {"segment", "from_point", "to_point", "at_cm", "object", "component"} (the first solid hit of each segment).
+    The default matches historical owner-path checks and excludes stairs. For revised
+    connected routes, include_stairs=True also tests camera-eye clearance on stairs;
+    the actual render still requires visual verification of tread/landing fidelity.
+    """
     unreal = _unreal()
     import wieland_interiors as wi
     world = _world()
@@ -368,7 +372,7 @@ def check_sight(p, frames, step_cm=25.0):
         if actor.get_actor_label() in wi.REVIT_STAND_INS or (components and not any(c.is_visible() for c in components)):
             ignore.append(actor)
     for k, (kind, poly, i) in enumerate(segs):
-        if kind != "walk":
+        if kind != "walk" and not (include_stairs and kind == "stair"):
             continue
         # Points along the frames of this segment, every step_cm.
         q = [f["loc"] for f in frames if f["segment"] == k]
