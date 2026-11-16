@@ -10,18 +10,46 @@ import glob
 import hashlib
 import json
 import os
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import phase19_package as P  # noqa: E402
-from wieland_paths import safe_name
+from wieland_paths import FFMPEG, safe_name
 
 NAME = "1529_Wieland_UE5.9_Delivery_2026-11-15_r3"
 P.EARLIER = "1529_Wieland_UE5.9_Delivery_2026-11-14_r2"
 DOCS = P.DOCS
 R2 = DOCS + "/review/phase20/round2"
 MEDIA = DOCS + "/review/phase20/final_extension"
+
+def current_request():
+    # The renderer archives the request after all requested videos finish.
+    live = DOCS + '/owner_review/paths/RENDER_REQUEST'
+    archived = sorted(glob.glob(DOCS + '/owner_review/paths/RENDER_REQUEST.done_*'))
+    candidates = [live] if os.path.isfile(live) else archived[-1:]
+    if len(candidates) != 1:
+        raise RuntimeError('Require exactly one current or latest archived owner render request')
+    with open(candidates[0], encoding='utf-8') as stream:
+        return json.load(stream)
+
+
+def assert_mp4(video, planned_frames):
+    # Decoder-backed frame count, independent of the renderer's JSON sidecar.
+    probe = subprocess.run([FFMPEG + 'ffprobe.exe', '-v', 'error',
+        '-count_frames', '-select_streams', 'v:0',
+        '-show_entries', 'stream=codec_name,width,height,avg_frame_rate,nb_read_frames,duration',
+        '-of', 'json', video], capture_output=True, text=True, check=True, timeout=600)
+    streams = json.loads(probe.stdout).get('streams', [])
+    if len(streams) != 1:
+        raise RuntimeError('MP4 has no unique video stream: ' + video)
+    s = streams[0]
+    if (s.get('codec_name') != 'h264' or s.get('width') != 1920
+        or s.get('height') != 1080 or s.get('avg_frame_rate') != '30/1'
+        or int(s.get('nb_read_frames', -1)) != planned_frames
+        or abs(float(s.get('duration', 0.0)) - planned_frames / 30) > 0.1):
+        raise RuntimeError('MP4 decoded video format/frame mismatch: ' + video)
 
 
 def files():
@@ -43,7 +71,10 @@ def files():
     if not os.path.isfile(result_file):
         raise RuntimeError('Owner videos are not completed: missing '+result_file)
     with open(result_file,encoding='utf-8') as stream:results=json.load(stream)
-    expected=json.load(open(DOCS+'/owner_review/paths/RENDER_REQUEST',encoding='utf-8'))['names']
+    request = current_request()
+    expected = request['names']
+    if results.get('requested_at') != request.get('requested_at'):
+        raise RuntimeError('Owner render results do not match request timestamp')
     if len(expected)!=7 or len(set(expected))!=7:
         raise RuntimeError('Owner render request does not have exactly seven unique paths')
     if results.get('requested_names')!=expected:
@@ -60,7 +91,8 @@ def files():
         filename=safe_name(name)
         sidecar=DOCS+'/delivery/video_paths/'+filename+'.json'
         video=DOCS+'/delivery/video_paths/'+filename+'.mp4'
-        path=DOCS+'/owner_review/paths/'+filename+'.json'
+        # Owner JSON uses its literal name with spaces; MP4 output is sanitized.
+        path=DOCS+'/owner_review/paths/'+name+'.json'
         if not (os.path.isfile(sidecar) and os.path.isfile(video) and os.path.getsize(video)>0 and os.path.isfile(path)):
             raise RuntimeError('Missing owner video, metadata or saved path: '+name)
         with open(sidecar,encoding='utf-8') as stream:meta=json.load(stream)
@@ -72,6 +104,9 @@ def files():
             raise RuntimeError('Video frame count/plan mismatch: '+name)
         if meta.get('fps')!=30 or meta.get('resolution')!=[1920,1080]:
             raise RuntimeError('Video not at owner delivery format 1080p/30fps: '+name)
+        if any(result.get(k) != meta.get(k) for k in ('name', 'frames', 'planned_frames', 'frames_rendered', 'path_sha256')):
+            raise RuntimeError('Aggregated video outcome disagrees with sidecar: '+name)
+        assert_mp4(video, frame_count)
         for extension in ('.mp4','.json'):
             f=DOCS+'/delivery/video_paths/'+filename+extension
             out.append((f,'video_paths/'+filename+extension))

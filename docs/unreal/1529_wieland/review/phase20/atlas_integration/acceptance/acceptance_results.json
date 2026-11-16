@@ -1,0 +1,313 @@
+{
+  "generated_utc": "2026-11-15T21:44:25.974430-06:00",
+  "scope": "read-only offline evidence; neither Unreal/renderer nor Google Drive is invoked",
+  "snapshot": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json",
+  "package": null,
+  "counts": {
+    "PASS": 18,
+    "PENDING": 32
+  },
+  "release": "HOLD",
+  "checks": [
+    {
+      "id": "SCENE.counts",
+      "status": "PASS",
+      "detail": "Snapshot actor rows=5181, declared=5181/5181; baseline prior to atlas integration is 5181",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.level",
+      "status": "PASS",
+      "detail": "/Game/Wieland1529/L_Site_M4",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.clean",
+      "status": "PASS",
+      "detail": "errors=0 dirty_maps=0 dirty_content=0",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.duplicate_labels",
+      "status": "PASS",
+      "detail": "Repeated NDF/NS labels: []",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.facades",
+      "status": "PASS",
+      "detail": "Target=682, missing=0, visible=682",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.streets",
+      "status": "PASS",
+      "detail": "Target=180, missing=0, visible=180",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.mesh_material_match",
+      "status": "PASS",
+      "detail": "Actor vs native import receipt mismatches=[]",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.exact_replacements",
+      "status": "PASS",
+      "detail": "Visible exact-county overlaps=0 []",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.project_lot_exclusions",
+      "status": "PASS",
+      "detail": "Historic project-lot models excluded from visible geometry",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.native_geometry",
+      "status": "PASS",
+      "detail": "682 native import receipts: triangle, UV, Nanite and material presence checks",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\nearby_detail\\importfacade_records.jsonl"
+    },
+    {
+      "id": "SCENE.facade_counts",
+      "status": "PASS",
+      "detail": "Windows=33472 doors=1242 triangles=3660954 built=682",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\nearby_detail\\facade_plan.json"
+    },
+    {
+      "id": "SCENE.facade_offline_qc",
+      "status": "PASS",
+      "detail": "Facade QC tested=682 passed=682 failures=0",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\nearby_detail\\facade_qc_all.json"
+    },
+    {
+      "id": "SCENE.street_offline_qc",
+      "status": "PASS",
+      "detail": "Tiles=180 triangles=138079 winding=0 worst seams 0.0000194/0.0000259 cm",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\nearby_detail\\street_qc.json"
+    },
+    {
+      "id": "SCENE.ground",
+      "status": "PASS",
+      "detail": "Copied bare-earth terrain mesh present, visible, shadow off",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.variants",
+      "status": "PASS",
+      "detail": "Original four choices and new binding coverage; readback from saved variant receipt",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\nearby_detail\\variant_extension.json"
+    },
+    {
+      "id": "SCENE.landmark_guard",
+      "status": "PASS",
+      "detail": "No landmark county IDs in facade replacements (guard receipt only)",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\nearby_detail\\landmark_replacement_guard.json"
+    },
+    {
+      "id": "SCENE.spatial_accuracy",
+      "status": "PENDING",
+      "detail": "Scene snapshot has actor origin transforms, not measured meshes/bounds: pilot height, bays, roof shape, sidewalk surface joins, corner walls and interpenetrations need matched evidence, geometry probes and camera reviews",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.material_appearance",
+      "status": "PENDING",
+      "detail": "Snapshot records material identities, not bound color maps, tiling scale or grazing-light seamlessness; request material assets and current imagery",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.surrounding_options_visual",
+      "status": "PENDING",
+      "detail": "Saved option-binding count does not prove each alternative looks correct or has no coincident geometry; require four-option toggle screenshots and visibility export",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "SCENE.source_identity",
+      "status": "PENDING",
+      "detail": "Crosswalk photos/condition/rights, stable physical IDs and two adjacent buildings against measured source and atlas QA before replacing scene",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\ue_snapshot_20261115.json"
+    },
+    {
+      "id": "MEDIA.phase20_done",
+      "status": "PENDING",
+      "detail": "Status: IN PROGRESS, resumed at owner's request 2026-11-15 19:22. Original round-2 recovery checks completed by 18:08: clean 1080p D1, performance profile with overruns named, and grazing-light review. No second crash. Earlier local detail restored with updated skyline. Full682-facade geometry independently checked, native import underway;180 street tiles built and offline QC passed. Immediate neighbours being refined, inherited ground interference being corrected on a copy. Final-model views/profile, seven videos and r3 remain unfinished. See phase20_nearby_detail_results.md.",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\phase20_results.md"
+    },
+    {
+      "id": "MEDIA.receipt_rt",
+      "status": "PENDING",
+      "detail": "Fresh final render/profile native receipt required",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\rt_receipt.json"
+    },
+    {
+      "id": "MEDIA.receipt_pt",
+      "status": "PENDING",
+      "detail": "Fresh final render/profile native receipt required",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\pt_receipt.json"
+    },
+    {
+      "id": "MEDIA.receipt_grazing",
+      "status": "PENDING",
+      "detail": "Fresh final render/profile native receipt required",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\grazing_receipt.json"
+    },
+    {
+      "id": "MEDIA.receipt_profile",
+      "status": "PENDING",
+      "detail": "Fresh final render/profile native receipt required",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\profile_receipt.json"
+    },
+    {
+      "id": "MEDIA.receipt_D1",
+      "status": "PENDING",
+      "detail": "Fresh final render/profile native receipt required",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\D1_receipt.json"
+    },
+    {
+      "id": "MEDIA.receipt_D1S",
+      "status": "PENDING",
+      "detail": "Fresh final render/profile native receipt required",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\D1S_receipt.json"
+    },
+    {
+      "id": "MEDIA.rt_S1",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\S1_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_S2",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\S2_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_S3",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\S3_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_S4",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\S4_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_S5",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\S5_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_S6",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\S6_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_S9",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\S9_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_D1",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\D1_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_D2",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\D2_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_D3",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\D3_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_D4",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\D4_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.rt_D5",
+      "status": "PENDING",
+      "detail": "Fresh 1920x1080 image missing",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\D5_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.pathtraced",
+      "status": "PENDING",
+      "detail": "D1 1920x1080, 1024 samples; inspect image and render receipt",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\stills\\D1_pathtraced.0000.png"
+    },
+    {
+      "id": "MEDIA.grazing_grazing_final_y-050_realtime.0000.png",
+      "status": "PENDING",
+      "detail": "Two distinct fresh 1080p grazing-light checks",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\grazing\\grazing_final_y-050_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.grazing_grazing_final_y-015_realtime.0000.png",
+      "status": "PENDING",
+      "detail": "Two distinct fresh 1080p grazing-light checks",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\grazing\\grazing_final_y-015_realtime.0000.png"
+    },
+    {
+      "id": "MEDIA.landmarks_D1",
+      "status": "PENDING",
+      "detail": "27 labelled landmarks on fresh final panoramic sheet",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\panorama\\D1_panorama_sheet_r2_labels.json"
+    },
+    {
+      "id": "MEDIA.landmarks_D1S",
+      "status": "PENDING",
+      "detail": "27 labelled landmarks on fresh final panoramic sheet",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension\\panorama\\D1S_panorama_sheet_r2_labels.json"
+    },
+    {
+      "id": "MEDIA.performance",
+      "status": "PENDING",
+      "detail": "Require final-model exterior/roof profiles: P95 <=16.67ms, any frame <=33.3ms, GPU mean <=14.5ms, game thread <=8.0ms, VRAM <=13GB; overruns disclosed and raw CSVs attached",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\profiles\\2026-11-15_P20EXT"
+    },
+    {
+      "id": "MEDIA.settings_restoration",
+      "status": "PENDING",
+      "detail": "Prime to supply before/after readbacks for Nanite 0, MaxAppendInstances, exposure, sun and screen message state; no automated memory guards",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\final_extension"
+    },
+    {
+      "id": "VIDEOS.request",
+      "status": "PASS",
+      "detail": "Exact seven owner-requested names, excludes saved skyline unrequested path",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\RENDER_REQUEST"
+    },
+    {
+      "id": "VIDEOS.preflight",
+      "status": "PASS",
+      "detail": "Offline path plans: 7 paths, 8173 frames total; collision checks pending",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\nearby_detail\\path_plan_preflight.json"
+    },
+    {
+      "id": "VIDEOS.outcomes",
+      "status": "PENDING",
+      "detail": "Seven final-model render outcome records are absent",
+      "evidence": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\delivery\\owner_videos_result.json"
+    },
+    {
+      "id": "PKG.r3",
+      "status": "PENDING",
+      "detail": "r3 path not supplied, must be new dated folder under D:/Wieland1529_delivery/package/",
+      "evidence": null
+    }
+  ]
+}

@@ -33,6 +33,14 @@ def main():
             out = DEST / "1533_roof_post_xy_atlas_pilot.jpg"
             rendered.save(out, quality=80, optimize=True)
             print(out, rendered.size, out.stat().st_size)
+    street = Path(__file__).resolve().parent / "pilot_postfix/1448_street_pre_copy_realtime.0000.png"
+    if street.exists():
+        with Image.open(street) as original:
+            rendered = ImageOps.exif_transpose(original).convert("RGB")
+            rendered.thumbnail((960, 540), Image.Resampling.LANCZOS)
+            out = DEST / "1448_street_pre_copy.jpg"
+            rendered.save(out, quality=80, optimize=True)
+            print(out, rendered.size, out.stat().st_size)
 
 if __name__ == "__main__":
     main()

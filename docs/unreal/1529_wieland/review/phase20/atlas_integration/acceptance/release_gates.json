@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "project": "Wieland1529 Unreal 5.9 Phase20 atlas integration",
+  "owner_final_stills_px": [1920, 1080],
+  "path_traced_samples": 1024,
+  "still_views": ["S1", "S2", "S3", "S4", "S5", "S6", "S9", "D1", "D2", "D3", "D4", "D5"],
+  "panoramas": ["D1", "D1S"],
+  "landmark_labels_per_panorama": 27,
+  "grazing_frames_required": 2,
+  "scene_baseline": {"actors": 5181, "detailed_facades": 682, "street_tiles": 180, "windows": 33472, "doors": 1242, "facade_triangles": 3660954, "street_triangles": 138079, "historic_project_lot_exclusions": ["781075", "781331"]},
+  "four_surroundings_options": ["Laser-scan model (Phase 17)", "Earlier detailed buildings", "Phase 4 survey massing", "Earlier local buildings + updated skyline"],
+  "videos_in_owner_execution_order": [
+    {"name": "Grade Level", "frames": 821, "fps": 30, "resolution": [1920, 1080]},
+    {"name": "Roof Deck", "frames": 453, "fps": 30, "resolution": [1920, 1080]},
+    {"name": "Basement Tour", "frames": 674, "fps": 30, "resolution": [1920, 1080]},
+    {"name": "First Floor", "frames": 1689, "fps": 30, "resolution": [1920, 1080]},
+    {"name": "Second Floor", "frames": 1560, "fps": 30, "resolution": [1920, 1080]},
+    {"name": "Third Floor", "frames": 1628, "fps": 30, "resolution": [1920, 1080]},
+    {"name": "Fourth Floor", "frames": 1348, "fps": 30, "resolution": [1920, 1080]}
+  ],
+  "expected_total_video_frames": 8173,
+  "exclude_video_names": ["Roof deck looking towards skyline", "_test_roofdeck"],
+  "performance_limits": {"p95_ms": 16.67, "max_frame_ms": 33.3, "average_gpu_ms": 14.5, "game_thread_ms": 8.0, "peak_video_memory_gb": 13.0},
+  "non_negotiable_scene_checks": ["exact_physical_ID", "current_condition_holds", "no_coincident_geometry", "27_landmarks_preserved", "material_diffuse_bitmap", "seamless_nonrepeating", "grazing_appearance", "four_variant_visual_readback", "Nanite_RT_0", "restore_settings"],
+  "r3_local_root": "D:/Wieland1529_delivery/package",
+  "r3_drive_parent": "3D Model Workflow/3D Models",
+  "r3_remote_verification": ["file_IDs", "parent_ID", "file_sizes", "content_sha256_or_equivalent_verified_download", "all_seven_playable_videos", "source_image_rights_review"],
+  "supersede_r2_after": "complete_and_remote_verified_r3_only",
+  "pending_post_integration_evidence": ["prime_actor_snapshot", "pilot_measured_geometry", "immediate_neighbour_images", "all_four_surroundings_option_visibility", "material_map_and_grazing_review", "N11_through_N14", "seven_video_MP4s_and_ffprobe", "r3_local_hash_manifest", "Drive_provider_receipt"]
+}
