@@ -11,7 +11,7 @@ Delivered films must be H.264 MP4 at 1920 x 1080, constant 23 fps. The native Un
 
 ## Scene change
 
-The obstructing roof-deck near-field tree VT_T02 in `/Game/Wieland1529/Vegetation/L_Vegetation` was hidden in game, its mesh component visibility disabled, and this exact vegetation sublevel saved. The tree geometry has not been deleted. Other vegetation and interior Oak_Canopy finish panels were not altered. The native save receipt is `scene/roof_tree_removed.json`.
+The obstructing roof-deck near-field tree VT_T02 in `/Game/Wieland1529/Vegetation/L_Vegetation` was hidden in game, its mesh component visibility disabled, and this exact vegetation sublevel saved. The tree geometry has not been deleted. Other vegetation and interior Oak_Canopy finish panels were not altered. The native save receipt is `delivery/connected_tree_removal_R01.json`.
 
 ## Camera paths and acceptance
 

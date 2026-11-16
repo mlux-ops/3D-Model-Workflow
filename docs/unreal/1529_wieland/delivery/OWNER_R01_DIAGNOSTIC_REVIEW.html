@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1529 Wieland — Connected walkthroughs, R01 diagnostic</title>
+<style>body{font:16px/1.55 system-ui,Segoe UI,sans-serif;background:#111822;color:#eaf0f6;margin:0 auto;padding:32px;max-width:1280px}h1{font-size:1.7rem;margin:0 0 6px}h2{font-size:1.25rem;margin:30px 0 10px}p{max-width:95ch}aside{border-left:4px solid #e9a84c;background:#29291f;padding:14px 20px;color:#ffe7af}video,img{width:100%;height:auto;background:#050608;border-radius:5px}figure{margin:24px 0}figcaption{font-size:.9rem;color:#b4c2d2;margin-top:7px}a{color:#8ecaff}small{color:#b6c1cc}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:20px}@media(max-width:560px){body{padding:16px}.grid{display:block}}</style></head><body>
+<h1>1529 N. Wieland — UE5.9 connected video review</h1>
+<p>R01 diagnostic native renders converted to Full HD, constant 23 fps, H.264 MP4. Original individual owner paths and historical videos are preserved. The roof-deck-obstructing tree was hidden in the saved scene.</p>
+<aside><strong>NOT FOR FINAL RELEASE.</strong> The Basement→First and First→Second stair segments include views dominated by wall/soffit geometry; the upper two transitions also require acceptance. The renderer's walk-only collision result does not check stairs. Corrected, separately named R02 routes must be physically checked and visibly accepted before the connected r3 package can be released. These films are evidence and previews, not certified continuous stair walkthroughs.</aside>
+<h2>Basement → First Floor → Second Floor (R01 diagnostic)</h2>
+<video controls preload="metadata" playsinline poster="stills/CONNECTED_R01_NATIVE_FRAME_STILLBOARD.jpg"><source src="video_paths/Basement_First_Second_Smooth_R01_23fps.mp4" type="video/mp4">Your browser cannot play H.264 MP4.</video>
+<p><small>FFprobe verified: 1920 × 1080, constant 23 fps, 3,424 frames, 148.87 seconds. Upper stair occlusions under correction.</small></p>
+<h2>Third Floor → Fourth Floor → Roof Deck (R01 diagnostic)</h2>
+<video controls preload="metadata" playsinline><source src="video_paths/Third_Fourth_Roof_Smooth_R01_23fps.mp4" type="video/mp4">Your browser cannot play H.264 MP4.</video>
+<p><small>This video player will load the second file after native encoding and 23 fps conversion; the file may not exist yet. Saved measured stair treads do not align with the R01 camera connector, which remains on hold pending a better route.</small></p>
+<h2>Actual rendered stills</h2>
+<figure><img src="stills/CONNECTED_R01_NATIVE_FRAME_STILLBOARD.jpg" alt="Six genuine Unreal render frames from the first connected route"><figcaption>Six selected native frames from the first R01 tour. The stillboard intentionally excludes the failed stair frames and is not evidence of stair clearance.</figcaption></figure>
+<div class="grid">
+<figure><img src="../review/phase20/atlas_integration/wieland_north/path_refinement/Basement_First_Second_Smooth_R01_lower_level_to_first_floor_stair.png" alt="Basement to first floor native stair frames"><figcaption>Basement → First: close soffit/wall at native frames 815 and 886.</figcaption></figure>
+<figure><img src="../review/phase20/atlas_integration/wieland_north/path_refinement/Basement_First_Second_Smooth_R01_first_floor_to_second_floor_stair.png" alt="First to second native stair frames"><figcaption>First → Second: wall dominates native frames 2666, 2782 and 2850.</figcaption></figure>
+<figure><img src="../review/phase20/atlas_integration/wieland_north/path_refinement/Third_Fourth_Roof_Smooth_R01_third_floor_to_fourth_floor_stair.png" alt="Third to fourth floor native stair frames"><figcaption>Third → Fourth: native frames 1592–1903 show extensive wall/soffit occlusion near the stair.</figcaption></figure>
+</div>
+<p><small>Source path: owner_review/paths; native 30 fps MP4 and PNG masters retained; converted H.264 files under delivery/video_paths. Diagnostic reviewer 2026-11-15.</small></p>
+</body></html>
