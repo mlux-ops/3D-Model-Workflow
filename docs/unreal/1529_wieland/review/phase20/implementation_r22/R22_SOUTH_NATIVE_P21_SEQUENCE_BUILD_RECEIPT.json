@@ -1,0 +1,22 @@
+{
+  "schema": "phase20.r22.south.native_phase21_level_sequence.v1",
+  "utc": "2026-11-16T23:22:39.408440+00:00",
+  "pid": 12216,
+  "status": "HOLD_SEQUENCE_INSTALL_OR_ROLLBACK",
+  "route": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\South Penthouse R22 Furnished Third Fourth Roof.json",
+  "route_sha256": "adc10674e5438466fbfd50373d6d927051429499bf67cbc69612be1d21057831",
+  "world_before": "/Game/Wieland1529/Furnishing/Phase21/InteriorCopies/L_W1529_SouthPenthouse_P21.L_W1529_SouthPenthouse_P21",
+  "sequence_path": "/Game/Wieland1529/Furnishing/Phase21/Walkthroughs/LS_P21_South_R22_3F_4F_Roof_Furnished",
+  "sequence_exists": false,
+  "native_frame_count": 5215,
+  "native_source_fps": 30,
+  "original_seconds": 173.83,
+  "phase21_unit_copy_map_unchanged": true,
+  "only_new_levelsequence_asset_created": true,
+  "original_level_saves": 0,
+  "SaveAll": false,
+  "window_focus_operations": 0,
+  "native_render_called": false,
+  "physical_collision_release": "HOLD_UNRESOLVED_ORIGINAL_BODY_CLEARANCE",
+  "error": "Traceback (most recent call last):\n  File \"E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\implementation_r22\\R22_SOUTH_NATIVE_P21_SEQUENCE_BUILD.py\", line 43, in <module>\n    seq,creation=wp.build_sequence(route,frames,SEQ_NAME)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\tools\\wieland_paths.py\", line 481, in build_sequence\n    evs = _exposures(frames, fps, p)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\tools\\wieland_paths.py\", line 458, in _exposures\n    _, ev = wt.exposure_at(unreal.Vector(*f[\"loc\"]))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\tools\\wieland_truth.py\", line 69, in exposure_at\n    return EXPOSURE_OUTDOORS, wl.read_exposure(EXPOSURE_OUTDOORS)[\"ev100\"]\n                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^\nKeyError: 'ev100'\n"
+}
