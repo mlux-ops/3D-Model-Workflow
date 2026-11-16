@@ -1,0 +1,57 @@
+{
+  "file": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\identity\\model\\1438_N_Wieland_NDF_786720_RedBrickStone_R01.glb",
+  "bytes": 585588,
+  "original_county_objectid": 786720,
+  "city_2025_building_id": 309734,
+  "source_mesh_json": "E:\\Wieland1529_site_data\\phase20\\nearby_detail\\meshes_facade\\NDF_786720.json",
+  "original_ue_actor": "/Game/Wieland1529/Surroundings/L_Nearby_Detail.L_Nearby_Detail:PersistentLevel.StaticMeshActor_1091",
+  "original_ue_asset": "/Game/Wieland1529/Surroundings/NearbyDetail/Facades/NDF_786720.NDF_786720",
+  "pivot_cm": [
+    14775.28,
+    3076.65,
+    -38.43
+  ],
+  "actor_translation_cm": [
+    14775.28,
+    3076.65,
+    -38.43
+  ],
+  "actor_rotation_deg": [
+    0,
+    0,
+    0
+  ],
+  "actor_scale": [
+    1,
+    1,
+    1
+  ],
+  "gltf_axis_conversion": "UE (X,Y,Z) cm -> GLB (X,Z,-Y) meters; importer converts Y-up, right hand to UE Z-up left hand",
+  "ue_source_bbox_min_cm": [
+    -333.5,
+    -1193.6271,
+    -100.21
+  ],
+  "ue_source_bbox_max_cm": [
+    335.44,
+    1250.0886,
+    1579.82
+  ],
+  "source_top_cm": 1579.82,
+  "measured_footprint_preserved": "Native nonfront walls, native roof and massing unchanged; facade elements inside original street face; no changed roof top",
+  "source_triangles": 2076,
+  "old_facade_triangles_replaced": 990,
+  "six_material_slot_semantics": [
+    "00_Wall_RedBrick",
+    "01_Roof_Measured",
+    "02_Metal_IronRails",
+    "03_Glass_Smoked",
+    "04_Frame_DarkBronze",
+    "05_Trim_Limestone"
+  ],
+  "glb_geometry_nodes": 6,
+  "observed_façade": "Red brick; stone-tiered courses and heads; 3 axes and 3 upper window tiers, dark frames, balcony slabs with metal pickets, ground-floor garage and entry",
+  "source_photo": "research/wieland_south/images/1438_N_Wieland_atproperties_e1edc9a198.jpg (read-only observational reference; no image included)",
+  "source_photo_capture_date": "UNKNOWN",
+  "import_instruction": "Import GLB as a static mesh, metres with 100 cm/m applied by UE glTF importer. Place at the original actor location [14775.28,3076.65,-38.43] cm with rotation zero and scale one; replace only NDF_786720 copy, preserve source asset. Use six ordered material semantics."
+}

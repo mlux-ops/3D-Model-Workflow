@@ -1,0 +1,60 @@
+{
+  "output": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\evidence_qa\\NDF_786005_1446_Wieland_Limestone_Facade_Copy_R01.glb",
+  "source": "E:\\Wieland1529_site_data\\phase20\\nearby_detail\\meshes_facade\\NDF_786005.json",
+  "source_sha256": "d3d385b797607b67c65d777e990bf687830d2d165614b7c6b29e50d20c476a98",
+  "source_actor": "/Game/Wieland1529/Surroundings/L_Nearby_Detail.L_Nearby_Detail:PersistentLevel.StaticMeshActor_1074",
+  "source_asset": "/Game/Wieland1529/Surroundings/NearbyDetail/Facades/NDF_786005.NDF_786005",
+  "gis": "W-GIS-031; bldg_id 309295",
+  "county": "786005",
+  "pivot_unreal_cm": [
+    12529.73,
+    3048.61,
+    -49.79
+  ],
+  "input_local_bounds_cm": [
+    [
+      -329.5485,
+      -1206.0485,
+      -100.16
+    ],
+    [
+      315.67,
+      1193.3684,
+      1543.86
+    ]
+  ],
+  "output_local_axes": "GLTF (X,Y,Z) = Unreal local (X,Z,-Y) divided by 100 cm/m",
+  "material_slots": [
+    "M0_PaleStonePlaster",
+    "M1_DarkEntryGarage",
+    "M2_CharcoalMetalGuard",
+    "M3_DarkFenestrationFrames",
+    "M4_OriginalRoof",
+    "M5_WindowGlass"
+  ],
+  "source_tris": 2330,
+  "new_facade_triangles": 1584,
+  "source_slot_histogram": {
+    "1": 15,
+    "0": 299,
+    "5": 738,
+    "3": 42,
+    "4": 1236
+  },
+  "observed": [
+    "three regular vertical glazing axes",
+    "light limestone/plaster face",
+    "raised left entry and steps",
+    "grade-level dark garage opening",
+    "dark roof guard"
+  ],
+  "inferred": [
+    "exact facade module widths/heights",
+    "step depths/risers",
+    "rail module spacing",
+    "material albedo"
+  ],
+  "source_photo": "1446_N_Wieland_wintercohen_f7d0cf78c6.jpg; 450x300; private factual architecture observation only",
+  "texture_rights": "Six embedded newly authored solid-color diffuse 4x4 bitmaps, no atlas pixels",
+  "limitations": "Copy-only replacement candidate; source mesh remains intact and must not be imported over itself. Place with same local pivot/transform; facade geometry kept within measured bounds. No live Unreal validation."
+}

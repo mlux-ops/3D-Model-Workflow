@@ -1,0 +1,27 @@
+1446 N WIELAND - GEOMETRY COPY R01 - PRIME IMPORT HANDOFF
+
+IMPORT FILE
+E:\Claude\3D-Model-Workflow\.claude\worktrees\1529-wieland-scene-plan-e84a03\docs\unreal\1529_wieland\review\phase20\atlas_integration\evidence_qa\NDF_786005_1446_Wieland_Limestone_Facade_Copy_R01.glb
+
+ORIGINAL UNREAL ACTOR
+/Game/Wieland1529/Surroundings/L_Nearby_Detail.L_Nearby_Detail:PersistentLevel.StaticMeshActor_1074
+
+ORIGINAL UNREAL MESH ASSET
+/Game/Wieland1529/Surroundings/NearbyDetail/Facades/NDF_786005.NDF_786005
+
+NATIVE SOURCE JSON
+E:\Wieland1529_site_data\phase20\nearby_detail\meshes_facade\NDF_786005.json
+
+COUNTY ID 786005; City bldg_id 309295 / W-GIS-031.
+Original local pivot (Unreal cm): X 12529.73, Y 3048.61, Z -49.79.
+The GLB contains local geometry, not baked global positioning. Use exact source actor transform and existing pivot placement. GLTF standard Y-up metres encode Unreal local (X,Y,Z) as (X,Z,-Y)/100. The GLB is a copied replacement, not an additive actor that should coexist with the original facade.
+
+Preserved source triangles: 2330. Added facade triangles: 1584. Original local top: Z 1543.86 cm. Original local envelope remains intact. Six material slot identities: M0 pale plaster/stone (wall), M1 entry/garage, M2 metal guard, M3 frames, M4 roof, M5 glazing. Each material has an embedded independently created 4x4 solid-color bitmap, no source photo pixels.
+
+Photograph-observed forms: light planar masonry/plaster, three regular window axes, left raised stair entry, dark broad garage door at grade, dark top guard. Exact model openings, stair rise/shape and rail dimensions are informed approximations constrained to original native envelope; original image capture date unverified. No photographic textures used.
+
+BUILD SCRIPT
+build_1446_wieland_facade_glb.py
+Full JSON model receipt: NDF_786005_1446_Wieland_Limestone_Facade_Copy_R01.json
+
+No Unreal calls, no source file change, no import performed by worker.

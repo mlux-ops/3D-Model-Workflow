@@ -1,0 +1,86 @@
+{
+  "address": "1562 N Wells St, Chicago, IL, USA",
+  "mode": "copy-only full P17 replacement; no Unreal calls",
+  "source_mesh_json": "E:\\Wieland1529_site_data\\phase17\\meshes_zone12_clean\\P17RZ_777737.json",
+  "source_mesh_sha256": "5fa8b6358b916eb26d924e7f689ff1624ac26f8d382f1bed09481d68c3bb5ef4",
+  "source_asset": "/Game/Wieland1529/Surroundings/P17/BuildingsClean/P17RZ_777737.P17RZ_777737",
+  "source_actor": "P17Z_777737",
+  "source_actor_path": "/Game/Wieland1529/Surroundings/L_Surroundings_P17.L_Surroundings_P17:PersistentLevel.StaticMeshActor_28",
+  "source_actor_location_cm": [
+    -8959.23,
+    -5016.7,
+    57.54
+  ],
+  "source_actor_rotation_deg": [
+    0,
+    0,
+    0
+  ],
+  "source_actor_scale": [
+    1,
+    1,
+    1
+  ],
+  "source_pivot_cm": [
+    -8959.23,
+    -5016.7,
+    57.54
+  ],
+  "source_local_bbox_cm": [
+    [
+      -714.79,
+      -1185.26,
+      -100.06
+    ],
+    [
+      681.46,
+      1259.69,
+      700.96
+    ]
+  ],
+  "glb_local_units": "metres",
+  "front_face": "east (+X) Wells-facing",
+  "building_roof_and_remaining_original_triangles": "preserved",
+  "source_street_wall_triangles_replaced": [
+    4,
+    5
+  ],
+  "front_face_ymin_ymax_m": [
+    -11.8526,
+    12.596800000000002
+  ],
+  "front_face_bottom_top_m": [
+    -1.0005,
+    4.9596
+  ],
+  "materials_order": [
+    "P17_OriginalWall_Slot0",
+    "P17_OriginalRoof_Slot1",
+    "P17_OriginalMast_Slot2",
+    "1562_WhiteBrick",
+    "1562_WhitePlaster",
+    "1562_DarkMetal_Awnings",
+    "1562_ClearStorefrontGlass"
+  ],
+  "source_slots_preserved": [
+    0,
+    1,
+    2
+  ],
+  "new_slots_appended": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "features": [
+    "white brick ground piers",
+    "three full storefront glass bays",
+    "one glazed entry with metal frame and pull",
+    "three projecting dark awnings with soffits",
+    "continuous clean white parapet and horizontal cornice"
+  ],
+  "observational_reference": "2024 publisher-supplied original 6720x4480 photo, source imagery used only for visual observations; not embedded",
+  "source_photograph_republication": "uncleared; no photos/textures included",
+  "import_instruction": "Import GLB as a new StaticMesh; use meters->Unreal cm scaling (100x if importer does not convert), assign actor transform of P17Z_777737; swap copied asset into that actor only; retain original asset for rollback. Keep source materials first three slots and map appended slots to seamless color-bound masonry/plaster/metal/glass materials."
+}
