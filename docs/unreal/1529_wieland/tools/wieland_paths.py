@@ -217,7 +217,7 @@ def plan(p):
         raise ValueError("Camera smoothing settings out of supported bounds")
     segs = _segments(p)
     pts_meta = p["points"]
-    locs, seg_of = [], []
+    locs, seg_of, look_override = [], [], []
     stretch, stretch_segs = [], []
 
     def flush():
@@ -244,6 +244,7 @@ def plan(p):
                 continue
             locs.append(q)
             seg_of.append(k)
+            look_override.append(None)
         stretch.clear()
         stretch_segs.clear()
     for k, (kind, poly, i) in enumerate(segs):
@@ -252,13 +253,34 @@ def plan(p):
             flush()
         stretch.append(poly)
         stretch_segs.append(k)
-        pause = float(pts_meta[i + 1].get("pause_s", 0) or 0) if i + 1 < len(pts_meta) - 1 else 0.0
-        if kind != "walk" or pause > 0:
+        dest_meta = pts_meta[i + 1]
+        pause = float(dest_meta.get("pause_s", 0) or 0) if i + 1 < len(pts_meta) - 1 else 0.0
+        look_sequence = dest_meta.get("look_sequence", []) if i + 1 < len(pts_meta) - 1 else []
+        if look_sequence and (not isinstance(look_sequence, list) or not all(isinstance(stage, dict) for stage in look_sequence)):
+            raise ValueError("Point %s has invalid look_sequence; expected list of look dictionaries" % (i + 1))
+        if kind != "walk" or pause > 0 or look_sequence:
             flush()
         if pause > 0:
             for _ in range(int(round(pause * fps))):
                 locs.append(list(locs[-1]))
                 seg_of.append(k)
+                look_override.append(None)
+        # Cinematic room focus: while standing at a real waypoint, turn gently
+        # toward each individual fixture/finish. Camera translation stays zero.
+        # Existing paths without this optional property are unchanged.
+        for stage in look_sequence:
+            mode = stage.get("mode", "target")
+            if mode not in ("target", "yaw"):
+                raise ValueError("look_sequence supports target or yaw modes only")
+            if mode == "target" and not all(isinstance(stage.get(key), (int, float)) for key in ("x_cm", "y_cm", "z_cm")):
+                raise ValueError("look_sequence target requires x_cm/y_cm/z_cm")
+            duration = float(stage.get("duration_s", 0) or 0)
+            if not (0.25 <= duration <= 30.0):
+                raise ValueError("look_sequence duration must be between 0.25s and 30s")
+            for _ in range(max(1, int(round(duration * fps)))):
+                locs.append(list(locs[-1]))
+                seg_of.append(k)
+                look_override.append(stage)
     flush()
     # Hold at the end, so the last view can be read: 0.5 s, or the last point's pause; during it the last point's own
     # look applies (a target or a held direction set on the last point turns the camera there as it stops).
@@ -266,11 +288,12 @@ def plan(p):
     for _ in range(max(int(fps * 0.5), int(round(float(pts_meta[-1].get("pause_s", 0) or 0) * fps)))):
         locs.append(list(locs[-1]))
         seg_of.append(seg_of[-1])
+        look_override.append(None)
     last_look = pts_meta[-1].get("look") or {"mode": "forward"}
     # Look: each point's mode applies from that point to the next.
     yaws, pitches = [], []
     for f, (q, k) in enumerate(zip(locs, seg_of)):
-        look = pts_meta[segs[k][2]].get("look") or {"mode": "forward"}
+        look = look_override[f] or pts_meta[segs[k][2]].get("look") or {"mode": "forward"}
         if f >= n_walk and last_look.get("mode") in ("target", "yaw"):
             look = last_look
         mode = look.get("mode", "forward")

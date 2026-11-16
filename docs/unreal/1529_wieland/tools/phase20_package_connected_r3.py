@@ -16,7 +16,8 @@ import phase19_package_r3 as previous
 from phase19_package_r3 import P, DOCS, R2, MEDIA, sha256_file, assert_mp4
 from wieland_paths import safe_name
 
-NAMES=("Basement First Second Smooth R01","Third Fourth Roof Smooth R01")
+NAMES=("R05 North Triplex Basement First Second Bathroom Focus",
+       "Third Fourth Roof Smooth R06 Bathroom Focus")
 NAME="1529_Wieland_UE5.9_Delivery_2026-11-15_r3_Connected"
 
 def require_stair_acceptance():
@@ -49,9 +50,11 @@ def files():
       (DOCS+"/owner_review/paths/RENDER_HOW.md","RENDER_HOW.md"),
       (P.D_ROOT+"/"+P.EARLIER+"/LICENCES.csv","LICENCES.csv"),
       (R2+"/landmarks.csv","skyline/landmarks_sheet_vs_model.csv"),
-      (DOCS+"/delivery/OWNER_CONNECTED_23FPS_VIDEO_PLAYER.html","PLAYER.html"),
-      (DOCS+"/delivery/connected_routes_build_R01.json","video_paths/ROUTE_BUILD_RECEIPT.json"),
-      (DOCS+"/delivery/connected_videos_23fps_status.json","video_paths/RENDER_STATUS.json"),
+      (DOCS+"/delivery/OWNER_FINAL_R05_R06_23FPS_VIDEO_PLAYER.html","PLAYER.html"),
+      (DOCS+"/delivery/final_R05_R06_23fps_status.json","video_paths/RENDER_STATUS.json"),
+      (DOCS+"/review/phase20/atlas_integration/wells_north/lighting_r04/trimless_4in_layout_R04.json","scene/trimless_4in_layout.json"),
+      (DOCS+"/review/phase20/atlas_integration/wells_north/lighting_r04/trimless_4in_apply_batch_007.json","scene/trimless_4in_apply_receipt.json"),
+      (DOCS+"/review/phase20/atlas_integration/evidence_qa/basement_paths_r04/R04_Basement_Unit_Routes_Manifest.json","scene/basement_mirror_provenance.json"),
     ]
     for view in P.VIEWS:
         out.append((MEDIA+"/stills/%s_realtime.0000.png"%view,"stills/%s_realtime.png"%view))

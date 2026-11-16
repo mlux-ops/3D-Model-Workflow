@@ -1,0 +1,94 @@
+{
+  "result": "COPY_ONLY_R06_READY_FOR_PRIME_NATIVE_TRACE",
+  "source": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\Third Fourth Roof Smooth R05 Bathroom Focus.json",
+  "source_sha256": "c9f3f6afd457878e2636d4f4c5d5e35de3d1045b2da97cad12d4efdc545f8c26",
+  "output": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\wieland_south\\Third Fourth Roof Smooth R06 Bathroom Focus.json",
+  "original_point_count": 431,
+  "new_point_count": 425,
+  "removed_original_zero_based_indices": [
+    198,
+    199,
+    200,
+    201,
+    202,
+    203
+  ],
+  "removed_original_waypoints": [
+    {
+      "plan": "third_floor",
+      "x_cm": -639.0,
+      "y_cm": -720.0,
+      "z_cm": 1013.0,
+      "pause_s": 0.0,
+      "look": {
+        "mode": "forward"
+      }
+    },
+    {
+      "plan": "third_floor",
+      "x_cm": -682.0,
+      "y_cm": -731.0,
+      "z_cm": 1013.0,
+      "pause_s": 0.0,
+      "look": {
+        "mode": "forward"
+      }
+    },
+    {
+      "plan": "third_floor",
+      "x_cm": -702.0,
+      "y_cm": -768.0,
+      "z_cm": 1013.0,
+      "pause_s": 0.0,
+      "look": {
+        "mode": "forward"
+      }
+    },
+    {
+      "plan": "third_floor",
+      "x_cm": -701.0,
+      "y_cm": -805.0,
+      "z_cm": 1013.0,
+      "pause_s": 0.0,
+      "look": {
+        "mode": "forward"
+      }
+    },
+    {
+      "plan": "third_floor",
+      "x_cm": -697.0,
+      "y_cm": -860.0,
+      "z_cm": 1013.0,
+      "pause_s": 0.0,
+      "segment": "stair",
+      "look": {
+        "mode": "forward"
+      }
+    },
+    {
+      "plan": "third_floor",
+      "x_cm": -699.0,
+      "y_cm": -893.0,
+      "z_cm": 1013.0,
+      "pause_s": 0.0,
+      "look": {
+        "mode": "forward"
+      },
+      "segment": "stair"
+    }
+  ],
+  "preserved_last_floor_point_original_index": 197,
+  "preserved_stair_entry_original_index": 204,
+  "new_index_of_stair_entry": 198,
+  "approach_link_cm": 3.501,
+  "measured_walkable_grid_cells": [
+    [
+      28,
+      21
+    ]
+  ],
+  "third_floor_map_support": "free_eye=true and support delta <=12cm",
+  "original_other_floor_and_bathroom_focus_points": "PRESERVED_EXACTLY",
+  "unreal_call": "NONE",
+  "release_hold": "Prime must run native include_stairs collision trace on full R06"
+}

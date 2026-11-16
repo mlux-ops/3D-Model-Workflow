@@ -1,0 +1,371 @@
+{
+  "generator": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\evidence_qa\\basement_paths_r04\\build_basement_units_r04.py",
+  "party_x_cm": -754.38,
+  "mirror_formula": "x_mirrored=2*(-754.38)-x",
+  "sources": {
+    "south_original_basement": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\Basement Tour.json",
+      "sha256": "f1bd361a80f951a934b21af351ec07744494498a39a4b278a206007ae3daa0fc"
+    },
+    "owner_first_second": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\Basement First Second Smooth R02.json",
+      "sha256": "e5d5107ad1d2b4073454c1e4e60f5a9976d55c6da2209c5530846b05756c5565"
+    },
+    "owner_original_first": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\First Floor.json",
+      "sha256": "12ce810c287836b761ae9010ab13ec28129c7ef809d2a63c7494300793296539"
+    },
+    "owner_original_second": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\Second Floor.json",
+      "sha256": "6f0a7a211160fcd2cbaba49df4a74a99a91322360d4d47e3aabfc8805a5bb954"
+    },
+    "stair_legs": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase11\\paths\\triplex_legs.json",
+      "sha256": "c7acd542478809cc38da995e28c5711c9bd13e7041f0edce12f08b33b5f6813a"
+    },
+    "lower_occupancy": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase11\\paths\\map_L.json",
+      "sha256": "c5e79b9371084fa4c0b3fc0e98b594c1e5b2dd50fa88d1af128f0990d8e21f28"
+    },
+    "first_occupancy": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase11\\paths\\map_1.json",
+      "sha256": "5e3f4445a76e88ea49245a228fefe5a26565a53336173af2913b9c9c63ca8e8f"
+    },
+    "second_occupancy": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase11\\paths\\map_2.json",
+      "sha256": "452515226fce99e92a723410a2f2695f645e62c60027b07c263c90b5637e69e9"
+    },
+    "interior_mirror": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\tools\\wieland_interiors.py",
+      "sha256": "71b1d135aa28578578e89bf227199c7dc47f45f512f8dbeac569ec9986f2a10c"
+    }
+  },
+  "routes": {
+    "north": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\evidence_qa\\basement_paths_r04\\R04_North_Triplex_Basement_First_Second_Copy.json",
+      "point_count": 274,
+      "source_original": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\Basement Tour.json",
+      "metrics": {
+        "original_basement_points_used": 41,
+        "north_measured_stair_leg_indices": [
+          5,
+          1
+        ],
+        "mirrored": false,
+        "point_count": 274,
+        "min_x_cm": -1350.0,
+        "max_x_cm": -795.0,
+        "max_point_step_cm": 193.44,
+        "step_gaps_gt_200_cm": [],
+        "plan_transitions": [
+          [
+            "lower_level",
+            "transition",
+            26.29
+          ],
+          [
+            "transition",
+            "first_floor",
+            30.89
+          ],
+          [
+            "first_floor",
+            "transition",
+            34.99
+          ],
+          [
+            "transition",
+            "second_floor",
+            29.12
+          ]
+        ],
+        "point_categories": {
+          "lower_level": 42,
+          "transition": 30,
+          "first_floor": 86,
+          "second_floor": 116
+        },
+        "stair_interfaces": {
+          "lower_walk_to_stair_a_foot_cm": 52.575,
+          "stair_a_top_to_first_waypoint_cm": 0.0,
+          "first_last_to_stair_b_foot_cm": 0.0,
+          "stair_b_top_to_second_waypoint_cm": 0.0,
+          "stair_a_tread_count": 16,
+          "stair_b_tread_count": 15,
+          "measured_floor_z_cm": {
+            "L": -152.4,
+            "1": 203.2,
+            "2": 528.3
+          },
+          "eye_offset_from_tread_cm": 160.0,
+          "landings_eye_cm": [
+            8.0,
+            363.0,
+            688.0
+          ],
+          "floor_to_eye_deltas_cm": {
+            "L": 160.4,
+            "1": 159.8,
+            "2": 159.7
+          }
+        },
+        "minimum_party_wall_waypoint_distance_cm": 40.62,
+        "phase11_occupancy": {
+          "counts": {
+            "grid_label_clear": 233,
+            "object_label_at_waypoint": 11
+          },
+          "flagged_points": [
+            {
+              "point_index": 8,
+              "floor": "lower_level",
+              "label": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_21",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 33,
+              "floor": "lower_level",
+              "label": "Doors_Single-Flush2_36__x_96__-_IN_UNIT_9",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 71,
+              "floor": "first_floor",
+              "label": "Furniture_DSW-rfa-Vitra-25931-bim3edab0a9_DSR_20",
+              "status": "object_label_at_waypoint",
+              "grid_value": -0.0
+            },
+            {
+              "point_index": 177,
+              "floor": "second_floor",
+              "label": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_12",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 186,
+              "floor": "second_floor",
+              "label": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_12",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 203,
+              "floor": "second_floor",
+              "label": "Doors_Single-Flush1_36__x_96__-_IN_UNIT_8",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 212,
+              "floor": "second_floor",
+              "label": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_13",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 231,
+              "floor": "second_floor",
+              "label": "Level_1_4__Head_LOWER_LEVEL",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 232,
+              "floor": "second_floor",
+              "label": "Level_1_4__Head_LOWER_LEVEL",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 248,
+              "floor": "second_floor",
+              "label": "Level_1_4__Head_LOWER_LEVEL",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 262,
+              "floor": "second_floor",
+              "label": "Doors_Pocket_Door_20151_Pocket_Door_36x96_3",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            }
+          ],
+          "basis": "Phase11 north unit 10cm occupancy grid; mirrored south uses reflection, not a separately measured south survey"
+        }
+      }
+    },
+    "south": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\review\\phase20\\atlas_integration\\evidence_qa\\basement_paths_r04\\R04_South_Triplex_Basement_First_Second_Copy.json",
+      "point_count": 274,
+      "source_original": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\Basement Tour.json",
+      "metrics": {
+        "original_basement_points_used": 41,
+        "north_measured_stair_leg_indices": [
+          5,
+          1
+        ],
+        "mirrored": true,
+        "point_count": 274,
+        "min_x_cm": -713.76,
+        "max_x_cm": -158.76,
+        "max_point_step_cm": 193.44,
+        "step_gaps_gt_200_cm": [],
+        "plan_transitions": [
+          [
+            "lower_level",
+            "transition",
+            26.29
+          ],
+          [
+            "transition",
+            "first_floor",
+            30.89
+          ],
+          [
+            "first_floor",
+            "transition",
+            34.99
+          ],
+          [
+            "transition",
+            "second_floor",
+            29.12
+          ]
+        ],
+        "point_categories": {
+          "lower_level": 42,
+          "transition": 30,
+          "first_floor": 86,
+          "second_floor": 116
+        },
+        "stair_interfaces": {
+          "lower_walk_to_stair_a_foot_cm": 52.575,
+          "stair_a_top_to_first_waypoint_cm": 0.0,
+          "first_last_to_stair_b_foot_cm": 0.0,
+          "stair_b_top_to_second_waypoint_cm": 0.0,
+          "stair_a_tread_count": 16,
+          "stair_b_tread_count": 15,
+          "measured_floor_z_cm": {
+            "L": -152.4,
+            "1": 203.2,
+            "2": 528.3
+          },
+          "eye_offset_from_tread_cm": 160.0,
+          "landings_eye_cm": [
+            8.0,
+            363.0,
+            688.0
+          ],
+          "floor_to_eye_deltas_cm": {
+            "L": 160.4,
+            "1": 159.8,
+            "2": 159.7
+          }
+        },
+        "minimum_party_wall_waypoint_distance_cm": 40.62,
+        "phase11_occupancy": {
+          "counts": {
+            "grid_label_clear": 233,
+            "object_label_at_waypoint": 11
+          },
+          "flagged_points": [
+            {
+              "point_index": 8,
+              "floor": "lower_level",
+              "label": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_21",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 33,
+              "floor": "lower_level",
+              "label": "Doors_Single-Flush2_36__x_96__-_IN_UNIT_9",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 71,
+              "floor": "first_floor",
+              "label": "Furniture_DSW-rfa-Vitra-25931-bim3edab0a9_DSR_20",
+              "status": "object_label_at_waypoint",
+              "grid_value": -0.0
+            },
+            {
+              "point_index": 177,
+              "floor": "second_floor",
+              "label": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_12",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 186,
+              "floor": "second_floor",
+              "label": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_12",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 203,
+              "floor": "second_floor",
+              "label": "Doors_Single-Flush1_36__x_96__-_IN_UNIT_8",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 212,
+              "floor": "second_floor",
+              "label": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_13",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 231,
+              "floor": "second_floor",
+              "label": "Level_1_4__Head_LOWER_LEVEL",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 232,
+              "floor": "second_floor",
+              "label": "Level_1_4__Head_LOWER_LEVEL",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 248,
+              "floor": "second_floor",
+              "label": "Level_1_4__Head_LOWER_LEVEL",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            },
+            {
+              "point_index": 262,
+              "floor": "second_floor",
+              "label": "Doors_Pocket_Door_20151_Pocket_Door_36x96_3",
+              "status": "object_label_at_waypoint",
+              "grid_value": 0.0
+            }
+          ],
+          "basis": "Phase11 north unit 10cm occupancy grid; mirrored south uses reflection, not a separately measured south survey"
+        }
+      }
+    }
+  },
+  "interunit_sequence": [
+    "R04_North_Triplex_Basement_First_Second_Copy.json",
+    "CUT_TO_SEPARATE_UNIT",
+    "R04_South_Triplex_Basement_First_Second_Copy.json"
+  ],
+  "geometric_holds": [
+    "No public interunit opening or cross-party stair verified; separate video cuts required.",
+    "Rec cabinet and laundry cabinet exact target mesh/bounds not exposed by read-only actor transforms; view positions provisional.",
+    "South basement physical dryer actor not present by Dryer label in snapshot; dryer focus target estimated adjacent to known washer.",
+    "Phase11 occupancy from 2026-11-13 is a sparse evidence grid; mirrored south geometry and both stair widths need native clearance readback before release.",
+    "R04 stair treads are actual sampled floor-height probes offset by 160 cm eye; UE camera animation/look interpolation still prime-controlled."
+  ]
+}
