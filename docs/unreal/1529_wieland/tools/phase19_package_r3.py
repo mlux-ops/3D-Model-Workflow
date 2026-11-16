@@ -7,6 +7,7 @@ Uses tools/phase19_package.py (copy, manifest, Drive read-back, no overwrite, no
 file list and superseded note.
 """
 import glob
+import hashlib
 import json
 import os
 import sys
@@ -39,13 +40,38 @@ def files():
         out.append((MEDIA + "/panorama/%s_landmark_crops_r2.png" % deck, "skyline/%s_landmark_closeups.png" % deck))
         out.append((MEDIA + "/panorama/compare_%s_r1_r2.jpg" % deck, "comparison/skyline_r2_vs_r3_%s.jpg" % deck))
     result_file=DOCS+'/delivery/owner_videos_result.json'
+    if not os.path.isfile(result_file):
+        raise RuntimeError('Owner videos are not completed: missing '+result_file)
     with open(result_file,encoding='utf-8') as stream:results=json.load(stream)
+    expected=json.load(open(DOCS+'/owner_review/paths/RENDER_REQUEST',encoding='utf-8'))['names']
+    if len(expected)!=7 or len(set(expected))!=7:
+        raise RuntimeError('Owner render request does not have exactly seven unique paths')
+    if results.get('requested_names')!=expected:
+        raise RuntimeError('Video render results do not match owner request names/order')
+    rows=results.get('results',[])
+    if len(rows)!=7 or sorted(x.get('name','') for x in rows)!=sorted(expected):
+        raise RuntimeError('r3 requires exactly one successful render result for each of seven requested paths')
+    if any(row.get('refused') or row.get('error') or row.get('failed') for row in rows):
+        raise RuntimeError('r3 cannot include refused, failed or incomplete owner path')
     out.append((result_file,'video_paths/RENDER_RESULTS.json'))
-    for result in results['results']:
+    for result in rows:
         name=result['name']
         if name not in results['requested_names'] or name.startswith('_test_'):raise RuntimeError('Unexpected video '+name)
-        if result.get('refused'):continue
         filename=safe_name(name)
+        sidecar=DOCS+'/delivery/video_paths/'+filename+'.json'
+        video=DOCS+'/delivery/video_paths/'+filename+'.mp4'
+        path=DOCS+'/owner_review/paths/'+filename+'.json'
+        if not (os.path.isfile(sidecar) and os.path.isfile(video) and os.path.getsize(video)>0 and os.path.isfile(path)):
+            raise RuntimeError('Missing owner video, metadata or saved path: '+name)
+        with open(sidecar,encoding='utf-8') as stream:meta=json.load(stream)
+        with open(path,'rb') as saved_path: digest=hashlib.sha256(saved_path.read()).hexdigest()
+        if meta.get('name')!=name or meta.get('path_sha256')!=digest:
+            raise RuntimeError('Video path checksum/identity mismatch: '+name)
+        frame_count=meta.get('planned_frames')
+        if not isinstance(frame_count,int) or frame_count<1 or any(meta.get(k)!=frame_count for k in ('frames','frames_rendered')):
+            raise RuntimeError('Video frame count/plan mismatch: '+name)
+        if meta.get('fps')!=30 or meta.get('resolution')!=[1920,1080]:
+            raise RuntimeError('Video not at owner delivery format 1080p/30fps: '+name)
         for extension in ('.mp4','.json'):
             f=DOCS+'/delivery/video_paths/'+filename+extension
             out.append((f,'video_paths/'+filename+extension))
