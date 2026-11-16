@@ -18,13 +18,13 @@ materials = collections.Counter(
     for material in comp["materials"]
     if material
 )
-terms = ("1525", "1527", "1529", "1531", "1533", "1535", "1537",
+terms = ("1525", "1533", "1535", "1537",
          "781632", "780226", "781331", "781075", "815229",
-         "306143", "815230", "305926", "W1525", "W1533")
+         "306143", "815230", "305926")
 nearby = [
     {"label": a["label"], "path": a["path"], "loc": a["loc"],
      "class": a["class"], "hidden": a["editor_hidden"],
-     "components": a["components"]}
+     "meshes": [c["mesh"] for c in a["components"]]}
     for a in actors
     if any(term.lower() in (a["label"]+" "+
       " ".join((c["mesh"] or "").rsplit("/", 1)[-1]
