@@ -1,0 +1,19 @@
+# Phase 20 atlas integration — prime journal
+
+Working tree: `claude/1529-wieland-scene-plan-e84a03`.
+Project: `D:/Unreal_Engine_Projects/Wieland1527 5.9/Wieland1527.uproject`.
+Authoritative task: `docs/unreal/1529_wieland/ATLAS_REVIEW_AND_8_AGENT_HANDOFF.md`.
+Scope: full four-block surroundings with Schiller-to-North photographic subset. Source atlas private/read-only.
+
+| Step | State | Scope | Result/evidence |
+|---|---|---|---|
+| A00 | DONE | Read task, inspect repository, historical checkpoint and atlas; allocate seven exclusive worker folders | Seven assigned (identity, four zones, evidence QA, acceptance QA); initial read-only repo status includes preexisting untracked media; preserved |
+| A01 | PENDING | Live UE5.9 read-only baseline, active-job reconciliation and full actor/asset/transform/material/visibility snapshot for workers | No editor edits allowed until identity pilot and evidence gates pass |
+| A02 | PENDING | Physical building crosswalk and immediate-neighbor identity verdict | Await identity worker, separate 1525/1527 and 1533-1537 |
+| A03 | PENDING | Pilot architecture translation and independent evidence/geometry reviews | Two immediate neighbors, dated W8 and one Wells frontage |
+| A04 | PENDING | Native serial atlas integration; preserve 682-facade/180-street baseline and all variants | Only if pilot passes |
+| A05 | PENDING | Fresh Phase20 N11–N14 final 1080p views/panorama, D1 1024-sample still, grazing views, frame/video-memory profile | Only after integration passes |
+| A06 | PENDING | Seven owner-requested videos and frame/duration/format inspections | Grade Level first; model final |
+| A07 | PENDING | r3 local+Drive package, evidence and full absolute-path hash inventory | Verify content before superseding r2 |
+
+Rules: prime sole editor writer and committer; workers only write their own atlas_integration subfolders. Before each editor/render/delivery mutation mark a journal step PENDING and commit exact paths. No Save All, no production-map/Datasmith mutations, no editor restart/close, no source-photo textures or unlicensed republication, no memory-trigger cancellation. Read back and restore modified settings. Never infer actual demolition from permit status.
