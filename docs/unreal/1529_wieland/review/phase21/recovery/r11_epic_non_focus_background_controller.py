@@ -13,7 +13,12 @@ def load_module():
     spec=importlib.util.spec_from_file_location("epic_ue_python_remote",str(ENGINE_MODULE))
     mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);return mod
 def response_as_text(data):
-    return str(data.get("result","")) if isinstance(data,dict) else str(data)
+    if not isinstance(data,dict):
+        return str(data)
+    # Epic's UE5.9 command_result protocol keeps print/log output in a list of
+    # {type,output} entries; `result` is the expression return value only.
+    logs="\n".join(str(entry.get("output", "")) for entry in data.get("output", []) if isinstance(entry,dict))
+    return logs + "\n" + str(data.get("result", ""))
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("action",choices=["discover","probe","runfile"])
