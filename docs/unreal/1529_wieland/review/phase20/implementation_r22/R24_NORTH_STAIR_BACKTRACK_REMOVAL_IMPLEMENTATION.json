@@ -1,0 +1,58 @@
+{
+  "schema": "phase20.r24.north.source_backtrack_actual_route_edit.v1",
+  "utc": "2026-11-17T02:12:34.994182+00:00",
+  "status": "R24_COPY_ONLY_NORTH_SOURCE_STAIR_DELOOP_ROUTE_IMPLEMENTED",
+  "source_sha256": "af514ddbb9096662b079fb8f2a19d696d5a541ed906f07f82f52586683041e42",
+  "new_sha256": "a24b3e7e6269f0c062e93eb9171d126cc452ed218ce07d1880ce9faa75951d2e",
+  "route": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\1529-wieland-scene-plan-e84a03\\docs\\unreal\\1529_wieland\\owner_review\\paths\\North Triplex R24 Furnished Smooth Stair Landings.json",
+  "old_owner_points": 279,
+  "new_owner_points": 276,
+  "unchanged_retained_original_xyz": true,
+  "removed_stations": [
+    {
+      "removed_old_index": 131,
+      "source_xyz_cm": [
+        -962.0,
+        -1411.0,
+        363.0
+      ],
+      "owner_source_label": "first_floor",
+      "reason": "remove local U-turn originally crossing same stair landing"
+    },
+    {
+      "removed_old_index": 132,
+      "source_xyz_cm": [
+        -955.0,
+        -1480.0,
+        363.0
+      ],
+      "owner_source_label": "first_floor",
+      "reason": "remove local U-turn originally crossing same stair landing"
+    },
+    {
+      "removed_old_index": 137,
+      "source_xyz_cm": [
+        -955.0,
+        -1290.0,
+        468.0
+      ],
+      "owner_source_label": "transition",
+      "reason": "remove local U-turn originally crossing same stair landing"
+    }
+  ],
+  "first_stair_entrance_direct_gap_cm": 20.2237,
+  "second_stair_u_turn_direct_gap_cm": 64.0312,
+  "no_new_unsupported_explicit_coordinates": true,
+  "original_frames": 6714,
+  "corrected_frames": 6714,
+  "original_seconds": 223.8,
+  "corrected_seconds": 223.8,
+  "baseline_recreation_focus_duration_s": 3.3,
+  "updated_recreation_focus_duration_s": 6.4,
+  "external_north_body_stairs_hold": "R17_R18_WALL114_AND_TREAD_LOW_BODY_SUPPORT_UNRESOLVED",
+  "original_combined_bathroom_door_hold": "KEEP_CLOSED_REAL_GEOMETRY_NO_ROTATION",
+  "new_unreal_levelsequence_installed": false,
+  "native_rendered": false,
+  "previous_source_path_modified": false,
+  "release_status": "HOLD"
+}
