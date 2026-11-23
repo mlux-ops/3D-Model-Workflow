@@ -1,0 +1,102 @@
+{
+ "delete": {
+  "deleted_count": 1, 
+  "status": "Committed"
+ }, 
+ "error": null, 
+ "failures": [
+  {
+   "severity": "Error", 
+   "text": "The shared parameter \"2ec69171-2ed7-43a5-bee7-c504ed385854\" cannot be added with name \"Weight Net (Kg)\" and type \"Number\" because it conflicts with the existing name \"Weight Net (Kg)\" and type \"Text\"."
+  }
+ ], 
+ "rehearsal_pass": true, 
+ "revit_process_id": 53240, 
+ "soap_family_after_delete": {
+  "family_found": true, 
+  "param_in_family_doc": []
+ }, 
+ "spe_after_delete": null, 
+ "spe_before_delete": {
+  "data_type": "autodesk.spec.aec:number-2.0.0", 
+  "id": 1235432, 
+  "name": "Weight Net (Kg)"
+ }, 
+ "spe_final": {
+  "data_type": "autodesk.spec:spec.string-2.0.0", 
+  "id": 1237757, 
+  "name": "Weight Net (Kg)"
+ }, 
+ "stage": "complete", 
+ "steps": [
+  {
+   "error": null, 
+   "failures": [], 
+   "family": "16__Sanitary_Accessories_AXOR_42605XXX-AXOR-Universal-Rectangular-Soap_rfa", 
+   "loaded": true, 
+   "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\rfa-error-fixes-28b707\\output\\axor-weight-param-fix\\fixed\\16__Sanitary_Accessories_AXOR_42605XXX-AXOR-Universal-Rectangular-Soap_rfa.rfa", 
+   "spe_after": {
+    "data_type": "autodesk.spec.aec:number-2.0.0", 
+    "id": 1235432, 
+    "name": "Weight Net (Kg)"
+   }, 
+   "step": "load Number soap (stand-in for Huron state)"
+  }, 
+  {
+   "error": null, 
+   "failures": [], 
+   "family": "16__Sanitary_Accessories_AXOR_42626XXX-AXOR-Universal-Rectangular-Towe_rfa", 
+   "loaded": true, 
+   "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\rfa-error-fixes-28b707\\output\\axor-weight-param-fix\\fixed\\16__Sanitary_Accessories_AXOR_42626XXX-AXOR-Universal-Rectangular-Towe_rfa.rfa", 
+   "spe_after": {
+    "data_type": "autodesk.spec.aec:number-2.0.0", 
+    "id": 1235432, 
+    "name": "Weight Net (Kg)"
+   }, 
+   "step": "load Number towel"
+  }, 
+  {
+   "error": null, 
+   "failures": [], 
+   "family": "16__Sanitary_Accessories_AXOR_42605XXX-AXOR-Universal-Rectangular-Soap_rfa", 
+   "loaded": true, 
+   "path": "C:\\Users\\cowey\\Downloads\\16__Sanitary_Accessories_AXOR_42605XXX-AXOR-Universal-Rectangular-Soap_rfa.rfa", 
+   "spe_after": {
+    "data_type": "autodesk.spec:spec.string-2.0.0", 
+    "id": 1237757, 
+    "name": "Weight Net (Kg)"
+   }, 
+   "step": "load Text original soap (reload over existing)"
+  }, 
+  {
+   "error": null, 
+   "failures": [], 
+   "family": "16__Sanitary_Accessories_AXOR_42626XXX-AXOR-Universal-Rectangular-Towe_rfa", 
+   "loaded": true, 
+   "path": "C:\\Users\\cowey\\Downloads\\16__Sanitary_Accessories_AXOR_42626XXX-AXOR-Universal-Rectangular-Towe_rfa.rfa", 
+   "spe_after": {
+    "data_type": "autodesk.spec:spec.string-2.0.0", 
+    "id": 1237757, 
+    "name": "Weight Net (Kg)"
+   }, 
+   "step": "load Text original towel (reload over existing)"
+  }, 
+  {
+   "error": "Family loading failed.", 
+   "failures": [
+    {
+     "severity": "Error", 
+     "text": "The shared parameter \"2ec69171-2ed7-43a5-bee7-c504ed385854\" cannot be added with name \"Weight Net (Kg)\" and type \"Number\" because it conflicts with the existing name \"Weight Net (Kg)\" and type \"Text\"."
+    }
+   ], 
+   "loaded": false, 
+   "path": "E:\\Claude\\3D-Model-Workflow\\.claude\\worktrees\\rfa-error-fixes-28b707\\output\\axor-weight-param-fix\\fixed\\16__Sanitary_Toilet-Accessories_AXOR_42656XXX-AXOR-Universal-Rectangular-Toil_rfa.rfa", 
+   "spe_after": {
+    "data_type": "autodesk.spec:spec.string-2.0.0", 
+    "id": 1237757, 
+    "name": "Weight Net (Kg)"
+   }, 
+   "step": "load Number toilet (must now FAIL: project is Text)"
+  }
+ ]
+}

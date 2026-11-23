@@ -1,0 +1,31 @@
+﻿==> Execution Environment
+Execution Id: "8ab93daa-75b7-48cb-8265-0fb063ea5837"
+Product: 2025 First Customer Ship | Version: 25.0.2.419 | Build: 20240307_1300(x64) | Language: 1033 | Path: "C:\Program Files\Autodesk\Revit 2025\"
+Clone: master | Branch: "master" | Version: "6.4.0.26100+0515" | Path: "C:\Users\cowey\AppData\Roaming\pyRevit-Master"
+Engine: DEFAULT (netcore) | Kernel: IronPython 2 | Version: 2712 | Runtime: True | Path: "C:\Users\cowey\AppData\Roaming\pyRevit-Master\bin\netcore\engines\IPY2712PR\pyRevitLoader.dll" | Desc: "Custom pyRevit IronPython 2 Engine"
+Script: "E:\Claude\3D-Model-Workflow\.claude\worktrees\rfa-error-fixes-28b707\output\axor-weight-param-fix\source\fix_axor_weight_param.py"
+Working Directory: "E:\Temp\8ab93daa-75b7-48cb-8265-0fb063ea5837"
+Journal File: "E:\Temp\8ab93daa-75b7-48cb-8265-0fb063ea5837\PyRevitRunner_8ab93daa-75b7-48cb-8265-0fb063ea5837.txt"
+Manifest File: "E:\Temp\8ab93daa-75b7-48cb-8265-0fb063ea5837\PyRevitRunner.addin"
+Log File: "E:\Temp\8ab93daa-75b7-48cb-8265-0fb063ea5837\PyRevitRunner_8ab93daa-75b7-48cb-8265-0fb063ea5837.log"
+==> Execution Log
+Traceback (most recent call last):
+  File "E:\Claude\3D-Model-Workflow\.claude\worktrees\rfa-error-fixes-28b707\output\axor-weight-param-fix\source\fix_axor_weight_param.py", line 288, in <module>
+  File "E:\Claude\3D-Model-Workflow\.claude\worktrees\rfa-error-fixes-28b707\output\axor-weight-param-fix\source\fix_axor_weight_param.py", line 270, in main
+  File "E:\Claude\3D-Model-Workflow\.claude\worktrees\rfa-error-fixes-28b707\output\axor-weight-param-fix\source\fix_axor_weight_param.py", line 129, in fix_family
+Exception: A sub-transaction can only be active inside an open Transaction.
+
+&clt;strong&cgt;Script Executor Traceback:&clt;/strong&cgt;
+Autodesk.Revit.Exceptions.InvalidOperationException: A sub-transaction can only be active inside an open Transaction.
+   at Microsoft.Scripting.Runtime.LightExceptions.ThrowException(LightException lightEx)
+   at Microsoft.Scripting.Runtime.LightExceptions.CheckAndThrow(Object value)
+   at Microsoft.Scripting.Interpreter.FuncCallInstruction`2.Run(InterpretedFrame frame)
+   at Microsoft.Scripting.Interpreter.Interpreter.HandleException(InterpretedFrame frame, Exception exception)
+   at Microsoft.Scripting.Interpreter.Interpreter.Run(InterpretedFrame frame)
+   at Microsoft.Scripting.Interpreter.LightLambda.Run2[T0,T1,TRet](T0 arg0, T1 arg1)
+   at IronPython.Compiler.PythonScriptCode.RunWorker(CodeContext ctx)
+   at IronPython.Compiler.PythonScriptCode.Run(Scope scope)
+   at IronPython.Compiler.RuntimeScriptCode.InvokeTarget(Scope scope)
+   at IronPython.Compiler.RuntimeScriptCode.Run(Scope scope)
+   at Microsoft.Scripting.Hosting.CompiledCode.Execute(ScriptScope scope)
+   at PyRevitLabs.PyRevit.Runtime.IronPythonEngine.Execute(ScriptRuntime& runtime)
