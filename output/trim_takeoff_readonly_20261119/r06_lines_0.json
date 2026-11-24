@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation_id": "b17bcd25-f2c1-4fd6-bb78-40958fa94ad7",
+  "status": "failed",
+  "request": {
+    "arguments": {
+      "class": "CurveElement",
+      "limit": 500,
+      "offset": 0
+    },
+    "document": {
+      "path": "Autodesk Docs://25 012 - 651 W. Belmont/25-012 651 W. Belmont_Issue for Construction_.rvt",
+      "session_id": "757b186f-3d69-41f0-8a59-587e86130d17"
+    },
+    "operation": "elements.query",
+    "operation_id": "b17bcd25-f2c1-4fd6-bb78-40958fa94ad7",
+    "preconditions": {
+      "expected_title": "25-012 651 W. Belmont_Issue for Construction_",
+      "is_family": false
+    },
+    "schema_version": 1
+  },
+  "result": null,
+  "error": {
+    "code": "ArgumentException",
+    "message": "The input curve is not bound.\r\nParameter name: curve",
+    "details": null
+  },
+  "cancel_requested": false,
+  "created_utc": "2026-11-19T22:17:56.6957099Z",
+  "finished_utc": "2026-11-19T22:17:56.7294039Z",
+  "elapsed_ms": 29.5071,
+  "transaction_status": "not_started"
+}

@@ -1788,3 +1788,20 @@ Another computer could not find docs/NATIVE-REVIT.md, native-revit.json or tools
 - Optional installed compiled outline inspector rejected because trusted execution is disabled (a8d3a85a-0b75-4d67-914b-780163b23d42). Did not enable plugins, change trust configuration, restart, or retry without new evidence. Standard inspection lacks edge coordinates. Doctor manifest lookup gap was not repaired; live authenticated identity and installed DLL SHA matched selected release.
 - Current Simplex lower center is obscured and contains overlapping older detail annotations; Penthouse view clipped. Archived exact Penthouse geometry differs from current geometry. Therefore full lower drawing remains HOLD, R02 preserved, no invented layout. Wieland not open in connected process.
 - Read-only receipts, exports and detailed result: output/trim_takeoff_readonly_20261119/VERIFICATION_HOLD.md.
+
+
+## 2026-11-19 — R06 trim dimensions read-only inspection
+Correct live Belmont session retained. Current casework envelope readbacks establish Simplex 14.95ft width / 8.1458333ft height and Penthouse 24.7564829ft width /8.4166667ft height. Fresh native elevations captured. Basement exact current trim envelope not isolated. Generic-model collector failed on unsupported LocationPoint rotation (2135c101-30ec-42e5-9cac-6cbc8dc0f9fd); CurveElement collectors failed on unbound curves (b17bcd25-f2c1-4fd6-bb78-40958fa94ad7, e809ceb0-d4b6-4e6f-a902-b1f4389c8220). Naked numeric reference rejected (bfdaa880-ea13-4c48-8853-3242c9e0699f); corrected using known UID (5f53913f-5389-4060-b9b0-6ece3b4875f0). No plugin changes, no model edits/save/sync. Do not infer basement trim dimensions from view crop or screenshot pixels.
+
+
+## 2026-11-19 - Bed-wall offset dimension request (R07 held)
+
+- OST_Lines category query, initial500 and next500, both fail serializer on unbound curves: a65289c8-25c8-41e8-baa5-d20e025c49e1 and1987bcaa-96ee-43b3-9ed4-d4716d57b93d. Did not alter installed integration or enable compiled execution.
+- Native desktop export considered as a read-only route to exact vector geometry. CUA selected actual Revit window4657146, but AX unavailable and screenshot shows Chrome Remote Desktop instead of Revit. No blind input or export action performed.
+- Source-file lookup typo Util.cs: actual Util implementation is in Core.cs, located and read; no repository edit.
+
+## Exact missing information
+For basement, second-floor and fourth-floor bed walls: horizontal rail lower/upper or centerline Z coordinates; vertical stile left/right or centerline X coordinates; verified corresponding finished-floor, ceiling and side-wall-face coordinates. Basement also lacks isolated trim envelope. Neither screenshot pixels nor view crop bounds can supply verified construction dimensions.
+
+## Deliverable status
+R06, same Library item libfile_d3bbeef37dd88191a254503c3f8d541e version5, remains current. No misleading R07 PDF issued. Need a measured native/DXF/DWG export of these three clean elevations with finished-floor, ceiling and wall faces present, or explicit dimension strings supplied from Revit. This would permit exact setting-out dimensions without changing the production model.
