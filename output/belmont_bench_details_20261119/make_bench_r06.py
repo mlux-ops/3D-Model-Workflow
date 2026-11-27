@@ -1,0 +1,280 @@
+from pathlib import Path
+import math, random
+from reportlab.pdfgen import canvas
+from reportlab.lib.colors import Color, black,white,HexColor
+import pymupdf as f
+p=Path(__file__).parent
+W,D,H,P=53.358060375,17.052193257,18,7.5
+PW,PD=52.00026834,15.638130757
+L=.65076; R=W-PW-L; F=(D-PD)/2; G=.819832; S=D/48
+Z=18/25.4; B=.125; C=.5; T=Z+B+C+.75; V=Z+B+C+.5
+FW=PW-2*V; FD=PD-2*V; bay=(FW-1.5)/5
+c=canvas.Canvas(str(p/'R06_vector_views.pdf'),pagesize=(2592,1728))
+ink=HexColor('#161616'); mid=HexColor('#6a6a6a'); red=HexColor('#cd1b24'); g=HexColor('#d5d5d5'); light=HexColor('#efefef');wood=HexColor('#fafafa')
+def text(x,y,t,sz=17,col=ink,b=False,align='left'):
+ c.setFillColor(col);c.setFont('Helvetica-Bold' if b else 'Helvetica',sz);{'left':c.drawString,'center':c.drawCentredString,'right':c.drawRightString}[align](x,y,t)
+def lines(x,y,arr,sz=16,pitch=22,**kw):
+ for i,t in enumerate(arr):text(x,y-i*pitch,t,sz,**kw)
+def ln(a,b,w=.8,col=ink,dash=None):
+ c.setLineWidth(w);c.setStrokeColor(col);c.setDash(dash or []);c.line(*a,*b);c.setDash([])
+def poly(q,w=1.3,fill=None,col=ink):
+ c.setStrokeColor(col);c.setLineWidth(w);v=c.beginPath();v.moveTo(*q[0])
+ for t in q[1:]:v.lineTo(*t)
+ v.close();c.setFillColor(fill or white);c.drawPath(v,fill=int(fill!=None))
+def rect(x,y,w,h,lw=1.3,fill=None,col=ink):
+ poly([(x,y),(x+w,y),(x+w,y+h),(x,y+h),(x,y)],lw,fill,col)
+def circ(x,y,r,w=.8,fill=white):
+ c.setStrokeColor(ink);c.setFillColor(fill);c.setLineWidth(w);c.circle(x,y,r,fill=1)
+def tit(x,y,n,t,scale):
+ circ(x+15,y,15);text(x+15,y-6,str(n),17,align='center');text(x+39,y+4,t,23);ln((x+32,y),(x+max(520,c.stringWidth(t,'Helvetica',23)+55),y),.7,mid);text(x+40,y-20,scale,13)
+def head(t):
+ text(220,1586,t,29,b=True);text(220,1554,'651 W BELMONT AVE   /   PENTHOUSE PRIMARY BATH   /   REVIEW DRAFT R06',15)
+ text(2255,1586,'NOT FOR CONSTRUCTION',19,b=True,align='right');ln((220,1532),(2260,1532),1)
+def notes(x,y,head,arr,w=670):
+ text(x,y,head,18,b=True);ln((x,y-8),(x+w,y-8),.65,mid);lines(x,y-36,arr,16,23)
+def foot(left,right):
+ ln((220,201),(2260,201),.65,mid);text(220,173,left,13,mid);text(2260,173,right,13,mid,align='right')
+def dh(x,X,real,y,t,col=ink):
+ for a in [x,X]:
+  ln((a,real),(a,y+6 if y>real else y-6),.45,col);ln((a-4,y-4),(a+4,y+4),1.25,col)
+ ln((x-6,y),(X+6,y),.6,col);text((x+X)/2,y+7,t,15,col,align='center')
+def dv(y,Y,real,x,t,col=ink):
+ for a in [y,Y]:
+  ln((real,a),(x+5 if x>real else x-5,a),.45,col);ln((x-4,a-4),(x+4,a+4),1.25,col)
+ ln((x,y-5),(x,Y+5),.6,col);c.saveState();c.translate(x-6,(Y+y)/2);c.rotate(90);text(0,0,t,15,col,align='center');c.restoreState()
+def leader(point,elbow,tip,t,arr=None):
+ ln(point,elbow,.65);ln(elbow,tip,.65);c.setFillColor(ink);c.circle(*point,1.7,stroke=0,fill=1)
+ if tip[0]>=elbow[0]: tx=tip[0]+5;al='left'
+ else:tx=tip[0]-5;al='right'
+ lines(tx,tip[1]-4,[t]+(arr or []),14,18,align=al)
+def arrow(a,b,col=ink):
+ ln(a,b,1.2,col);dx,dy=b[0]-a[0],b[1]-a[1];l=math.hypot(dx,dy);u,v=dx/l,dy/l
+ for i in [-1,1]:ln(b,(b[0]-12*u+i*5*v,b[1]-12*v-i*5*u),1.2,col)
+def fillpattern(polypts,mode='stone',step=18):
+ xs,ys=zip(*polypts);l,r,b,t=min(xs),max(xs),min(ys),max(ys);c.saveState();q=c.beginPath();q.moveTo(*polypts[0])
+ for a in polypts[1:]:q.lineTo(*a)
+ q.close();c.clipPath(q,stroke=0);rng=random.Random(3201)
+ if mode=='stone':
+  for _ in range(int((r-l)*(t-b)/(step**2))):
+   x=rng.uniform(l,r);y=rng.uniform(b,t);k=rng.uniform(.8,2.4);poly([(x,y),(x+1.5*k,y+.6*k),(x+.3*k,y+1.1*k)],.25,g,mid)
+ else:
+  for i in range(int((r-l+t-b)/step)+2):
+   x=l-(t-b)+i*step;ln((x,b),(x+t-b,t),.45,g)
+ c.restoreState()
+def finish(q,texture=True):
+ poly(q,1.65,white)
+ if texture:fillpattern(q,'stone',17)
+ poly(q,1.65)
+def body(q):poly(q,1.4,wood)
+def xcut(x,y,w,h):
+ rect(x,y,w,h,1.4,wood);ln((x,y),(x+w,y+h),.65,mid);ln((x+w,y),(x,y+h),.65,mid)
+def iso(x,y,k):
+ def ps(a,b,h):return x+k*(a+.57*b),y+k*(h+.38*b-.12*a)
+ def face(lst,fill):poly([ps(*v) for v in lst],1.25,fill)
+ def box(a,b,h,w,d,z,shade=False):
+  face([(a+w,b,h),(a+w,b+d,h),(a+w,b+d,h+z),(a+w,b,h+z)],HexColor('#e3e3e3'))
+  face([(a,b,h),(a+w,b,h),(a+w,b,h+z),(a,b,h+z)],HexColor('#f2f2f2') if shade else white)
+  face([(a,b,h+z),(a+w,b,h+z),(a+w,b+d,h+z),(a,b+d,h+z)],white)
+ return ps,face,box
+def tag(x,y,n,sh):
+ circ(x,y,21);ln((x-20,y),(x+20,y),.55);text(x,y+3,n,13,align='center');text(x,y-13,sh,9,align='center')
+def dat(x,y,w):
+ ln((x,y),(x+w,y),.8,mid);text(x+w-2,y-20,'LOCAL FINISHED SHOWER FLOOR',13,mid,align='right')
+def hdash(x,y,w,h):
+ for a,b in [((x,y),(x+w,y)),((x+w,y),(x+w,y+h)),((x+w,y+h),(x,y+h)),((x,y+h),(x,y))]:ln(a,b,.8,mid,[8,4])
+# FINISHED SETOUT
+head('SHOWER BENCH  /  FINISHED SETOUT')
+x,y,k=290,1028,18
+rect(x,y,W*k,D*k,2.2);hdash(x+L*k,y+F*k,PW*k,PD*k)
+ln((x-15,y+(D+G)*k),(x+W*k+15,y+(D+G)*k),1.3,mid)
+dh(x,x+W*k,y+(D+G)*k,1440,'53.358"   FINISHED')
+dv(y,y+D*k,x,x-44,'17.052"   FINISHED')
+for a in [x+188,x+748]:arrow((a,y+222),(a,y+90))
+text(x+W*k/2,y+150,'1/4" PER FT TO FRONT',16,align='center')
+text(x+W*k/2,y-27,'FRONT / LOW EDGE',15,align='center')
+leader((x+760,y+(D+G)*k),(x+790,1394),(x+812,1394),'REAR WALL FINISH')
+# short section indications bracket, no axis through notes
+lineX=x+W*k*.68
+for yy,sg in [(y, -1),(y+D*k,1)]:
+ ln((lineX,yy),(lineX,yy+sg*29),.65);ln((lineX,yy+sg*28),(lineX+24,yy+sg*28),1.4)
+tag(lineX+45,y-28,'4','BD1.0')
+tit(230,910,1,'FINISHED PLAN','3" = 1\'-0"  |  DASHED LINE: PLINTH BELOW')
+px,py,box=iso(1410,1070,12.9)
+box(L,F,0,PW,PD,P,True)
+pt=lambda a,b,h:px(a,b,h)
+faces=[([(0,0,P),(W,0,P),(W,0,H),(0,0,H)],HexColor('#efefef')), ([(W,0,P),(W,D,P),(W,D,H+S),(W,0,H)],HexColor('#e4e4e4')), ([(0,0,H),(W,0,H),(W,D,H+S),(0,D,H+S)],white)]
+for vs,cl in faces:
+ q=[pt(*v) for v in vs];poly(q,1.7,cl);fillpattern(q,step=20)
+leader(pt(W*.59,0,P),(1985,957),(2010,957),'RECESSED PLINTH')
+tit(1375,910,2,'FINISHED BENCH','AXONOMETRIC  |  NOT TO SCALE')
+# Front and side are plotted on common datum
+x,y,k=290,432,18
+finish([(x+L*k,y),(x+(W-R)*k,y),(x+(W-R)*k,y+P*k),(x+L*k,y+P*k)])
+finish([(x,y+P*k),(x+W*k,y+P*k),(x+W*k,y+H*k),(x,y+H*k)])
+dat(x-14,y,W*k+32)
+dv(y,y+H*k,x,x-45,'1\'-6" FRONT')
+dv(y,y+P*k,x+W*k,x+W*k+48,'7 1/2" REF.')
+tit(230,345,3,'FRONT ELEVATION','3" = 1\'-0"  |  FINISH JOINT LAYOUT NOT ESTABLISHED')
+x,y,k=1510,432,18
+finish([(x+F*k,y),(x+(D-F)*k,y),(x+(D-F)*k,y+P*k),(x+F*k,y+P*k)])
+finish([(x,y+P*k),(x+D*k,y+P*k),(x+D*k,y+H*k),(x,y+(H+S)*k)])
+ln((x-G*k,y),(x-G*k,y+410),1.15,mid)
+dat(x-22,y,425)
+leader((x+.4,y+(H+S)*k),(x+100,822),(x+135,822),'REAR +18.355"')
+leader((x+D*k,y+H*k),(x+366,805),(x+397,805),'FRONT +18.000"')
+leader((x-G*k/2,y+230),(x-38,700),(x-42,700),'GAP')
+text(x+390,680,'0.820" GAP TO REAR FINISH',15,b=True)
+lines(x+390,655,['MODELED, NOT RELEASED.', 'CONFIRM ACCESS AND DRAINAGE.'],14,18)
+tit(1375,345,4,'TRANSVERSE FINISH PROFILE','3" = 1\'-0"  |  FRONT TO RIGHT')
+lines(230,274,['Bench is independent of the wall. Set the 18" front edge from the local finished floor, not the structural subfloor.', 'Width and depth are measured model dimensions, not fabrication tolerances. Field-check finished opening, datum and rear gap.'],16,23)
+foot('MODEL: 25-012 651 W. BELMONT / CASEWORK38 / INSTANCE 12779630','DIMENSIONS IN BLACK: FINISHED FACES  |  PRINT 36 x 24 AT 100%')
+c.showPage()
+# FRAMING STUDY
+head('SHOWER BENCH  /  FREESTANDING WOOD FRAME')
+x,y,k=325,1040,18
+hdash(x-(L+V)*k,y-(F+V)*k,W*k,D*k)
+for yy in [y,y+(FD-1.5)*k]:rect(x,yy,FW*k,1.5*k,1.6,wood)
+for i in range(6):
+ xx=x+i*bay*k;rect(xx,y+1.5*k,1.5*k,(FD-3)*k,1.35,wood)
+ for yy in [y,y+(FD-3.5)*k]:hdash(xx,yy,1.5*k,3.5*k)
+dh(x,x+FW*k,y+FD*k,1442,f'{FW:.3f}"   O/S FRAME*',red)
+dh(x+.75*k,x+(FW-.75)*k,y+FD*k,1362,f'5 EQUAL BAYS AT {bay:.3f}" O.C.*',red)
+dv(y,y+FD*k,x,x-79,f'{FD:.3f}" O/S*',red)
+text(x+FW*k/2,956,'DASHED OUTLINE: FINISHED CAP ABOVE',14,align='center')
+tit(230,890,1,'TOP FRAME PLAN','3" = 1\'-0"  |  F1: TWO RIMS AND SIX TRANSVERSE MEMBERS')
+# Axonometry: back row before front; candidate 2x4 frame has aligned posts at six stations
+ps,face,box=iso(1410,1060,12.4)
+upper=14.65 # not a setout height; diagram only
+for b in [FD-3.5,0]:
+ box(0,b,0,FW,3.5,1.5)
+ for i in range(5,-1,-1):box(i*bay,b,1.5,1.5,3.5,upper-3.5-1.5)
+for b in [FD-1.5]:box(0,b,upper-3.5,FW,1.5,3.5)
+for i in range(5,-1,-1):box(i*bay,1.5,upper-3.5,1.5,FD-3,3.5)
+box(0,0,upper-3.5,FW,1.5,3.5)
+leader(ps(FW-1,FD/2,upper),(2070,1315),(2090,1315),'F1 / TOP FRAME')
+leader(ps(FW,1,6),(2130,1165),(2155,1165),'F2 / POST')
+leader(ps(FW,1,1),(2130,1005),(2155,1005),'F3 / BASE')
+tit(1375,890,2,'BARE FRAMING','AXONOMETRIC  |  SHEATHING AND DECK OMITTED')
+# Front longitudinal
+x,y,k=322,472,18
+sf=50;top=(H-T)*k
+rect(x,y-sf,FW*k,1.5*k,1.65,wood)
+for i in range(6):rect(x+i*bay*k,y-sf+1.5*k,1.5*k,top-3.5*k+sf-1.5*k,1.45,wood)
+rect(x,y+top-3.5*k,FW*k,3.5*k,1.65,wood)
+rect(x-L*k,y+top,(FW+L+R)*k,.75*k,1.2,light)
+ln((x-40,y),(x+FW*k+45,y),.6,mid,[12,4]);ln((x-40,y-sf),(x+FW*k+45,y-sf),1.7)
+text(x+FW*k*.50,y+9,'LOCAL FINISHED FLOOR',13,mid,align='center')
+text(x+FW*k*.50,y-sf-22,'STRUCTURAL BEARING LEVEL: FIELD VERIFY',13,align='center')
+tit(230,327,3,'FRONT FRAMING ELEVATION','3" = 1\'-0" HORIZONTAL  |  STRUCTURAL BEARING DATUM SCHEMATIC')
+# transverse framing mate
+x,y,k=1510,472,18;sf=50;top=(H-T)*k
+for b in [FD-3.5,0]:
+ rect(x+b*k,y-sf,3.5*k,1.5*k,1.65,wood)
+ rect(x+b*k,y-sf+1.5*k,3.5*k,top-3.5*k+sf-1.5*k,1.6,wood)
+for b in [0,FD-1.5]:xcut(x+b*k,y+top-3.5*k,1.5*k,3.5*k)
+rect(x+1.5*k,y+top-3.5*k,(FD-3)*k,3.5*k,1.6,wood)
+# full bearing top pitched blocking under sloped deck: exaggerated here, engineering hold
+poly([(x-F*k,y+top),(x+(FD+F)*k,y+top),(x+(FD+F)*k,y+top+2),(x-F*k,y+top+2+S*k)],1,light)
+poly([(x-F*k,y+top+2+S*k),(x+(FD+F)*k,y+top+2),(x+(FD+F)*k,y+top+2+.75*k),(x-F*k,y+top+2+S*k+.75*k)],1.2,white)
+ln((x-48,y-sf),(x+FD*k+48,y-sf),1.6);ln((x-48,y),(x+FD*k+48,y),.65,mid,[8,4])
+leader((x+130,y+top+10),(1840,829),(1870,829),'SLOPED, CONTINUOUS DECK', ['FORM FALL IN STRUCTURAL SUPPORT.'])
+leader((x+FD*k-12,y+top-20),(1840,737),(1870,737),'RIM / TRANSVERSE MEMBER', ['BEARING AND CONNECTION BY ENGINEER.'])
+leader((x+FD*k-20,y+72),(1840,580),(1870,580),'POST DIRECTLY OVER BASE PLATE')
+leader((x+FD*k-10,y-sf+8),(1840,457),(1870,457),'BASE ON VERIFIED BLOCKING', ['ANCHOR DETAIL NOT ESTABLISHED.'])
+tit(1375,327,4,'TRANSVERSE FRAME AT POST','3" = 1\'-0" HORIZONTAL  |  BASE DATUM SCHEMATIC')
+lines(230,267,['*Trial frame fits inside the recessed plinth. Setout assumes a 1.834" side build-up per face, before membrane/bond coats.', 'F1, F2 and F3: nominal 2x4 candidates only. Brace with supported side/end sheathing; verify grade, fasteners and edge bearing.'],15,22)
+lines(1375,267,['Seat buildup: 2.084" + actual membrane/bond coats. At the front edge, structural support', 'top = 18" minus actual total buildup. Establish base from surveyed subfloor, not shower finish.'],15,22)
+foot('ENGINEER: TWO-PERSON EDGE & LATERAL LOADS, DEFLECTION, OVERTURNING, ANCHORS AND TRUSS LOAD PATH','RED DIMENSIONS: PROPOSED FRAMING ONLY  |  NOT A CUT LIST')
+c.showPage()
+# ENLARGED JUNCTIONS
+head('SHOWER BENCH  /  FINISH AND WATERPROOFING')
+# Transverse assembly -- local y = inches above finish, b = distance back -> front
+x,y,k=365,566,32
+def pt(b,h):return (x+b*k,y+h*k)
+def qp(arr):return [pt(*a) for a in arr]
+def cc(arr,w=1.0,col=ink,ds=None):
+ for a,b in zip(arr,arr[1:]):ln(pt(*a),pt(*b),w,col,ds)
+def material(arr,mode):
+ q=qp(arr);poly(q,1.2,white);fillpattern(q,mode,14 if mode=='stone' else 9);poly(q,1.2)
+def ht(b):return H+(D-b)/48
+# top layers, cut edges turn down at side face; core proposal diagram
+def cap(a,b,down,thick,mode=None):
+ q=[(a,ht(a)-down),(b,ht(b)-down),(b,ht(b)-down-thick),(a,ht(a)-down-thick)]
+ if mode:material(q,mode)
+ else:poly(qp(q),.85,white)
+cap(0,D,0,Z,'stone');cap(Z,D-Z,Z,B);cap(Z+B,D-Z-B,Z+B,C,'board');cap(V,D-V,Z+B+C,.75,'ply')
+# finish facade in schematic side cuts
+for side in [0,1]:
+ at=lambda dep:dep if side==0 else D-dep
+ for inn,out,mode in [(0,Z,'stone'),(Z,Z+B,None),(Z+B,Z+B+C,'board'),(Z+B+C,V,'ply')]:
+  # closed L section upper to lower face; return depth too close to tile thickness to detail edge cut
+  q=[(at(inn),ht(at(inn))-Z),(at(out),ht(at(out))-Z),(at(out),P+out),(at(F+out),P+out),(at(F+out),0),(at(F+inn),0),(at(F+inn),P+inn),(at(inn),P+inn)]
+  if mode:material(q,mode)
+  else:poly(qp(q),.65,white)
+ # concept membrane wraps backer contour, then pan
+ a=Z+B
+ cc([(at(a),ht(at(a))-a),(at(a),P+a),(at(F+a),P+a),(at(F+a),-.25),(at(-G if side==0 else -1.4),-.25)],2.5,ink,[9,3])
+cc([(Z+B,ht(Z+B)-Z-B),(D-Z-B,ht(D-Z-B)-Z-B)],2.5,ink,[9,3])
+# top frame sits in plinth core with nominal furring above step
+a=F+V;b=D-F-V;hh=H-T-.12
+for start in [a,b-3.5]:
+ xcut(*pt(start,-1.1),3.5*k,1.5*k)
+ rect(*pt(start,.4),3.5*k,(hh-3.5-.4)*k,1.3,wood)
+for start in [a,b-1.5]:xcut(*pt(start,hh-3.5),1.5*k,3.5*k)
+rect(*pt(a+1.5,hh-3.5),(b-a-3)*k,3.5*k,1.3,wood)
+for start in [V,b]:
+ rect(*pt(start,P+V),F*k,(hh-P-V)*k,1.15,wood)
+poly(qp([(V,hh),(D-V,hh),(D-V,ht(D-V)-T),(V,ht(V)-T)]),.8,light)
+# adjacent wall with thin vertical section, unlike R05 gap shown true
+rect(*pt(-G-.42,-.55),.42*k,24*k,1.4,light);cc([(-G,23.45),(-G,-.55)],1.3)
+cc([(-1.6,0),(F,0)],.7,mid);cc([(D-F,0),(D+2.9,0)],.7,mid)
+cc([(-1.6,-1.1),(D+2.9,-1.1)],1.0,mid)
+# Short callout groups to avoid R05 fan of nine leaders
+leader(pt(4.2,ht(4.2)-.3),(558,1260),(590,1260),'18 mm TERRAZZO FINISH')
+leader(pt(10,ht(10)-Z-B),(753,1222),(780,1222),'BONDED MEMBRANE')
+leader(pt(15.2,ht(15.2)-1.08),(920,1180),(949,1180),'1/2" BACKER')
+leader(pt(12.3,ht(12.3)-1.8),(945,1095),(970,1095),'3/4" DECK')
+leader(pt(D-.5,P+.4),(945,864),(965,864),'RECESS: SEE 3')
+leader(pt(D-F-Z-B,.4),(940,632),(966,632),'BASE: SEE 4')
+leader(pt(-G/2,17),(312,1288),(293,1288),'GAP')
+text(300,1356,'REAR',14,b=True);text(906,1356,'FRONT',14,b=True)
+arrow((504,1338),(825,1331));text(662,1353,'FALL TO FRONT',14,align='center')
+tit(230,435,1,'TRANSVERSE ASSEMBLY SECTION','5 1/3" = 1\'-0"  |  MATERIAL THICKNESSES PROVISIONAL; BEARING DATUM SCHEMATIC')
+lines(230,368,['Proposed stack, not an approved assembly: 18 mm terrazzo, 1/8" mortar allowance, membrane and 1/2" cement backer.', 'Provide structural plywood: 3/4" at deck, 1/2" at faces; board alone does not brace the frame.', 'Confirm actual membrane, bond coats, backing and compatible setting materials before cutting.'],15,23)
+# Three isolated typical details at right -- local short direct leaders; sheet status as hold
+def detail(x,y,num,title_,sub):tit(x,y,num,title_,sub)
+# 2 rear slot sections parallel. x=1390..1635, typical 28 pt/in but cut for clarity
+sx,sy=1440,1275
+rect(sx,sy-84,19,164,1.2,light);rect(sx+55,sy-84,25,125,1.25,light);rect(sx+55,sy+41,155,14,1.3,white)
+ln((sx+67,sy-84),(sx+67,sy+37),2.2,ink,[7,3]);ln((sx+67,sy+37),(sx+204,sy+33),2.2,ink,[7,3])
+ln((sx+19,sy-80),(sx+47,sy-80),1.2);dh(sx+19,sx+55,sy+60,sy+104,'0.820" REF.')
+leader((sx+39,sy+8),(sx+106,sy-52),(sx+141,sy-52),'REAR SLOT')
+lines(1740,1402,['REAR ACCESS / HOLD', 'Rear finish is independent of wall. The model', 'leaves no demonstrated working space for back-', 'face seams, testing or later cleaning. Resolve', 'sequence or revise the gap before release.', 'Do not close the gap or add a wall ledger.'],16,23)
+detail(1375,1130,2,'REAR WALL AT BENCH','SCHEMATIC ENLARGEMENT  |  NO APPROVED GAP CHANGE')
+# 3 recess corner detail
+sx,sy=1450,916
+q=[(sx,sy-66),(sx+38,sy-66),(sx+38,sy+16),(sx+75,sy+16),(sx+75,sy+98),(sx+36,sy+98),(sx+36,sy+56),(sx,sy+56)]
+poly(q,1.5,white);fillpattern(q);ln((sx-7,sy-66),(sx-7,sy+63),2.1,ink,[6,3]);ln((sx-7,sy+63),(sx+29,sy+63),2.1,ink,[6,3]);ln((sx+29,sy+63),(sx+29,sy+98),2.1,ink,[6,3])
+dh(sx+38,sx+75,sy+16,sy-23,'');leader((sx+56,sy-23),(sx+97,sy-4),(sx+125,sy-4),'0.707"')
+lines(1740,1025,['PLINTH RETURN / HOLD', 'Modeled front return is 0.707" (~18 mm),', 'essentially the thickness of one finish piece.', 'Do not assume a separate underside strip.', 'Obtain fabricator edge/profile and corner', 'mockup; coordinate continuous membrane.'],16,23)
+detail(1375,748,3,'RECESSED FRONT EDGE','SCHEMATIC ENLARGEMENT  |  JOINT / EDGE FABRICATION UNRESOLVED')
+# 4 base junction
+sx,sy=1450,582;rect(sx,sy-19,106,88,1.2,wood);rect(sx,sy-45,106,26,1.65,wood);rect(sx+106,sy-20,15,89,1.1,light);rect(sx+132,sy+1,18,68,1.3,white)
+ln((sx-17,sy-46),(sx+223,sy-46),1.7);ln((sx+150,sy),(sx+222,sy-3),1.1)
+ln((sx+123,sy+69),(sx+123,sy-13),2.2,ink,[6,3]);ln((sx+123,sy-13),(sx+220,sy-17),2.2,ink,[6,3])
+lines(1740,649,['PAN-TO-BENCH TRANSITION / HOLD', 'Establish structural blocking and anchorage', 'before pan work. Do not pierce the finished', 'membrane. Obtain the system-specific corner,', 'seam and test details, including steam use if', 'applicable. Do not conceal before inspection.'],16,23)
+detail(1375,435,4,'BASE AT SHOWER PAN','SCHEMATIC ENLARGEMENT  |  NO ANCHOR TYPE OR SPACING AUTHORIZED')
+notes(1375,353,'RELEASE CHECK',['Confirm installed finish weight, approved wet/steam assembly and terrazzo edge treatment.', 'S1-2: verify blocking and load transfer with truss shops. Demonstrate rear seal and drainage access.'],830)
+foot('HEAVY DASH = PROPOSED MEMBRANE PATH  |  DESIGN REFERENCES: PH ID3.0, S1-2 & S3-0 (GRAPHIC PRECEDENT ONLY)','REVIEW ONLY  |  NO MODEL CHANGE, FABRICATION OR INSTALLATION RELEASE')
+c.save()
+src=f.open(p/'R06_vector_views.pdf');temp=f.open(p/'SHB_exact_ID3_template_sanitized.pdf');o=f.open()
+for i,sp in enumerate(src):
+ page=o.new_page(width=2592,height=1728);page.show_pdf_page(page.rect,temp,0);page.show_pdf_page(page.rect,src,i)
+ for box2,st,size,rotation in [((2333,332,2431,409),'REVIEW DRAFT\nNOT FOR\nCONSTRUCTION',12,0),((2345,455,2420,1000),['BENCH / FINISHED SETOUT','BENCH / WOOD FRAMING','BENCH / ASSEMBLY DETAILS'][i],23,90),((2332,1362,2432,1519),'DRAFT DATE\n2026.11.19\n\nPROJECT 25-012\n651 W BELMONT\n\nREVISION R06',12,0),((2332,1545,2432,1617),'BD1.'+str(i),32,0)]:
+  a=page.insert_textbox(f.Rect(*box2),st,fontsize=size,align=1,rotate=rotation,fontname='helv');assert a>=0
+o.set_metadata({'title':'651 W Belmont | Penthouse shower bench | Review draft R06','subject':'Unissued architectural coordination drawings, 36 x 24 inches','author':'SHB Studio | Review study'})
+out=p/'Belmont_Shower_Bench_Construction_Review_R06.pdf'
+o.save(str(out),garbage=4,deflate=True)
+for i,pg in enumerate(o):pg.get_pixmap(matrix=f.Matrix(.59,.59)).save(p/f'R06_sheet_{i+1}.png')
+print(out, out.stat().st_size)
+

@@ -1,0 +1,148 @@
+{
+  "file": "Cullom_Phase1_Refined_R07.blend",
+  "sha256": "dfc8426ef4797f20f2b0015b7c659f4c14c1e2f5c4a5f859c65ca63e3b138049",
+  "source_R06_sha256": "c0d550f3cb318bbaa3eca245eb99ad28f0de3e24220f49d6b60a3b7abfc7f1da",
+  "scene": "01 | Phase1 Nov25 - R07 coordinated studies",
+  "legacy": "02 | Legacy Nov22 refined R03 - NOT current Phase1",
+  "changes": [
+    {
+      "type": "rear stair and opening",
+      "cut_area_sqft": 24.44200000000002,
+      "run_in": [
+        88,
+        39.996
+      ],
+      "risers": 9,
+      "riser_in": 7.111111111111111,
+      "top_landing_hold": "C64/D00: 36in nominal versus 40in; drawn partition to run 31.744in. No wall moved."
+    },
+    {
+      "type": "primary shower source glass and wall finish",
+      "actual_plan_in": [
+        62.868,
+        42.06
+      ],
+      "glass_in": 41.946,
+      "height_in": 81,
+      "hold": "72x42 annotation conflict, no fixture mounting or drain invented"
+    },
+    {
+      "type": "vanity coordination",
+      "powder_wall_y": 257.355,
+      "mirror_count": 4,
+      "mirror_study": [
+        {
+          "room": "Primary double vanity",
+          "index": 0,
+          "level": "P1_2F",
+          "side": "ymin",
+          "wall": 199.904,
+          "center": 236.386,
+          "size": [
+            24,
+            36
+          ],
+          "lower_aff": 43.2,
+          "status": "MR-01 24x36 schedule, frame to match fittings; provisional wall placement, height inherited from Nov22; vendor/product/attachment held"
+        },
+        {
+          "room": "Primary double vanity",
+          "index": 1,
+          "level": "P1_2F",
+          "side": "ymin",
+          "wall": 199.904,
+          "center": 270.992,
+          "size": [
+            24,
+            36
+          ],
+          "lower_aff": 43.2,
+          "status": "MR-01 24x36 schedule, frame to match fittings; provisional wall placement, height inherited from Nov22; vendor/product/attachment held"
+        },
+        {
+          "room": "Lower level Bath 3 double vanity",
+          "index": 1,
+          "level": "P1_LL",
+          "side": "ymax",
+          "wall": 293.5,
+          "center": 633.3955,
+          "size": [
+            24,
+            36
+          ],
+          "lower_aff": 43.2,
+          "status": "MR-01 24x36 schedule, frame to match fittings; provisional wall placement, height inherited from Nov22; vendor/product/attachment held"
+        },
+        {
+          "room": "Powder vanity - exact basin fit study",
+          "index": 0,
+          "level": "P1_1F",
+          "side": "ymin",
+          "wall": 257.355,
+          "center": 572.312,
+          "size": [
+            24,
+            36
+          ],
+          "lower_aff": 43.2,
+          "status": "MR-01 24x36; A102 actual inner partition y257.355; product/attachment and wall plumbing held"
+        }
+      ],
+      "holds": [
+        "Bath2 W206 conflicts with 24x36 wall mirror; no mirror over glass",
+        "Bath1 basin remains fit-held",
+        "LL second mirror not wall-supported; no unapproved mounting"
+      ]
+    },
+    {
+      "type": "millwork and finish alignment",
+      "basis": "MW-01/MW-02/MW-05 white oak; ST-01 Taj Mahal waterfall, 18in splash and 4in shelf; ST-02 quartz vanities; no new finish procurement"
+    }
+  ],
+  "cameras": {
+    "01_Exterior": "01 | Phase1 exterior corner",
+    "02_Roof": "02 | Roof enclosure and parapet",
+    "03_Kitchen": "03 | Kitchen / island",
+    "04_Stair": "04 | Helix from first floor hall",
+    "05_Living": "05 | Living and gallery",
+    "06_PrimaryBath": "06 | Primary bath and exact Kohler",
+    "07_HallBath": "07 | Bath2 double vanity",
+    "08_LL_Bath": "08 | Lower level spa vanity",
+    "09_LL_Rec": "09 | Lower level circulation",
+    "10_1F_Cutaway": "10 | First floor axonometric",
+    "11_2F_Cutaway": "11 | Second floor axonometric",
+    "12_LL_Cutaway": "12 | Lower level axonometric",
+    "13_PrimaryBedroom": "13 | Primary bedroom CAD coordination",
+    "14_Powder": "14 | Powder CAD coordination",
+    "15_PrimaryVanity": "15 | Primary vanity exact Kohler",
+    "16_PrimaryWC": "16 | Primary WC nominal proxy",
+    "17_Bedroom1": "17 | Bedroom 1",
+    "18_Bedroom2": "18 | Bedroom 2",
+    "19_Bedroom3": "19 | Bedroom 3",
+    "20_RearStair": "20 | Rear stair coordination",
+    "21_PrimaryShower": "21 | Primary shower plan geometry"
+  },
+  "remaining_holds": [
+    "Bath 1 vanity - basin fit hold: selected exact basin exceeds nominal depth; do not silently scale or change cabinetry",
+    "Primary shower: A103 notes 72x42 curbless; reduced CAD outline must be coordinated with actual pan/drain, glass, valve and body sprays. No guessed mounting.",
+    "A104 doghouse exterior access/bifold threshold and exact opening omitted pending coordinated detail.",
+    "1F rear passage remains open per A102 hold; no unapproved door.",
+    "A101 lower-level rear foundation extent exceeds above-grade body; exact CAD retained.",
+    "LL bedroom escape opening, rear stair landing, window width/sill conflicts, full-height window guards and roof drainage remain held.",
+    "Brizo exact CAD unavailable (manufacturer challenge). No mislabelled fixtures; all selected SKU and pricing data preserved in linked database.",
+    "No new structural design or code certification; R03 original architectural design and rich furnishings retained as legacy scene."
+  ],
+  "wc_bath2": {
+    "prior_anchor": [
+      573,
+      131
+    ],
+    "prior_overlap_sq_in": 20.28223288699968,
+    "minimum_shift": [
+      1.375,
+      571.625,
+      131.0
+    ],
+    "status": "Fit study only: no fixture installed, no partition change, actual flange/carrier/clearances held"
+  }
+}

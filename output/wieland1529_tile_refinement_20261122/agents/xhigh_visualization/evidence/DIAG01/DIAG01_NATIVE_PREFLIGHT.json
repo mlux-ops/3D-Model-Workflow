@@ -1,0 +1,12 @@
+{
+  "status": "NO_GO_INSPECTION_EXCEPTION",
+  "operation": "READ_ONLY_NO_SAVE_NO_RENDER",
+  "source_sha_expected": "76c80339ba316fbb772648e6f8aad220afed7f2fe2957564362a09f10caa4f3d",
+  "error": "North original object count unexpected",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization\\evidence\\DIAG01\\read_only_inspect_diag01.py\", line 204, in main\n    report[\"native\"] = body()\n                       ~~~~^^\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization\\evidence\\DIAG01\\read_only_inspect_diag01.py\", line 75, in body\n    assert len(bpy.data.objects) == 5059, \"North original object count unexpected\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: North original object count unexpected\n",
+  "duration_s": 0.05,
+  "scene_saved": false,
+  "new_camera_created": false,
+  "render_invoked": false,
+  "material_changed": false
+}

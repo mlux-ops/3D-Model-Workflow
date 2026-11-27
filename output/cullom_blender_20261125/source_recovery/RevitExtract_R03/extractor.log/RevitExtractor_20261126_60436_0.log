@@ -1,0 +1,32 @@
+﻿- 2026-11-26 10:45:24,357 build_commit:2026.6.7.22+b1bdf3a3 INFO Autodesk.RevitExtractor.Program (null) 1 aecModelData = False
+bubbleid = (empty)
+ClientType = 0
+CurrentEnv = Stg
+DocGUID = d72a7770-d6e8-406d-9372-b2f75c271ddb
+dwfx = True
+exportInstanceofAttribute = True
+fileSavedVersion = 2025
+indexJsonFile = E:\Claude\3D-Model-Workflow\output\cullom_blender_20261125\source_recovery\RevitExtract_R03\index.json
+isCloudModel = False
+JournalPath = E:\Claude\3D-Model-Workflow\output\cullom_blender_20261125\source_recovery\RevitExtract_R03\extractor.journal
+LogPath = E:\Claude\3D-Model-Workflow\output\cullom_blender_20261125\source_recovery\RevitExtract_R03\extractor.log
+OriginalRvtPath = E:\Claude\3D-Model-Workflow\output\cullom_blender_20261125\source_recovery\Revit_Recovery_20261122.rvt
+outdir = E:\Claude\3D-Model-Workflow\output\cullom_blender_20261125\source_recovery\RevitExtract_R03\output
+outdirRoot = E:\Claude\3D-Model-Workflow\output\cullom_blender_20261125\source_recovery\RevitExtract_R03
+pdf = True
+postPropDb = True
+ProcessNum = 1
+rasterImageType = High
+RCEPath = C:\Program Files\Autodesk\Revit 2025\ATFRevitRCEHost.exe
+RevitExtractorProcessId = 60436
+rvtLanguageWhenSaved = English_USA
+RvtPath = E:\Claude\3D-Model-Workflow\output\cullom_blender_20261125\source_recovery\Revit_Recovery_20261122.rvt
+svf = True
+svfGeometryPackSize = 524288
+taskid = (empty)
+TempRoot = E:\Temp\RevitExtractor
+- 2026-11-26 10:45:24,367 build_commit:2026.6.7.22+b1bdf3a3 INFO Autodesk.ExtractorUtility.IPCClient (null) 1 Successfully connected with server process through pipe 'Main_Process_to_Client_0_Pipe'.
+- 2026-11-26 10:45:24,369 build_commit:2026.6.7.22+b1bdf3a3 INFO Autodesk.ExtractorUtility.IPCClient (null) .NET TP Worker Listening for messages coming through pipe 'Main_Process_to_Client_0_Pipe'.
+- 2026-11-26 10:45:24,526 build_commit:2026.6.7.22+b1bdf3a3 FATAL Autodesk.RevitExtractor.Program (null) 1 {"StatusReportMsg":{"Code":"ERROR","ErrorCode":-1073742511,"Message":"The specified RCE installation path doesn't exist: C:\\Program Files\\Autodesk\\Revit 2025\\ATFRevitRCEHost.exe","StackTrace":null,"Progress":-1,"FilePath":null,"FileProps":{},"IsCollecToBDP":false,"BDPMessageType":"","ClientType":0}}
+Autodesk.ExtractorUtility.MissingRevitCoreEngineException: The specified RCE installation path doesn't exist: C:\Program Files\Autodesk\Revit 2025\ATFRevitRCEHost.exe
+- 2026-11-26 10:45:24,527 build_commit:2026.6.7.22+b1bdf3a3 INFO Autodesk.ExtractorUtility.IPCClient (null) 1 Async: Sending message through pipe 'Main_Process_to_Client_0_Pipe'. Message: {"StatusReportMsg":{"Code":"ERROR","ErrorCode":-1073742511,"Message":"The specified RCE installation path doesn't exist: C:\\Program Files\\Autodesk\\Revit 2025\\ATFRevitRCEHost.exe","StackTrace":null,"Progress":-1,"FilePath":null,"FileProps":{},"IsCollecToBDP":false,"BDPMessageType":"","ClientType":0}}

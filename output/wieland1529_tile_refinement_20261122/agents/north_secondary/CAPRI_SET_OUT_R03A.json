@@ -1,0 +1,122 @@
+{
+  "revision": "R03A",
+  "status": "conditional design setout, not fabrication or assembly approval",
+  "source_face_file": "evidence/R03A_SOURCE_FACES.json",
+  "source_face_sha256": "f7c124b8d3b9465b90eaece95f0b3ecdb9203c3fd089f222769cebbc10dbd742",
+  "source_model_sha256": "76c80339ba316fbb772648e6f8aad220afed7f2fe2957564362a09f10caa4f3d",
+  "source_plane_dimensions_mm": {
+    "back_width": 1498.6000061035156,
+    "side_width": 850.9006500244141,
+    "height": 2764.599323272705,
+    "bottom_world_z_m": 5.335999965667725,
+    "top_world_z_m": 8.10059928894043
+  },
+  "capri": {
+    "sku": "101487718",
+    "listed_body_mm": [
+      598.9319999999999,
+      1200.912
+    ],
+    "field_joint_mm": 3.175,
+    "provisional_perimeter_gap_mm": 3.175,
+    "perimeter_gap_approved": false,
+    "first_body_mm": 420.0,
+    "last_body_mm": 528.7533232727053,
+    "back_body_cut_width_mm": 744.5375030517578,
+    "side_body_cut_width_mm": 844.550650024414,
+    "courses": [
+      {
+        "course": 1,
+        "body_height_mm": 420.0,
+        "bottom_from_source_liner_mm": 3.175,
+        "top_from_source_liner_mm": 423.175,
+        "bottom_world_z_m": 5.339174965667724,
+        "top_world_z_m": 5.759174965667724
+      },
+      {
+        "course": 2,
+        "body_height_mm": 598.9319999999999,
+        "bottom_from_source_liner_mm": 426.35,
+        "top_from_source_liner_mm": 1025.282,
+        "bottom_world_z_m": 5.762349965667725,
+        "top_world_z_m": 6.361281965667724
+      },
+      {
+        "course": 3,
+        "body_height_mm": 598.9319999999999,
+        "bottom_from_source_liner_mm": 1028.4569999999999,
+        "top_from_source_liner_mm": 1627.3889999999997,
+        "bottom_world_z_m": 6.364456965667724,
+        "top_world_z_m": 6.963388965667725
+      },
+      {
+        "course": 4,
+        "body_height_mm": 598.9319999999999,
+        "bottom_from_source_liner_mm": 1630.5639999999996,
+        "top_from_source_liner_mm": 2229.4959999999996,
+        "bottom_world_z_m": 6.966563965667724,
+        "top_world_z_m": 7.565495965667724
+      },
+      {
+        "course": 5,
+        "body_height_mm": 528.7533232727053,
+        "bottom_from_source_liner_mm": 2232.671,
+        "top_from_source_liner_mm": 2761.424323272705,
+        "bottom_world_z_m": 7.5686709656677245,
+        "top_world_z_m": 8.097424288940429
+      }
+    ],
+    "joints": [
+      {
+        "joint": 1,
+        "center_from_source_liner_mm": 424.7625,
+        "center_world_z_m": 5.7607624656677245,
+        "width_mm": 3.175
+      },
+      {
+        "joint": 2,
+        "center_from_source_liner_mm": 1026.8695,
+        "center_world_z_m": 6.362869465667725,
+        "width_mm": 3.175
+      },
+      {
+        "joint": 3,
+        "center_from_source_liner_mm": 1628.9764999999998,
+        "center_world_z_m": 6.964976465667725,
+        "width_mm": 3.175
+      },
+      {
+        "joint": 4,
+        "center_from_source_liner_mm": 2231.0834999999997,
+        "center_world_z_m": 7.567083465667724,
+        "width_mm": 3.175
+      }
+    ],
+    "rectangular_field_piece_count": 20,
+    "piece_count_is_procurement_quantity": false
+  },
+  "checks": {
+    "height_closure_mm": 0.0,
+    "back_width_closure_mm": -2.2737367544323206e-13,
+    "side_width_closure_mm": 0.0,
+    "body_cuts_fit_listed_stock": true,
+    "valve_plate_to_nearest_lower_joint_edge_mm": 42.49303128051748,
+    "arm_envelope_to_nearest_upper_joint_edge_mm": 162.49561090087846,
+    "back_center_joint_to_drain_center_x_mm": 0.110626220703125
+  },
+  "interfaces": {
+    "n2_trim_above_actual_source_cap_mm": 74.7995376586914,
+    "n3_dry_plane_continuity_at_faucet_confirmed_in_source": true,
+    "n3_faucet_box_to_dry_plane_mm": 13.506889410644263,
+    "n3_existing_liner_offset_from_dry_plane_mm": 12.715340999999825,
+    "n3_faucet_box_gap_if_dry_face_aligned_to_wet_liner_mm": 0.7915484106444381,
+    "n3_tile_bottom_above_valve_pan_sample_mm": 27.40001678466797,
+    "n2_niche_sill_faces_planar_horizontal": true
+  },
+  "limits": [
+    "Perimeter gap is an explicit provisional calculation input, not a manufacturer assembly approval.",
+    "Fixtures remain fixed; mount bores, handle sweep, joints/waterproofing, dry substrate and real face variation are unresolved.",
+    "Existing tile polygons define current liner bounds; no pan or glass finish expansion is selected.",
+    "Source dimensions are model evidence, not field survey."
+  ]
+}

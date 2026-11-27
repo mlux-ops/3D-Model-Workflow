@@ -1,0 +1,28 @@
+{
+  "status": "HOLD_MISSING_SOURCE",
+  "route_candidate_created": false,
+  "segments": [
+    {
+      "edge": [220, 221],
+      "reported_gap_cm": 210.8,
+      "changed_original_indices": [],
+      "native_validation": "PENDING"
+    },
+    {
+      "edge": [366, 367],
+      "reported_gap_cm": 236.8,
+      "changed_original_indices": [],
+      "native_validation": "PENDING"
+    }
+  ],
+  "reason": "The mounted /3d-model-workflow checkout has no phase20/atlas_integration source directory, so actual R06/R07 endpoints and R05/R06 QA cannot be read. A route splice cannot be verified.",
+  "phase11_reference": {
+    "route": "review/phase11/paths/penthouse_route.json",
+    "native_probe": "review/phase11/paths/penthouse_probe.json",
+    "measured_stairs": "review/phase11/paths/stairs.json",
+    "probe_samples": 464,
+    "no_floor_samples": 0,
+    "blocking_actors": ["Doors_Door-Patio-Simonton-ProFinish_Contractor-3_Lite_13_-0__x_8_-0_"],
+    "evidence_note": "The measured Phase11 corridor is useful as a reference only; it does not identify the missing R07 point pairs or prove a current R08 route."
+  }
+}

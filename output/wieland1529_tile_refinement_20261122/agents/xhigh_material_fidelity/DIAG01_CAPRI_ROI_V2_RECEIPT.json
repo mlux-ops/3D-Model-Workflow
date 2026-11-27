@@ -1,0 +1,333 @@
+{
+  "scope": "correct prior Capri SOURCE-PHOTO ROI evidence; never a physical calibration or native map",
+  "createdUtc": "2026-11-23T01:27:28.313558+00:00",
+  "supersedesWithoutOverwriting": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_material_fidelity\\DIAGNOSTIC_COLOR_ROI_EVIDENCE.json",
+  "v1ReceiptSha256": "ff9a20080da7c812cba4e0c4e73e4adbb955e9f76b62c949183200f9f77cd5d2",
+  "v1Correction": {
+    "withdrawnClaim": "All 3 v1 rectangles are joint-free tile interiors.",
+    "v1Invalid": [
+      {
+        "roi": [
+          1060,
+          535,
+          1470,
+          675
+        ],
+        "reason": "vertical baked grout near right"
+      },
+      {
+        "roi": [
+          1510,
+          1140,
+          1910,
+          1280
+        ],
+        "reason": "horizontal baked grout near bottom"
+      }
+    ],
+    "v1Unflagged": [
+      580,
+      850,
+      960,
+      1000
+    ],
+    "caution": "Equal #EAE5E2 medians did not detect grout contamination; ROI cleanliness requires visible crop inspection."
+  },
+  "collage": {
+    "sourceUrl": "https://i8.amplience.net/i/flooranddecor/101487718_capri-oyster-matte-porcelain-tile_display?fmt=auto&qlt=85",
+    "path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\north_secondary\\evidence\\capri_oyster_product.jpg",
+    "sha256": "f49281a6bd0723d8b60003ae406877bcb3760faed33cc04fb97ec0b3be193e16",
+    "dimensionsPx": [
+      2500,
+      2500
+    ],
+    "selectedOriginalPixelRects": [
+      {
+        "name": "R1",
+        "rect": [
+          545,
+          238,
+          1015,
+          555
+        ],
+        "tile_extent_approximate": [
+          370,
+          141,
+          1412,
+          728
+        ],
+        "tile_zone": "row 2 central body",
+        "pixels": 148990,
+        "medianSrgb8": [
+          234,
+          230,
+          227
+        ],
+        "medianHex": "#EAE6E3",
+        "meanSrgb": [
+          233.35,
+          229.08,
+          225.93
+        ],
+        "stdSrgb": [
+          8.84,
+          8.9,
+          8.94
+        ],
+        "medianLabD65": [
+          91.52,
+          0.822,
+          1.934
+        ],
+        "visualTileBoundaryMarginsApproxPx": [
+          175,
+          97,
+          397,
+          173
+        ],
+        "visualSourceCategory": "original photo tile-interior swatch, no detected grout or outer background in selected crop"
+      },
+      {
+        "name": "R2",
+        "rect": [
+          1315,
+          845,
+          1835,
+          1105
+        ],
+        "tile_extent_approximate": [
+          1070,
+          728,
+          2110,
+          1249
+        ],
+        "tile_zone": "row 3 center body",
+        "pixels": 135200,
+        "medianSrgb8": [
+          233,
+          229,
+          225
+        ],
+        "medianHex": "#E9E5E1",
+        "meanSrgb": [
+          232.86,
+          228.28,
+          224.69
+        ],
+        "stdSrgb": [
+          7.02,
+          7.07,
+          7.18
+        ],
+        "medianLabD65": [
+          91.143,
+          0.649,
+          2.423
+        ],
+        "visualTileBoundaryMarginsApproxPx": [
+          245,
+          117,
+          275,
+          144
+        ],
+        "visualSourceCategory": "original photo tile-interior swatch, no detected grout or outer background in selected crop"
+      },
+      {
+        "name": "R3",
+        "rect": [
+          875,
+          1390,
+          1505,
+          1615
+        ],
+        "tile_extent_approximate": [
+          724,
+          1250,
+          1768,
+          1771
+        ],
+        "tile_zone": "row 4 center body",
+        "pixels": 141750,
+        "medianSrgb8": [
+          234,
+          229,
+          226
+        ],
+        "medianHex": "#EAE5E2",
+        "meanSrgb": [
+          233.29,
+          229.08,
+          225.78
+        ],
+        "stdSrgb": [
+          5.28,
+          5.31,
+          5.38
+        ],
+        "medianLabD65": [
+          91.244,
+          1.162,
+          2.057
+        ],
+        "visualTileBoundaryMarginsApproxPx": [
+          151,
+          140,
+          263,
+          156
+        ],
+        "visualSourceCategory": "original photo tile-interior swatch, no detected grout or outer background in selected crop"
+      }
+    ],
+    "deltaE76VsFirstCollageMedian": [
+      0.641,
+      0.455
+    ],
+    "countVisualGroutFreeCrops": 3,
+    "visualBoundingZonesApproximateNotProductMeasurements": true
+  },
+  "retailerPhotoCrosscheck": {
+    "purpose": "photographic color stability across three separate first-party isolated tile presentations",
+    "photoRecords": [
+      {
+        "name": "official-gallery-1",
+        "url": "https://i8.amplience.net/i/flooranddecor/101487718_capri-oyster-matte-porcelain-tile_1?fmt=jpg&qlt=85",
+        "sha256": "c6c73e16d4b856fb5f263580bafb8b562bd9dc45208061d8f463ea97b53d6000",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_material_fidelity\\factory_face_evidence\\fd_capri_1.jpg",
+        "imageDimensions": [
+          2500,
+          2500
+        ],
+        "classification": "separate Floor & Decor isolated-body retail PHOTO; clean inner swatch, but NOT factory texture face",
+        "rect": [
+          760,
+          1010,
+          1700,
+          1430
+        ],
+        "pixels": 394800,
+        "medianSrgb8": [
+          234,
+          232,
+          229
+        ],
+        "medianHex": "#EAE8E5",
+        "meanSrgb": [
+          233.1,
+          230.95,
+          227.36
+        ],
+        "stdSrgb": [
+          11.8,
+          11.93,
+          11.9
+        ],
+        "medianLabD65": [
+          92.071,
+          0.144,
+          1.692
+        ]
+      },
+      {
+        "name": "official-gallery-2",
+        "url": "https://i8.amplience.net/i/flooranddecor/101487718_2?fmt=jpg&qlt=85",
+        "sha256": "073d8154af3c37c7e5938028b868be946cafce01515eaab5fa0922e5460197fc",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_material_fidelity\\factory_face_evidence\\fd_capri_2.jpg",
+        "imageDimensions": [
+          2500,
+          2500
+        ],
+        "classification": "separate Floor & Decor isolated-body retail PHOTO; clean inner swatch, but NOT factory texture face",
+        "rect": [
+          760,
+          1010,
+          1700,
+          1430
+        ],
+        "pixels": 394800,
+        "medianSrgb8": [
+          234,
+          232,
+          228
+        ],
+        "medianHex": "#EAE8E4",
+        "meanSrgb": [
+          233.16,
+          230.64,
+          227.15
+        ],
+        "stdSrgb": [
+          11.67,
+          11.82,
+          11.78
+        ],
+        "medianLabD65": [
+          92.046,
+          -0.031,
+          2.178
+        ]
+      },
+      {
+        "name": "official-gallery-3",
+        "url": "https://i8.amplience.net/i/flooranddecor/101487718_3?fmt=jpg&qlt=85",
+        "sha256": "089b3182ef45515f832725df09c7311b2c2f1d50eb3e54bc6d214b8fde5c7379",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_material_fidelity\\factory_face_evidence\\fd_capri_3.jpg",
+        "imageDimensions": [
+          2500,
+          2500
+        ],
+        "classification": "separate Floor & Decor isolated-body retail PHOTO; clean inner swatch, but NOT factory texture face",
+        "rect": [
+          760,
+          1010,
+          1700,
+          1430
+        ],
+        "pixels": 394800,
+        "medianSrgb8": [
+          234,
+          232,
+          228
+        ],
+        "medianHex": "#EAE8E4",
+        "meanSrgb": [
+          233.21,
+          230.68,
+          227.19
+        ],
+        "stdSrgb": [
+          11.28,
+          11.4,
+          11.37
+        ],
+        "medianLabD65": [
+          92.046,
+          -0.031,
+          2.178
+        ]
+      }
+    ],
+    "deltaE76VsFirstGalleryMedian": [
+      0.517,
+      0.517
+    ],
+    "galleryAndCollageCompared": "No factory lot or exposure equivalence; comparison is diagnostic only"
+  },
+  "allSixDeltaE76VsFirstCollage": [
+    0.0,
+    0.641,
+    0.455,
+    0.907,
+    1.031,
+    1.031
+  ],
+  "consistencyThresholdDeltaE76": 5.0,
+  "consistencyScreen": "PROVISIONAL_PHOTO_COLOR_ONLY",
+  "manufacturerFaceCountVerified": 0,
+  "physicalColorCalibration": "NONE",
+  "advice": "Source-color proxy only if actual images visually grout-free and prime agrees; no release or photoreal PASS",
+  "artifacts": [
+    "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_material_fidelity\\DIAG01_CAPRI_ROI_V2_CONTACT.png",
+    "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_material_fidelity\\DIAG01_CAPRI_ROI_V2_CONTACT.jpg",
+    "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_material_fidelity\\DIAG01_CAPRI_GALLERY_V2_CONTACT.jpg"
+  ]
+}

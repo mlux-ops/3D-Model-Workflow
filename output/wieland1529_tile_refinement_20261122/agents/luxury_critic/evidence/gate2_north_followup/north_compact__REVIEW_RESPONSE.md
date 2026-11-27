@@ -1,0 +1,16 @@
+# North compact — response to independent baseline critique
+2026-11-22. SCHEMES.md r03. This addresses the already-published baseline critique; **it is not a candidate critique or a Gate 2 pass**.
+
+Read source: ../luxury_critic/BASELINE_CRITIQUE.md, sections North Bath 4 and North lower powder; review register requires written candidate review before native changes. Prime separately directed holding native work and worker finish.
+
+| Independent baseline finding | Response in the submitted options | Remaining proof |
+| --- | --- | --- |
+| Bath4 needs deliberate field/niche/floor relation; avoid unrelated black niche accent | A uses Bone across existing wet faces/recess; B uses Clay fitting wall/Bone returns, with no inserted Caviar accent. Bone floor retained for matched comparisons. | True recess face map and actual end/corner cuts; scheduled Caviar mapping/suitability remains unresolved. |
+| Bath4 needs real broad-module end cuts and corner turns | A: 1198 mm horizontal by 598 mm vertical; B: 598 mm horizontal by 1198 mm vertical on both colors, each with initial 2 mm joints. Shared course datum and elevation-based cuts requested. | Integrator must measure actual face dimensions; no construction setting-out dimensions invented from historical room boxes. |
+| Grey/pale balance must be judged with white fittings and pale cabinet | Warm Bone versus deeper Clay gives a meaningful A/B; keep baseline exposure, materials of retained fittings and actual cabinet. | Matched full-room images and physical samples. |
+| Do not invent basin/tub; show honest dry-zone view | Existing overview remains the reference, with mandatory caption "Bath4 basin and tub selection pending." Neither scheme depends on an unselected sculptural object. | Candidate overview by integrator after Gate 2; no new fixture placement. |
+| Lower powder must decide accurate retention versus replacement | Both A and B explicitly replace the current Indigo Edge tile field. A is pale fine Reed; B is dark large-panel Bottega. Neither claims that the current noisy render proves Indigo Edge is defective. | Exact masks and native before/after; source-correct baseline is separate. |
+| Lower powder must reveal vessel rim and quiet the grid | A supplies light background contrast; B reduces joint count and relies on the retained pale counter to separate the dark vessel. Both preserve mirror reflectivity and geometry. | Reject B if the rim/faucet disappear at baseline lighting; no exposure changes to manufacture success. |
+| State panel limits and preserve corrected holder | Both options occupy the existing mirror-flank tile masks only, from their existing lower boundary to existing upper termination; no side-wall wrap. Mirror/counter interfaces use compatible movement/sealing details. Actual corrected-holder image inspected; its white solid-wall position stays untouched. | Face dimensions and exact visible exposed edges; selected profile and joint system still require technical/sample review. |
+
+The author recommends A/A for first testing, subject to genuine Reed evidence and independent review. The critic may choose B or request another revision. No numeric score has been assigned by the producer.

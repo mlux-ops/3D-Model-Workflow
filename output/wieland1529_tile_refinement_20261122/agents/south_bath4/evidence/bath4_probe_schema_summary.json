@@ -1,0 +1,996 @@
+{
+  "probe_keys": {
+    "dateUtc": {
+      "type": "str"
+    },
+    "unit": {
+      "type": "str"
+    },
+    "status": {
+      "type": "str"
+    },
+    "sourceSha256": {
+      "type": "str"
+    },
+    "scriptSha256": {
+      "type": "str"
+    },
+    "rooms": {
+      "type": "list",
+      "count": 4,
+      "first_keys": [
+        "id",
+        "name",
+        "planningBounds",
+        "searchEnvelopeMetres",
+        "searchMarginMetres",
+        "surfaces",
+        "freshNamedStaticObjects",
+        "qualification"
+      ]
+    },
+    "wallSightlines": {
+      "type": "list",
+      "count": 7,
+      "first_keys": [
+        "view",
+        "cameraManifestSha256",
+        "projection",
+        "aspect",
+        "samples",
+        "qualification"
+      ]
+    },
+    "wallObjectsExamined": {
+      "type": "int"
+    },
+    "activeViewLayer": {
+      "type": "str"
+    },
+    "sceneSaved": {
+      "type": "bool"
+    },
+    "rendered": {
+      "type": "bool"
+    },
+    "sourceAndStagedBytesUnchanged": {
+      "type": "bool"
+    },
+    "geometryAndMaterialFingerprintsUnchanged": {
+      "type": "bool"
+    }
+  },
+  "baseline_keys": {
+    "dateUtc": {
+      "type": "str"
+    },
+    "summary": {
+      "type": "dict",
+      "count": 23,
+      "keys": [
+        "unit",
+        "status",
+        "runtime",
+        "build",
+        "objects",
+        "assemblies",
+        "fixtureObjects",
+        "tileMaterials",
+        "packedImages",
+        "images",
+        "cameras",
+        "lights",
+        "meshDatablocks",
+        "maximumMatrixResidual",
+        "sourceSha256",
+        "geometryUvCurveFingerprint",
+        "materialGraphFingerprint",
+        "originalAndStagedBytesUnchanged",
+        "sceneSaved",
+        "rendered"
+      ]
+    },
+    "file": {
+      "type": "str"
+    },
+    "objectStates": {
+      "type": "dict",
+      "count": 4158,
+      "keys": [
+        "Unreal P13 R2",
+        "Unreal South Kitchen | spot 36 native right face",
+        "South kitchen | front window daylight",
+        "South kitchen | exterior bounce",
+        "Kitchen review | soft afternoon sun",
+        "South Living | brochure review",
+        "South kitchen | directional window daylight",
+        "South living | broad balcony daylight",
+        "South living | warm balcony key",
+        "Deck | South kitchen window daylight",
+        "Deck | South living window daylight",
+        "South | Upholstery detail",
+        "South Powder | Wall-mounted rounded mirror study",
+        "South Bedroom 2 Bath | Restored party wall",
+        "South bath review | Opal tub",
+        "South bath review | Opal vanity",
+        "South bath review | Rear bath",
+        "South bath review | Bath 4 wet wall",
+        "South primary bedroom | Daylight through the window",
+        "South primary closet | Ceiling wash"
+      ]
+    },
+    "extendedObjects": {
+      "type": "dict",
+      "count": 4158,
+      "keys": [
+        "Unreal P13 R2",
+        "Unreal South Kitchen | spot 36 native right face",
+        "South kitchen | front window daylight",
+        "South kitchen | exterior bounce",
+        "Kitchen review | soft afternoon sun",
+        "South Living | brochure review",
+        "South kitchen | directional window daylight",
+        "South living | broad balcony daylight",
+        "South living | warm balcony key",
+        "Deck | South kitchen window daylight",
+        "Deck | South living window daylight",
+        "South | Upholstery detail",
+        "South Powder | Wall-mounted rounded mirror study",
+        "South Bedroom 2 Bath | Restored party wall",
+        "South bath review | Opal tub",
+        "South bath review | Opal vanity",
+        "South bath review | Rear bath",
+        "South bath review | Bath 4 wet wall",
+        "South primary bedroom | Daylight through the window",
+        "South primary closet | Ceiling wash"
+      ]
+    },
+    "geometry": {
+      "type": "dict",
+      "count": 2918,
+      "keys": [
+        "1529 | North fin return 1",
+        "1529 | South fin return 1",
+        "650110LF-BNX | 2-inch escutcheon",
+        "650110LF-BNX | Flat integrated selector arm",
+        "650110LF-BNX | Outer selector pivot",
+        "650110LF-BNX | Round vertical lever",
+        "650110LF-BNX | Single-hole ribbon arc and recessed outlet",
+        "650110LF-BNX | Spout collar",
+        "Boxed seat cushion",
+        "Boxed seat cushion.001",
+        "Boxed seat cushion.002",
+        "Boxed seat cushion.003",
+        "Boxed seat cushion.004",
+        "Boxed seat cushion.005",
+        "Brizo Roccesco | South primary | 1 | 2-inch spout escutcheon",
+        "Brizo Roccesco | South primary | 1 | High Y | Flattened lever upright",
+        "Brizo Roccesco | South primary | 1 | High Y | Pivot shadow",
+        "Brizo Roccesco | South primary | 1 | High Y | Straight round-ended lever",
+        "Brizo Roccesco | South primary | 1 | High Y | Valve escutcheon",
+        "Brizo Roccesco | South primary | 1 | Low Y | Flattened lever upright"
+      ]
+    },
+    "materials": {
+      "type": "dict",
+      "count": 765,
+      "keys": [
+        "00_Plaster_flush_transition_4in.001",
+        "01_Dark_deep_conical_baffle.001",
+        "1529 Wieland | matte black powder-coated steel",
+        "1529 Wieland | warm white wall fallback",
+        "1529 | Black powder-coated exterior stair steel",
+        "1529 | Matte black powder-coated aluminum",
+        "Air_-_Clear",
+        "Aluminium___619_gypsum.001",
+        "Aluminum.001",
+        "Aluminum_-_Acristalia",
+        "Bathroom textiles | Soft white cotton terry",
+        "Birch.001",
+        "Black_-_Glossy.001",
+        "Black_Anodized_Aluminum.001",
+        "Black_Power_Cord.001",
+        "Blanco_443306_R2025_Finish",
+        "BM_White_Dove_-_Eggshell.002",
+        "BM_White_Dove_-_Eggshell.003",
+        "BM_White_Dove_-_Semi_Gloss.001",
+        "BNQ26_Recessed_Dark_Plinth"
+      ]
+    },
+    "nodeGroups": {
+      "type": "dict",
+      "count": 0,
+      "keys": []
+    },
+    "images": {
+      "type": "list",
+      "count": 269,
+      "first_keys": [
+        "name",
+        "source",
+        "filepath",
+        "sizePixels",
+        "depth",
+        "channels",
+        "colorSpace",
+        "alphaMode",
+        "users",
+        "packed",
+        "hasData",
+        "usedFileMustBePacked"
+      ]
+    },
+    "tileMaterials": {
+      "type": "list",
+      "count": 17,
+      "first_keys": [
+        "name",
+        "properties",
+        "settings",
+        "graph",
+        "extendedNodeSettings",
+        "objectUsers"
+      ]
+    },
+    "materialUsers": {
+      "type": "dict",
+      "count": 765,
+      "keys": [
+        "00_Plaster_flush_transition_4in.001",
+        "01_Dark_deep_conical_baffle.001",
+        "1529 Wieland | matte black powder-coated steel",
+        "1529 Wieland | warm white wall fallback",
+        "1529 | Black powder-coated exterior stair steel",
+        "1529 | Matte black powder-coated aluminum",
+        "Air_-_Clear",
+        "Aluminium___619_gypsum.001",
+        "Aluminum.001",
+        "Aluminum_-_Acristalia",
+        "Bathroom textiles | Soft white cotton terry",
+        "Birch.001",
+        "Black_-_Glossy.001",
+        "Black_Anodized_Aluminum.001",
+        "Black_Power_Cord.001",
+        "Blanco_443306_R2025_Finish",
+        "BM_White_Dove_-_Eggshell.002",
+        "BM_White_Dove_-_Eggshell.003",
+        "BM_White_Dove_-_Semi_Gloss.001",
+        "BNQ26_Recessed_Dark_Plinth"
+      ]
+    },
+    "cameras": {
+      "type": "dict",
+      "count": 44,
+      "keys": [
+        "Unreal P13 R2",
+        "Unreal South Kitchen | spot 36 native right face",
+        "South Living | brochure review",
+        "South | Upholstery detail",
+        "Primary Bedroom \u2013 Window Side \u00b7 Spot 22",
+        "Primary Walk-In Closet \u00b7 Spot 23",
+        "Primary Bath \u00b7 Spot 24",
+        "Bedroom 2 \u2013 Front Corner \u00b7 Spot 25",
+        "Bedroom 3 \u2013 Rear Corner \u00b7 Spot 26",
+        "Bedroom 4 \u2013 Window Side \u00b7 Spot 27",
+        "Bedroom 4 Bath \u00b7 Spot 28",
+        "Bedroom 3 Ensuite \u00b7 Spot 29",
+        "Bedroom Hall Bath \u00b7 Spot 30",
+        "Living Room \u2013 Foyer Side \u00b7 Spot 31",
+        "Dining Area \u2013 Stair Side \u00b7 Spot 32",
+        "Living Room \u2013 Balcony Side \u00b7 Spot 33",
+        "Rear Balcony \u00b7 Spot 34",
+        "Breakfast Nook \u00b7 Spot 35",
+        "Kitchen \u2013 Work Aisle \u00b7 Spot 36",
+        "Fourth Floor Powder Room \u00b7 Spot 37"
+      ]
+    },
+    "lights": {
+      "type": "dict",
+      "count": 98,
+      "keys": [
+        "South kitchen | front window daylight",
+        "South kitchen | exterior bounce",
+        "Kitchen review | soft afternoon sun",
+        "South kitchen | directional window daylight",
+        "South living | broad balcony daylight",
+        "South living | warm balcony key",
+        "Deck | South kitchen window daylight",
+        "Deck | South living window daylight",
+        "South bath review | Opal tub",
+        "South bath review | Opal vanity",
+        "South bath review | Rear bath",
+        "South bath review | Bath 4 wet wall",
+        "South primary bedroom | Daylight through the window",
+        "South primary closet | Ceiling wash",
+        "LightNode_W1529 Recessed | S312 | 1 | Downlight",
+        "LightNode_W1529 Decorative | SouthPenthouse_Trinity_2 | Light 1",
+        "LightNode_Lighting_Fixtures_Recessed_Can_Light_18377_2_Recessed_Can_Light_18377_104",
+        "LightNode_W1529 Recessed | South Bedroom Hall | 7 | Downlight",
+        "LightNode_W1529 Recessed | Bedroom 828 | 2 | Downlight",
+        "LightNode_W1529 Recessed | South Bedroom Hall | 1 | Downlight"
+      ]
+    },
+    "scene": {
+      "type": "dict",
+      "count": 12,
+      "keys": [
+        "name",
+        "frame",
+        "camera",
+        "units",
+        "render",
+        "cycles",
+        "view",
+        "display",
+        "imageSettings",
+        "world",
+        "libraries",
+        "scenes"
+      ]
+    },
+    "collections": {
+      "type": "dict",
+      "count": 46,
+      "keys": [
+        "1529 | Center pergola returns",
+        "1529 | North rooftop access enclosure",
+        "1529 | Restored exterior shell",
+        "1529 | Roof perimeter and exterior stair",
+        "1529 | Rooftop pergolas",
+        "25-006 Wieland | Current IFC walls and front metalwork",
+        "Asset | Tree_English_Oak_Forest_01_B",
+        "Asset | Tree_English_Oak_Forest_01_C",
+        "Asset | Tree_Ginkgo_01_A",
+        "Asset | Tree_Ginkgo_01_B",
+        "Asset | Tree_Ginkgo_01_C",
+        "Asset | Tree_Norway_Maple_Forest_01_A",
+        "Asset | Tree_Norway_Maple_Forest_01_B",
+        "Asset | Tree_Norway_Maple_Forest_01_C",
+        "Asset | Tree_Silver_Birch_01_B",
+        "Bathroom selections | South primary",
+        "Interior perspective review cameras",
+        "North Wells Street | 2025 county orthophoto",
+        "North Wells Street | crossing transition",
+        "North Wells Street | modeled context"
+      ]
+    }
+  },
+  "room_keys": {
+    "id": {
+      "type": "str"
+    },
+    "name": {
+      "type": "str"
+    },
+    "planningBounds": {
+      "type": "list",
+      "count": 6,
+      "first_keys": null
+    },
+    "searchEnvelopeMetres": {
+      "type": "list",
+      "count": 3,
+      "first_keys": null
+    },
+    "searchMarginMetres": {
+      "type": "float"
+    },
+    "surfaces": {
+      "type": "list",
+      "count": 16,
+      "first_keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    "freshNamedStaticObjects": {
+      "type": "list",
+      "count": 5,
+      "first_keys": [
+        "name",
+        "kind",
+        "present",
+        "eligibleInActiveViewLayer",
+        "worldBounds",
+        "materials"
+      ]
+    },
+    "qualification": {
+      "type": "str"
+    }
+  },
+  "surfaces": [
+    {
+      "object": "IFC | IfcWall | 10534418",
+      "bounds": [
+        [
+          -14.147904396057129,
+          -0.9399046897888184
+        ],
+        [
+          24.77115821838379,
+          25.056909561157227
+        ],
+        [
+          2.0320000648498535,
+          15.036800384521484
+        ]
+      ],
+      "polygons": 22,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "IFC | IfcWall | 10870528",
+      "bounds": [
+        [
+          -1.2256546020507812,
+          -0.9399046897888184
+        ],
+        [
+          14.357158660888672,
+          24.86323356628418
+        ],
+        [
+          0.10159999877214432,
+          15.227299690246582
+        ]
+      ],
+      "polygons": 5,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "IFC | IfcWallStandardCase | 16428619",
+      "bounds": [
+        [
+          -2.965554714202881,
+          -2.844904661178589
+        ],
+        [
+          21.011959075927734,
+          24.796558380126953
+        ],
+        [
+          8.53439998626709,
+          11.58240032196045
+        ]
+      ],
+      "polygons": 26,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "IFC | IfcWallStandardCase | 16428805",
+      "bounds": [
+        [
+          -2.844904661178589,
+          -1.2002546787261963
+        ],
+        [
+          22.535959243774414,
+          22.65660858154297
+        ],
+        [
+          8.53439998626709,
+          11.58240032196045
+        ]
+      ],
+      "polygons": 10,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "IFC | IfcWallStandardCase | 16428814",
+      "bounds": [
+        [
+          -1.3209046125411987,
+          -1.2002546787261963
+        ],
+        [
+          22.65660858154297,
+          24.796558380126953
+        ],
+        [
+          8.53439998626709,
+          11.265935897827148
+        ]
+      ],
+      "polygons": 12,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "IFC | IfcWallStandardCase | 16437623",
+      "bounds": [
+        [
+          -2.844904661178589,
+          -1.2256546020507812
+        ],
+        [
+          22.421659469604492,
+          22.542308807373047
+        ],
+        [
+          5.283199787139893,
+          8.53439998626709
+        ]
+      ],
+      "polygons": 9,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "IFC | IfcWallStandardCase | 16437693",
+      "bounds": [
+        [
+          -2.965554714202881,
+          -2.844904661178589
+        ],
+        [
+          22.450233459472656,
+          24.796558380126953
+        ],
+        [
+          5.283199787139893,
+          8.53439998626709
+        ]
+      ],
+      "polygons": 12,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "IFC | IfcWallStandardCase | 16437989",
+      "bounds": [
+        [
+          -1.3209046125411987,
+          -1.2002546787261963
+        ],
+        [
+          22.51055908203125,
+          24.796558380126953
+        ],
+        [
+          5.283199787139893,
+          8.53439998626709
+        ]
+      ],
+      "polygons": 10,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "South Bath 4 | 88798-BNX | Rectangular wall foot 1",
+      "bounds": [
+        [
+          -1.3316082954406738,
+          -1.3206086158752441
+        ],
+        [
+          22.84270477294922,
+          22.877704620361328
+        ],
+        [
+          9.732198715209961,
+          9.777198791503906
+        ]
+      ],
+      "polygons": 6,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "South Bath 4 | 88798-BNX | Rectangular wall foot 2",
+      "bounds": [
+        [
+          -1.3316082954406738,
+          -1.3206086158752441
+        ],
+        [
+          22.84270477294922,
+          22.877704620361328
+        ],
+        [
+          10.33624267578125,
+          10.381242752075195
+        ]
+      ],
+      "polygons": 6,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "South Bath 4 | RP71648BNX | Round wall flange",
+      "bounds": [
+        [
+          -1.3276084661483765,
+          -1.3206084966659546
+        ],
+        [
+          22.930801391601562,
+          22.992801666259766
+        ],
+        [
+          10.591999053955078,
+          10.653999328613281
+        ]
+      ],
+      "polygons": 146,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "South Bath 4 | 6924110-BNX | Wall mount 1",
+      "bounds": [
+        [
+          -1.3282071352005005,
+          -1.3212071657180786
+        ],
+        [
+          24.299001693725586,
+          24.35099983215332
+        ],
+        [
+          10.02400016784668,
+          10.076000213623047
+        ]
+      ],
+      "polygons": 146,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "South Bath 4 | 6924110-BNX | Wall mount 2",
+      "bounds": [
+        [
+          -1.32820725440979,
+          -1.3212072849273682
+        ],
+        [
+          23.689001083374023,
+          23.740999221801758
+        ],
+        [
+          10.02400016784668,
+          10.076000213623047
+        ]
+      ],
+      "polygons": 146,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "South Bath 4 | 6947110-BNX | Wall mount 1",
+      "bounds": [
+        [
+          -1.3279045820236206,
+          -1.3209046125411987
+        ],
+        [
+          24.385601043701172,
+          24.437599182128906
+        ],
+        [
+          9.744000434875488,
+          9.796000480651855
+        ]
+      ],
+      "polygons": 146,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "South Bath 4 | 6947110-BNX | Wall mount 2",
+      "bounds": [
+        [
+          -1.3279045820236206,
+          -1.3209046125411987
+        ],
+        [
+          24.18239974975586,
+          24.234397888183594
+        ],
+        [
+          9.744000434875488,
+          9.796000480651855
+        ]
+      ],
+      "polygons": 146,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    },
+    {
+      "object": "South Bath 4 | 6950110-BNX | Wall mount 1",
+      "bounds": [
+        [
+          -1.3279045820236206,
+          -1.3209046125411987
+        ],
+        [
+          23.520000457763672,
+          23.571998596191406
+        ],
+        [
+          9.144000053405762,
+          9.196000099182129
+        ]
+      ],
+      "polygons": 146,
+      "keys": [
+        "object",
+        "data",
+        "worldBounds",
+        "modifiers",
+        "polygons"
+      ]
+    }
+  ],
+  "matched_object_count": 52,
+  "matched_object_samples": [
+    {
+      "name": "650110LF-BNX | 2-inch escutcheon",
+      "keys": [
+        "type",
+        "data",
+        "matrix",
+        "parent",
+        "hideRender",
+        "hideViewport",
+        "hidden",
+        "materials",
+        "properties"
+      ],
+      "parent": null,
+      "properties": {
+        "Selection SKU": "650110LF-BNX",
+        "Selection room": "South Penthouse Bath 4",
+        "Finish": "Brilliance Black Onyx",
+        "Source": "Brizo BSP-L-650110LF Rev. B and 650110LF-BNX product photo"
+      },
+      "worldBounds": null,
+      "bounds": null
+    },
+    {
+      "name": "650110LF-BNX | Spout collar",
+      "keys": [
+        "type",
+        "data",
+        "matrix",
+        "parent",
+        "hideRender",
+        "hideViewport",
+        "hidden",
+        "materials",
+        "properties"
+      ],
+      "parent": null,
+      "properties": {
+        "Selection SKU": "650110LF-BNX",
+        "Selection room": "South Penthouse Bath 4",
+        "Finish": "Brilliance Black Onyx",
+        "Source": "Brizo BSP-L-650110LF Rev. B and 650110LF-BNX product photo"
+      },
+      "worldBounds": null,
+      "bounds": null
+    },
+    {
+      "name": "650110LF-BNX | Single-hole ribbon arc and recessed outlet",
+      "keys": [
+        "type",
+        "data",
+        "matrix",
+        "parent",
+        "hideRender",
+        "hideViewport",
+        "hidden",
+        "materials",
+        "properties"
+      ],
+      "parent": null,
+      "properties": {
+        "Selection SKU": "650110LF-BNX",
+        "Selection room": "South Penthouse Bath 4",
+        "Finish": "Brilliance Black Onyx",
+        "Source": "Brizo BSP-L-650110LF Rev. B and 650110LF-BNX product photo"
+      },
+      "worldBounds": null,
+      "bounds": null
+    },
+    {
+      "name": "650110LF-BNX | Flat integrated selector arm",
+      "keys": [
+        "type",
+        "data",
+        "matrix",
+        "parent",
+        "hideRender",
+        "hideViewport",
+        "hidden",
+        "materials",
+        "properties"
+      ],
+      "parent": null,
+      "properties": {
+        "Selection SKU": "650110LF-BNX",
+        "Selection room": "South Penthouse Bath 4",
+        "Finish": "Brilliance Black Onyx",
+        "Source": "Brizo BSP-L-650110LF Rev. B and 650110LF-BNX product photo"
+      },
+      "worldBounds": null,
+      "bounds": null
+    },
+    {
+      "name": "650110LF-BNX | Outer selector pivot",
+      "keys": [
+        "type",
+        "data",
+        "matrix",
+        "parent",
+        "hideRender",
+        "hideViewport",
+        "hidden",
+        "materials",
+        "properties"
+      ],
+      "parent": null,
+      "properties": {
+        "Selection SKU": "650110LF-BNX",
+        "Selection room": "South Penthouse Bath 4",
+        "Finish": "Brilliance Black Onyx",
+        "Source": "Brizo BSP-L-650110LF Rev. B and 650110LF-BNX product photo"
+      },
+      "worldBounds": null,
+      "bounds": null
+    },
+    {
+      "name": "650110LF-BNX | Round vertical lever",
+      "keys": [
+        "type",
+        "data",
+        "matrix",
+        "parent",
+        "hideRender",
+        "hideViewport",
+        "hidden",
+        "materials",
+        "properties"
+      ],
+      "parent": null,
+      "properties": {
+        "Selection SKU": "650110LF-BNX",
+        "Selection room": "South Penthouse Bath 4",
+        "Finish": "Brilliance Black Onyx",
+        "Source": "Brizo BSP-L-650110LF Rev. B and 650110LF-BNX product photo"
+      },
+      "worldBounds": null,
+      "bounds": null
+    },
+    {
+      "name": "South Primary Bathroom | 88798-BNX | Rectangular wall foot 1",
+      "keys": [
+        "type",
+        "data",
+        "matrix",
+        "parent",
+        "hideRender",
+        "hideViewport",
+        "hidden",
+        "materials",
+        "properties"
+      ],
+      "parent": null,
+      "properties": {
+        "Selection SKU": "88798-BNX",
+        "Fixture": "Levoir slide bar, handshower and hose",
+        "Room": "Primary Bathroom",
+        "Mount host": "IFC | IfcWallStandardCase | 16428717",
+        "Mount finish": "Brizo | Brilliance Black Onyx BNX"
+      },
+      "worldBounds": null,
+      "bounds": null
+    },
+    {
+      "name": "South Primary Bathroom | 88798-BNX | Stand-off 1",
+      "keys": [
+        "type",
+        "data",
+        "matrix",
+        "parent",
+        "hideRender",
+        "hideViewport",
+        "hidden",
+        "materials",
+        "properties"
+      ],
+      "parent": null,
+      "properties": {
+        "Selection SKU": "88798-BNX",
+        "Fixture": "Levoir slide bar, handshower and hose",
+        "Room": "Primary Bathroom",
+        "Mount host": "IFC | IfcWallStandardCase | 16428717",
+        "Mount finish": "Brizo | Brilliance Black Onyx BNX"
+      },
+      "worldBounds": null,
+      "bounds": null
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "release": "BL-R33",
+  "baseline": "BL-R32 immutable",
+  "render_scenes": [
+    {
+      "scene": "R33 | Bath 2 interior",
+      "source_scene": "R31 | Bath 2 interior",
+      "file": "bath_2_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Bedroom 1 interior",
+      "source_scene": "R31 | Bedroom 1 interior",
+      "file": "bedroom_1_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Bedroom 2 interior",
+      "source_scene": "R31 | Bedroom 2 interior",
+      "file": "bedroom_2_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Bedroom 3 interior",
+      "source_scene": "R31 | Bedroom 3 interior",
+      "file": "bedroom_3_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Cullom street clear exterior",
+      "source_scene": "R31 | Cullom street clear exterior",
+      "file": "cullom_street_clear_exterior.png",
+      "resolution": [
+        2200,
+        1400
+      ]
+    },
+    {
+      "scene": "R33 | Dining interior",
+      "source_scene": "R31 | Dining interior",
+      "file": "dining_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Kitchen interior",
+      "source_scene": "R31 | Kitchen interior",
+      "file": "kitchen_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Living and gallery interior",
+      "source_scene": "R31 | Living and gallery interior",
+      "file": "living_and_gallery_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Lower level spa vanity interior",
+      "source_scene": "R31 | Lower level spa vanity interior",
+      "file": "lower_level_spa_vanity_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Oakley frontage clear exterior",
+      "source_scene": "R31 | Oakley frontage clear exterior",
+      "file": "oakley_frontage_clear_exterior.png",
+      "resolution": [
+        2200,
+        1400
+      ]
+    },
+    {
+      "scene": "R33 | Powder room interior",
+      "source_scene": "R31 | Powder room interior",
+      "file": "powder_room_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Primary bathroom interior",
+      "source_scene": "R31 | Primary bathroom interior",
+      "file": "primary_bathroom_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Primary bedroom interior",
+      "source_scene": "R31 | Primary bedroom interior",
+      "file": "primary_bedroom_interior.png",
+      "resolution": [
+        1800,
+        1200
+      ]
+    },
+    {
+      "scene": "R33 | Rear alley relationship - existing camera",
+      "source_scene": "R28 | Rear alley relationship - existing camera",
+      "file": "rear_alley_relationship_existing_camera.png",
+      "resolution": [
+        2200,
+        1400
+      ]
+    },
+    {
+      "scene": "R33 | Rooftop terrace relationship - existing camera",
+      "source_scene": "R28 | Rooftop terrace relationship - existing camera",
+      "file": "rooftop_terrace_relationship_existing_camera.png",
+      "resolution": [
+        2200,
+        1400
+      ]
+    },
+    {
+      "scene": "R33 | Source reconciliation - roof and stair review",
+      "source_scene": "01 | Phase1 Nov25 - R18 extended adjacent context",
+      "file": "source_reconciliation_roof_stair_review.png",
+      "resolution": [
+        2200,
+        1400
+      ],
+      "status": "review-only diagnostic overlay"
+    }
+  ],
+  "geometry_changes": [
+    {
+      "element": "2F-to-roof helical stair",
+      "change": "Added terminal 18th tread and riser in both preserved source collection instances",
+      "rise_in": 7.625,
+      "run_in": -11.208740157480316,
+      "source": "Nov25 Phase1 DXF/PDF A-103/A-104 notes: 18R @ 7 5/8 in",
+      "status": "implemented in BL-R33; stair guard/handrail/headroom remain coordination holds"
+    }
+  ],
+  "review_only_targets": [
+    "roof enclosure 16ft1.5in x12ft4.25in - approximate center only; exact placement unverified"
+  ],
+  "sketchup_native_inspection": "Pending SketchUp 2025 license activation; exact Nov25 saved SKP recovered and hash-verified. Stair change independently supported by later Nov25 DXF/PDF.",
+  "render_settings": {
+    "engine": "BLENDER_EEVEE",
+    "raytracing": true,
+    "fast_gi": true,
+    "samples": 96,
+    "shadow_pool": "2048",
+    "shadow_rays": 4,
+    "shadow_steps": 12,
+    "color_management": "AgX Medium High Contrast"
+  },
+  "nov25_source_identity": {
+    "drive_file_id": "18T1fVA_Gm8QBz-nsmTxuec_xBhip1nqm",
+    "sha256": "BD3D8F22A37B9AA77AAA75B66EEE76BE2891B7A5E6D067798DFF2CF2B77BB91D",
+    "note": "Nov25 saved SKP is byte-identical to earlier V2 revE binary."
+  }
+}

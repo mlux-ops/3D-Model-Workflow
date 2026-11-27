@@ -1,0 +1,15 @@
+# R17 address-specific source register
+## Primary site reference
+G0.4 Block Survey Exhibit, sheet G0.4, 2026-11-17, recovered original PDF from project Drive ID 1XJqIzJo5EAsRdYCf9RdK8PgwwJnxtaNv (file title G0.4 Block Survey Exhibit; Drive actual ID 1X3JIzJo5EAsRdYCf9RdK8PgwwJnxtaNv). SHA-256 c4b8204079b20aea014f7350dc8aae4a4b219cd0213157745132aae99cd03eec. GIS-derived, approximate, to field verify. Specifically: 2304 lot 25x124, house depth 59'-5", rear yard 51'-8"; 2306 25x124, depth 47'-1", rear 66'-1"; 2308 25x124, depth 79'-0", rear 34'-6"; 2310 25x124, depth 62'-8", rear 50'-1". Rear yards measured from rear lot line to rear-most principal building, accessory garage excluded. Survey reports median open yard between house and garage is 9'-4" on typical lots; no exact fence or patio geometry.
+## Address-matched exterior images retrieved
+- 2304 W Cullom: Realtor listing photo URLs in address_photo_retrieval.json, image 01 exterior light-sided gable/porch house, image 02 interior only. Exterior is a listing image; low resolution 318x480. Interpret roof/porch profile only, not surveyed dimensions.
+- 2306 W Cullom: Redfin listing photo 07645138_3.jpg shows dark brick front-facing gable, white porch columns/railings, attic vent and front steps. Other six listing images are interiors and do not establish rear exterior. Use as existing-condition visual reference for the photographed facade only.
+- 2308 W Cullom: Redfin listing photo 08931639_3.jpg shows red/orange brick, flat roof/parapet, grouped window bays, light stone/painted lintels/sills and offset entry. Other listing photos primarily interior.
+- 4310 N Oakley StreetView retrieval failed 403; no new verified facade photo. R15 frame construction interpretation remains.
+The photos are address-matched listing images; listing status/date and current condition are not guaranteed. Design façade studies are not existing-condition photographs.
+## Implemented in R17
+2306 material changed from generic lap siding to photo-supported dark brown brick; 2308 changed from schematic dark brick to red/orange brick. 2304 retained lap siding and was shifted toward the pale siding visible in listing photo. Added porch columns, rails, stairs and beams at 2304 and 2306, and shallow brick/stone window bands and surrounds at 2308. Dimensions are visual interpretations from perspective and mapped envelope, not measured. Existing footprint, wall heights, roofs, window geometry and all previous architecture retained.
+## Public realm
+R16 municipal sidewalk polygons (City dataset 77cn-6x4c, Dec 2011 draft) and curb lines (5gv8-ktcg, 2011) remain. Do not describe as current survey. DTM drape and curb cross section are visualizations.
+## Existing unresolved architectural and plumbing holds
+TOTO RFA native extraction remains queued/not_started, no duplicate submitted. Bath2/W206; primary shower drawn 62.868in vs 72in note; Sensori 6.5gpm nominal topology/engineering; rear stair landing/powder north wall; H3 roof threshold 3-1/16in; guards/glazing; fabrication supports. No approvals or selection changes. PL-R03 retained, Brizo trade estimate $17,832. No database writes.

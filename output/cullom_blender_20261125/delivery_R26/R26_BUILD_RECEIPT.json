@@ -1,0 +1,23 @@
+{
+  "revision": "BL-R26",
+  "baseline": "BL-R23",
+  "native_source": "Cullom_Phase1_R23_Integrated_Site_Review.blend",
+  "native_output": "Cullom_Phase1_R26_Coordinated_Site_Views.blend",
+  "change": "Added four focused coordinated site views. They link the Phase 1 building, selected Phase 2 garage, terrain, streets/alley, sidewalks/curbs/parkways, parcel GIS witnesses and aerial-supported walks. Neighbor massing and vegetation canopy are omitted from these views only; all source geometry remains in the master model.",
+  "site_collections": [
+    "01 | Terrain - LiDAR ground interpolation and aerial underlay",
+    "02 | Street and alley surfaces - approximate ortho tracing",
+    "03 | Sidewalks curbs and parkways - approximate",
+    "09 | Parcel and registration witnesses - GIS not survey",
+    "11 | Aerial-supported walks and garage aprons - approximate",
+    "13 | R15 observed road markings and curb transitions",
+    "15 | Municipal sidewalk and curb geometry - 2011 source"
+  ],
+  "scenes": [
+    "R26 | Coordinated site aerial - Garage Option A",
+    "R26 | Coordinated site plan - Garage Option A",
+    "R26 | Coordinated site aerial - Garage Option B",
+    "R26 | Coordinated site plan - Garage Option B"
+  ],
+  "not_for_construction": true
+}

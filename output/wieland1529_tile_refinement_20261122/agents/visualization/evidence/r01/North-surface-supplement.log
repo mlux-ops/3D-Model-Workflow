@@ -1,0 +1,11 @@
+00:00.485  blend            | Read blend: "E:\Claude\3D-Model-Workflow\output\wieland1529_tile_refinement_20261122\agents\visualization\models\baseline\r01\Wieland-North-Bathrooms-r01.blend"
+Traceback (most recent call last):
+  File "E:\Claude\3D-Model-Workflow\output\wieland1529_tile_refinement_20261122\agents\visualization\scripts\inspect_surface_supplement.py", line 105, in <module>
+    camera_defaults[name] = scalar(prop.default_array if prop.is_array else prop.default)
+                                                         ^^^^^^^^^^^^^
+AttributeError: 'EnumProperty' object has no attribute 'is_array'
+
+Error: script failed, file: 'E:\Claude\3D-Model-Workflow\output\wieland1529_tile_refinement_20261122\agents\visualization\scripts\inspect_surface_supplement.py', exiting.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

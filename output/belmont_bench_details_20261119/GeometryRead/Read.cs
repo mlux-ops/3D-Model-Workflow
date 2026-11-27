@@ -1,0 +1,10 @@
+using Autodesk.Revit.DB;
+using Autodesk.Revit.UI;
+using System.Text.Json;
+using CodexNativeRevit;
+public class BenchGeometryRead : ICompiledOperation {
+ static double[] P(XYZ p)=>new[]{p.X,p.Y,p.Z};
+ static object B(BoundingBoxXYZ b)=>new{min=P(b.Min),max=P(b.Max)};
+ static List<object> Solids(GeometryElement g){var output=new List<object>();foreach(GeometryObject o in g){if(o is GeometryInstance gi) output.AddRange(Solids(gi.GetInstanceGeometry()));else if(o is Solid s && s.Volume>1e-8){var fs=new List<object>();foreach(Face f in s.Faces){var loops=new List<object>();foreach(EdgeArray loop in f.EdgeLoops){var edges=new List<object>();foreach(Edge e in loop){var c=e.AsCurve();edges.Add(new{type=c.GetType().Name,length=c.Length,points=c.Tessellate().Select(P).ToArray()});}loops.Add(edges);}fs.Add(new{area=f.Area,normal=f is PlanarFace pf?P(pf.FaceNormal):null,origin=f is PlanarFace p2?P(p2.Origin):null,loops});}output.Add(new{volume=s.Volume,faces=fs});}}return output;}
+ public object Execute(UIApplication app,Document d,JsonElement a){if(d.Title!="25-012 651 W. Belmont_Issue for Construction_")throw new Exception("Wrong document");var e=d.GetElement(a.GetProperty("unique_id").GetString());if(e==null || e.Id.Value!=12779630)throw new Exception("Wrong element");var opts=new Options{ComputeReferences=true,DetailLevel=ViewDetailLevel.Fine,IncludeNonVisibleObjects=false};var near=new List<object>();var b=e.get_BoundingBox(null);foreach(var x in new FilteredElementCollector(d).WhereElementIsNotElementType()){if(x is not Wall && x is not Floor && x is not Level)continue;var xb=x.get_BoundingBox(null);if(x is Level lv){if(Math.Abs(lv.Elevation-b.Min.Z)<4)near.Add(new{id=x.Id.Value,uid=x.UniqueId,name=x.Name,level_elevation=lv.Elevation});continue;}if(xb==null || xb.Max.X<b.Min.X-3 || xb.Min.X>b.Max.X+3 || xb.Max.Y<b.Min.Y-3 || xb.Min.Y>b.Max.Y+3 || xb.Max.Z<b.Min.Z-3 || xb.Min.Z>b.Max.Z+3)continue;near.Add(new{id=x.Id.Value,uid=x.UniqueId,name=x.Name,category=x.Category?.Name,bounds=B(xb)});}return new{title=d.Title,element_id=e.Id.Value,units="feet",solid_geometry=Solids(e.get_Geometry(opts)),nearby=near,model_changed=false};}
+}

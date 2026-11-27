@@ -1,0 +1,30 @@
+{
+  "revision": "BL-R32",
+  "baseline": "BL-R31 (BL-R30/BL-R26 preserved)",
+  "native_source": "Cullom_Phase1_R31_Interior_Presentation.blend",
+  "native_output": "Cullom_Phase1_R32_Interior_Exterior_Presentation.blend",
+  "changes": [
+    {
+      "scene": "R31 | Cullom street clear exterior",
+      "collection": "08 | Vegetation - 2025 aerial canopy interpretation",
+      "exclude": true
+    },
+    {
+      "scene": "R31 | Cullom street clear exterior",
+      "collection": "05 | Distant buildings - GIS massing",
+      "exclude": true
+    },
+    {
+      "scene": "R31 | Oakley frontage clear exterior",
+      "collection": "08 | Vegetation - 2025 aerial canopy interpretation",
+      "exclude": true
+    },
+    {
+      "scene": "R31 | Oakley frontage clear exterior",
+      "collection": "05 | Distant buildings - GIS massing",
+      "exclude": true
+    }
+  ],
+  "purpose": "Correct exterior presentation view-layer exclusions after scene layer trees were materialized on reopen. Hide interpreted vegetation canopy and distant GIS massing in the two exterior presentation scenes only. All original geometry and all other scenes are preserved.",
+  "not_for_construction": true
+}

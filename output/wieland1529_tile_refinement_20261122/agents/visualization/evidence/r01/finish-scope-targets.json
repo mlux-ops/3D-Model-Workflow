@@ -1,0 +1,3086 @@
+{
+  "dateUtc": "2026-11-22T23:02:00.197942+00:00",
+  "status": "READ_ONLY_FINISH_SCOPE_TARGETS_NOT_ACCEPTED",
+  "builderSha256": "fb8d4592d94044e57a9cde5bc7d2cac10ad35c41cd4440c7178606d4f0ef2315",
+  "originalProbeArchive": {
+    "path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\visualization\\scripts\\inspect_room_faces_r01.py",
+    "sha256": "d19cc9bdfb06feb192784bce76c4351dc08cab8b92aaf201d711f3cf96f78541"
+  },
+  "inputs": [
+    {
+      "unit": "North",
+      "path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\visualization\\evidence\\r01\\North-room-face-probe.json",
+      "sha256": "aedf0be42974164616485ec59584c63db485a886087bfbd49977c7445b4a9a88",
+      "sourceBlendSha256": "76c80339ba316fbb772648e6f8aad220afed7f2fe2957564362a09f10caa4f3d"
+    },
+    {
+      "unit": "South",
+      "path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\visualization\\evidence\\r01\\South-room-face-probe.json",
+      "sha256": "61e8ab922ff990c450f9a23fc6a7c779bae95fd1d40cc598179478fa4f1f3269",
+      "sourceBlendSha256": "fb92a759e20db449eca066be59c1e17d97fc50d450e2b5e1e934de5594831864"
+    }
+  ],
+  "targets": [
+    {
+      "id": "N2_controls_and_vanity_wall",
+      "unit": "North",
+      "room": "Bath 2",
+      "object": "IFC | IfcWallStandardCase | 12459687",
+      "data": "IFC | IfcWallStandardCase | 12459687",
+      "axis": "X",
+      "planeCoordinateMetres": -12.293704987,
+      "normalSign": -1,
+      "originalPolygonIndices": [
+        0,
+        1
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -12.293704986572266,
+          -12.293704986572266
+        ],
+        [
+          20.06739616394043,
+          22.450233459472656
+        ],
+        [
+          5.283199787139893,
+          8.53439998626709
+        ]
+      ],
+      "materialSlots": [
+        0
+      ],
+      "assignedMaterialNames": [
+        "MI_WhiteDove_OC17_Eggshell"
+      ],
+      "originalPolygons": [
+        {
+          "index": 0,
+          "materialSlot": 0,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              8.53439998626709
+            ],
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              5.283199787139893
+            ],
+            [
+              -12.293704986572266,
+              20.06739616394043,
+              5.283199787139893
+            ]
+          ],
+          "worldBounds": [
+            [
+              -12.293704986572266,
+              -12.293704986572266
+            ],
+            [
+              20.06739616394043,
+              22.450233459472656
+            ],
+            [
+              5.283199787139893,
+              8.53439998626709
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "materialSlot": 0,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -12.293704986572266,
+              20.06739616394043,
+              8.53439998626709
+            ],
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              8.53439998626709
+            ],
+            [
+              -12.293704986572266,
+              20.06739616394043,
+              5.283199787139893
+            ]
+          ],
+          "worldBounds": [
+            [
+              -12.293704986572266,
+              -12.293704986572266
+            ],
+            [
+              20.06739616394043,
+              22.450233459472656
+            ],
+            [
+              5.283199787139893,
+              8.53439998626709
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "N2_copper_back_wall",
+      "unit": "North",
+      "room": "Bath 2",
+      "object": "IFC | IfcWall | 12459747",
+      "data": "IFC | IfcWall | 12459747",
+      "axis": "Y",
+      "planeCoordinateMetres": 22.42165947,
+      "normalSign": -1,
+      "originalPolygonIndices": [
+        0,
+        1,
+        2,
+        3,
+        54,
+        55
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -13.862154960632324,
+          -12.293704986572266
+        ],
+        [
+          22.421659469604492,
+          22.421659469604492
+        ],
+        [
+          5.283199787139893,
+          8.53439998626709
+        ]
+      ],
+      "materialSlots": [
+        0
+      ],
+      "assignedMaterialNames": [
+        "Interior finish study | Tones Copper"
+      ],
+      "originalPolygons": [
+        {
+          "index": 0,
+          "materialSlot": 0,
+          "material": "Interior finish study | Tones Copper",
+          "worldNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              5.283199787139893
+            ],
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              6.502399921417236
+            ],
+            [
+              -13.862154960632324,
+              22.421659469604492,
+              6.502399921417236
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -13.716104507446289
+            ],
+            [
+              22.421659469604492,
+              22.421659469604492
+            ],
+            [
+              5.283199787139893,
+              6.502399921417236
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "materialSlot": 0,
+          "material": "Interior finish study | Tones Copper",
+          "worldNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              5.283199787139893
+            ],
+            [
+              -13.862154960632324,
+              22.421659469604492,
+              6.502399921417236
+            ],
+            [
+              -13.862154960632324,
+              22.421659469604492,
+              5.283199787139893
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -13.716104507446289
+            ],
+            [
+              22.421659469604492,
+              22.421659469604492
+            ],
+            [
+              5.283199787139893,
+              6.502399921417236
+            ]
+          ]
+        },
+        {
+          "index": 2,
+          "materialSlot": 0,
+          "material": "Interior finish study | Tones Copper",
+          "worldNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -12.293704986572266,
+              22.421659469604492,
+              5.283199787139893
+            ],
+            [
+              -12.293704986572266,
+              22.421659469604492,
+              6.502399921417236
+            ],
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              6.502399921417236
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.716104507446289,
+              -12.293704986572266
+            ],
+            [
+              22.421659469604492,
+              22.421659469604492
+            ],
+            [
+              5.283199787139893,
+              6.502399921417236
+            ]
+          ]
+        },
+        {
+          "index": 3,
+          "materialSlot": 0,
+          "material": "Interior finish study | Tones Copper",
+          "worldNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -12.293704986572266,
+              22.421659469604492,
+              5.283199787139893
+            ],
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              6.502399921417236
+            ],
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              5.283199787139893
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.716104507446289,
+              -12.293704986572266
+            ],
+            [
+              22.421659469604492,
+              22.421659469604492
+            ],
+            [
+              5.283199787139893,
+              6.502399921417236
+            ]
+          ]
+        },
+        {
+          "index": 54,
+          "materialSlot": 0,
+          "material": "Interior finish study | Tones Copper",
+          "worldNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -12.293704986572266,
+              22.421659469604492,
+              6.95959997177124
+            ],
+            [
+              -12.293704986572266,
+              22.421659469604492,
+              8.53439998626709
+            ],
+            [
+              -13.862154960632324,
+              22.421659469604492,
+              8.53439998626709
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -12.293704986572266
+            ],
+            [
+              22.421659469604492,
+              22.421659469604492
+            ],
+            [
+              6.95959997177124,
+              8.53439998626709
+            ]
+          ]
+        },
+        {
+          "index": 55,
+          "materialSlot": 0,
+          "material": "Interior finish study | Tones Copper",
+          "worldNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -12.293704986572266,
+              22.421659469604492,
+              6.95959997177124
+            ],
+            [
+              -13.862154960632324,
+              22.421659469604492,
+              8.53439998626709
+            ],
+            [
+              -13.862154960632324,
+              22.421659469604492,
+              6.95959997177124
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -12.293704986572266
+            ],
+            [
+              22.421659469604492,
+              22.421659469604492
+            ],
+            [
+              6.95959997177124,
+              8.53439998626709
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "N2_niche_back",
+      "unit": "North",
+      "room": "Bath 2",
+      "object": "IFC | IfcWall | 12459747",
+      "data": "IFC | IfcWall | 12459747",
+      "axis": "Y",
+      "planeCoordinateMetres": 22.510559082,
+      "normalSign": -1,
+      "originalPolygonIndices": [
+        33,
+        34
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -13.862154960632324,
+          -12.242904663085938
+        ],
+        [
+          22.51055908203125,
+          22.51055908203125
+        ],
+        [
+          6.502399921417236,
+          6.95959997177124
+        ]
+      ],
+      "materialSlots": [
+        2
+      ],
+      "assignedMaterialNames": [
+        "Interior finish study | Tones Sandstone niche"
+      ],
+      "originalPolygons": [
+        {
+          "index": 33,
+          "materialSlot": 2,
+          "material": "Interior finish study | Tones Sandstone niche",
+          "worldNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -12.242904663085938,
+              22.51055908203125,
+              6.502399921417236
+            ],
+            [
+              -12.242904663085938,
+              22.51055908203125,
+              6.95959997177124
+            ],
+            [
+              -13.862154960632324,
+              22.51055908203125,
+              6.95959997177124
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -12.242904663085938
+            ],
+            [
+              22.51055908203125,
+              22.51055908203125
+            ],
+            [
+              6.502399921417236,
+              6.95959997177124
+            ]
+          ]
+        },
+        {
+          "index": 34,
+          "materialSlot": 2,
+          "material": "Interior finish study | Tones Sandstone niche",
+          "worldNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -12.242904663085938,
+              22.51055908203125,
+              6.502399921417236
+            ],
+            [
+              -13.862154960632324,
+              22.51055908203125,
+              6.95959997177124
+            ],
+            [
+              -13.862154960632324,
+              22.51055908203125,
+              6.502399921417236
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -12.242904663085938
+            ],
+            [
+              22.51055908203125,
+              22.51055908203125
+            ],
+            [
+              6.502399921417236,
+              6.95959997177124
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "N2_niche_sill",
+      "unit": "North",
+      "room": "Bath 2",
+      "object": "IFC | IfcWall | 12459747",
+      "data": "IFC | IfcWall | 12459747",
+      "axis": "Z",
+      "planeCoordinateMetres": 6.502399921,
+      "normalSign": 1,
+      "originalPolygonIndices": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -13.862154960632324,
+          -12.242904663085938
+        ],
+        [
+          22.421659469604492,
+          22.51055908203125
+        ],
+        [
+          6.502399921417236,
+          6.502399921417236
+        ]
+      ],
+      "materialSlots": [
+        1
+      ],
+      "assignedMaterialNames": [
+        "MI_WhiteDove_OC17_Eggshell"
+      ],
+      "originalPolygons": [
+        {
+          "index": 35,
+          "materialSlot": 1,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "worldVertices": [
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              6.502399921417236
+            ],
+            [
+              -13.862154960632324,
+              22.51055908203125,
+              6.502399921417236
+            ],
+            [
+              -13.862154960632324,
+              22.421659469604492,
+              6.502399921417236
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -13.716104507446289
+            ],
+            [
+              22.421659469604492,
+              22.51055908203125
+            ],
+            [
+              6.502399921417236,
+              6.502399921417236
+            ]
+          ]
+        },
+        {
+          "index": 36,
+          "materialSlot": 1,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "worldVertices": [
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              6.502399921417236
+            ],
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              6.502399921417236
+            ],
+            [
+              -12.293704986572266,
+              22.421659469604492,
+              6.502399921417236
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.716104507446289,
+              -12.293704986572266
+            ],
+            [
+              22.421659469604492,
+              22.450233459472656
+            ],
+            [
+              6.502399921417236,
+              6.502399921417236
+            ]
+          ]
+        },
+        {
+          "index": 37,
+          "materialSlot": 1,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "worldVertices": [
+            [
+              -12.242904663085938,
+              22.51055908203125,
+              6.502399921417236
+            ],
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              6.502399921417236
+            ],
+            [
+              -12.242904663085938,
+              22.450233459472656,
+              6.502399921417236
+            ]
+          ],
+          "worldBounds": [
+            [
+              -12.293704986572266,
+              -12.242904663085938
+            ],
+            [
+              22.450233459472656,
+              22.51055908203125
+            ],
+            [
+              6.502399921417236,
+              6.502399921417236
+            ]
+          ]
+        },
+        {
+          "index": 38,
+          "materialSlot": 1,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "worldVertices": [
+            [
+              -12.242904663085938,
+              22.51055908203125,
+              6.502399921417236
+            ],
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              6.502399921417236
+            ],
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              6.502399921417236
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.716104507446289,
+              -12.242904663085938
+            ],
+            [
+              22.421659469604492,
+              22.51055908203125
+            ],
+            [
+              6.502399921417236,
+              6.502399921417236
+            ]
+          ]
+        },
+        {
+          "index": 39,
+          "materialSlot": 1,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "worldVertices": [
+            [
+              -12.242904663085938,
+              22.51055908203125,
+              6.502399921417236
+            ],
+            [
+              -13.862154960632324,
+              22.51055908203125,
+              6.502399921417236
+            ],
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              6.502399921417236
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -12.242904663085938
+            ],
+            [
+              22.421659469604492,
+              22.51055908203125
+            ],
+            [
+              6.502399921417236,
+              6.502399921417236
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "N2_niche_head",
+      "unit": "North",
+      "room": "Bath 2",
+      "object": "IFC | IfcWall | 12459747",
+      "data": "IFC | IfcWall | 12459747",
+      "axis": "Z",
+      "planeCoordinateMetres": 6.959599972,
+      "normalSign": -1,
+      "originalPolygonIndices": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -13.862154960632324,
+          -12.242904663085938
+        ],
+        [
+          22.421659469604492,
+          22.51055908203125
+        ],
+        [
+          6.95959997177124,
+          6.95959997177124
+        ]
+      ],
+      "materialSlots": [
+        1
+      ],
+      "assignedMaterialNames": [
+        "MI_WhiteDove_OC17_Eggshell"
+      ],
+      "originalPolygons": [
+        {
+          "index": 40,
+          "materialSlot": 1,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "worldVertices": [
+            [
+              -12.242904663085938,
+              22.51055908203125,
+              6.95959997177124
+            ],
+            [
+              -12.242904663085938,
+              22.450233459472656,
+              6.95959997177124
+            ],
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              6.95959997177124
+            ]
+          ],
+          "worldBounds": [
+            [
+              -12.293704986572266,
+              -12.242904663085938
+            ],
+            [
+              22.450233459472656,
+              22.51055908203125
+            ],
+            [
+              6.95959997177124,
+              6.95959997177124
+            ]
+          ]
+        },
+        {
+          "index": 41,
+          "materialSlot": 1,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "worldVertices": [
+            [
+              -13.862154960632324,
+              22.421659469604492,
+              6.95959997177124
+            ],
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              6.95959997177124
+            ],
+            [
+              -12.293704986572266,
+              22.421659469604492,
+              6.95959997177124
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -12.293704986572266
+            ],
+            [
+              22.421659469604492,
+              22.450233459472656
+            ],
+            [
+              6.95959997177124,
+              6.95959997177124
+            ]
+          ]
+        },
+        {
+          "index": 42,
+          "materialSlot": 1,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "worldVertices": [
+            [
+              -13.862154960632324,
+              22.51055908203125,
+              6.95959997177124
+            ],
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              6.95959997177124
+            ],
+            [
+              -13.862154960632324,
+              22.421659469604492,
+              6.95959997177124
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -12.293704986572266
+            ],
+            [
+              22.421659469604492,
+              22.51055908203125
+            ],
+            [
+              6.95959997177124,
+              6.95959997177124
+            ]
+          ]
+        },
+        {
+          "index": 43,
+          "materialSlot": 1,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "worldVertices": [
+            [
+              -13.862154960632324,
+              22.51055908203125,
+              6.95959997177124
+            ],
+            [
+              -12.242904663085938,
+              22.51055908203125,
+              6.95959997177124
+            ],
+            [
+              -12.293704986572266,
+              22.450233459472656,
+              6.95959997177124
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -12.242904663085938
+            ],
+            [
+              22.450233459472656,
+              22.51055908203125
+            ],
+            [
+              6.95959997177124,
+              6.95959997177124
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "N2_partial_height_wet_face",
+      "unit": "North",
+      "room": "Bath 2",
+      "object": "IFC | IfcWallStandardCase | 15501471",
+      "data": "IFC | IfcWallStandardCase | 15501471",
+      "axis": "X",
+      "planeCoordinateMetres": -13.716104507,
+      "normalSign": 1,
+      "originalPolygonIndices": [
+        4,
+        5
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -13.716104507446289,
+          -13.716104507446289
+        ],
+        [
+          21.57710838317871,
+          22.421659469604492
+        ],
+        [
+          5.283199787139893,
+          6.502399921417236
+        ]
+      ],
+      "materialSlots": [
+        0
+      ],
+      "assignedMaterialNames": [
+        "MI_WhiteDove_OC17_Eggshell"
+      ],
+      "originalPolygons": [
+        {
+          "index": 4,
+          "materialSlot": 0,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.716104507446289,
+              21.57710838317871,
+              6.502399921417236
+            ],
+            [
+              -13.716104507446289,
+              21.57710838317871,
+              5.283199787139893
+            ],
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              5.283199787139893
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.716104507446289,
+              -13.716104507446289
+            ],
+            [
+              21.57710838317871,
+              22.421659469604492
+            ],
+            [
+              5.283199787139893,
+              6.502399921417236
+            ]
+          ]
+        },
+        {
+          "index": 5,
+          "materialSlot": 0,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              6.502399921417236
+            ],
+            [
+              -13.716104507446289,
+              21.57710838317871,
+              6.502399921417236
+            ],
+            [
+              -13.716104507446289,
+              22.421659469604492,
+              5.283199787139893
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.716104507446289,
+              -13.716104507446289
+            ],
+            [
+              21.57710838317871,
+              22.421659469604492
+            ],
+            [
+              5.283199787139893,
+              6.502399921417236
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "N3_vanity_backing_wall",
+      "unit": "North",
+      "room": "Bath 3",
+      "object": "IFC | IfcWallStandardCase | 16437951",
+      "data": "IFC | IfcWallStandardCase | 16437951",
+      "axis": "X",
+      "planeCoordinateMetres": -13.766904831,
+      "normalSign": 1,
+      "originalPolygonIndices": [
+        0,
+        1
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -13.766904830932617,
+          -13.766904830932617
+        ],
+        [
+          22.542308807373047,
+          24.796558380126953
+        ],
+        [
+          5.283199787139893,
+          8.53439998626709
+        ]
+      ],
+      "materialSlots": [
+        0
+      ],
+      "assignedMaterialNames": [
+        "MI_WhiteDove_OC17_Eggshell"
+      ],
+      "originalPolygons": [
+        {
+          "index": 0,
+          "materialSlot": 0,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.766904830932617,
+              22.542308807373047,
+              8.53439998626709
+            ],
+            [
+              -13.766904830932617,
+              22.542308807373047,
+              5.283199787139893
+            ],
+            [
+              -13.766904830932617,
+              24.796558380126953,
+              5.283199787139893
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.766904830932617,
+              -13.766904830932617
+            ],
+            [
+              22.542308807373047,
+              24.796558380126953
+            ],
+            [
+              5.283199787139893,
+              8.53439998626709
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "materialSlot": 0,
+          "material": "MI_WhiteDove_OC17_Eggshell",
+          "worldNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.766904830932617,
+              24.796558380126953,
+              8.53439998626709
+            ],
+            [
+              -13.766904830932617,
+              22.542308807373047,
+              8.53439998626709
+            ],
+            [
+              -13.766904830932617,
+              24.796558380126953,
+              5.283199787139893
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.766904830932617,
+              -13.766904830932617
+            ],
+            [
+              22.542308807373047,
+              24.796558380126953
+            ],
+            [
+              5.283199787139893,
+              8.53439998626709
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "N4_existing_fitting_wall_host",
+      "unit": "North",
+      "room": "Bath 4",
+      "object": "IFC | IfcWall | 16275500",
+      "data": "IFC | IfcWall | 16275500",
+      "axis": "Y",
+      "planeCoordinateMetres": 23.415433884,
+      "normalSign": 1,
+      "originalPolygonIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -13.94470500946045,
+          -10.229954719543457
+        ],
+        [
+          23.415433883666992,
+          23.415433883666992
+        ],
+        [
+          -1.5240000486373901,
+          1.8287999629974365
+        ]
+      ],
+      "materialSlots": [
+        0
+      ],
+      "assignedMaterialNames": [
+        "Interior finish study | North Bath 4 | Cortar Charcoal wall"
+      ],
+      "originalPolygons": [
+        {
+          "index": 0,
+          "materialSlot": 0,
+          "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -11.22690486907959,
+              23.415433883666992,
+              -1.5240000486373901
+            ],
+            [
+              -11.22690486907959,
+              23.415433883666992,
+              1.8287999629974365
+            ],
+            [
+              -10.229954719543457,
+              23.415433883666992,
+              1.8287999629974365
+            ]
+          ],
+          "worldBounds": [
+            [
+              -11.22690486907959,
+              -10.229954719543457
+            ],
+            [
+              23.415433883666992,
+              23.415433883666992
+            ],
+            [
+              -1.5240000486373901,
+              1.8287999629974365
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "materialSlot": 0,
+          "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -11.22690486907959,
+              23.415433883666992,
+              -1.5240000486373901
+            ],
+            [
+              -10.229954719543457,
+              23.415433883666992,
+              1.8287999629974365
+            ],
+            [
+              -10.229954719543457,
+              23.415433883666992,
+              -1.5240000486373901
+            ]
+          ],
+          "worldBounds": [
+            [
+              -11.22690486907959,
+              -10.229954719543457
+            ],
+            [
+              23.415433883666992,
+              23.415433883666992
+            ],
+            [
+              -1.5240000486373901,
+              1.8287999629974365
+            ]
+          ]
+        },
+        {
+          "index": 2,
+          "materialSlot": 0,
+          "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -11.347554206848145,
+              23.415433883666992,
+              -1.5240000486373901
+            ],
+            [
+              -11.347554206848145,
+              23.415433883666992,
+              1.8287999629974365
+            ],
+            [
+              -11.22690486907959,
+              23.415433883666992,
+              1.8287999629974365
+            ]
+          ],
+          "worldBounds": [
+            [
+              -11.347554206848145,
+              -11.22690486907959
+            ],
+            [
+              23.415433883666992,
+              23.415433883666992
+            ],
+            [
+              -1.5240000486373901,
+              1.8287999629974365
+            ]
+          ]
+        },
+        {
+          "index": 3,
+          "materialSlot": 0,
+          "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -11.347554206848145,
+              23.415433883666992,
+              -1.5240000486373901
+            ],
+            [
+              -11.22690486907959,
+              23.415433883666992,
+              1.8287999629974365
+            ],
+            [
+              -11.22690486907959,
+              23.415433883666992,
+              -1.5240000486373901
+            ]
+          ],
+          "worldBounds": [
+            [
+              -11.347554206848145,
+              -11.22690486907959
+            ],
+            [
+              23.415433883666992,
+              23.415433883666992
+            ],
+            [
+              -1.5240000486373901,
+              1.8287999629974365
+            ]
+          ]
+        },
+        {
+          "index": 4,
+          "materialSlot": 0,
+          "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.862154960632324,
+              23.415433883666992,
+              0.10159999877214432
+            ],
+            [
+              -13.862154960632324,
+              23.415433883666992,
+              1.8287999629974365
+            ],
+            [
+              -11.347554206848145,
+              23.415433883666992,
+              1.8287999629974365
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -11.347554206848145
+            ],
+            [
+              23.415433883666992,
+              23.415433883666992
+            ],
+            [
+              0.10159999877214432,
+              1.8287999629974365
+            ]
+          ]
+        },
+        {
+          "index": 5,
+          "materialSlot": 0,
+          "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.862154960632324,
+              23.415433883666992,
+              0.10159999877214432
+            ],
+            [
+              -11.347554206848145,
+              23.415433883666992,
+              1.8287999629974365
+            ],
+            [
+              -11.347554206848145,
+              23.415433883666992,
+              -1.5240000486373901
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -11.347554206848145
+            ],
+            [
+              23.415433883666992,
+              23.415433883666992
+            ],
+            [
+              -1.5240000486373901,
+              1.8287999629974365
+            ]
+          ]
+        },
+        {
+          "index": 6,
+          "materialSlot": 0,
+          "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.94470500946045,
+              23.415433883666992,
+              -1.5240000486373901
+            ],
+            [
+              -13.94470500946045,
+              23.415433883666992,
+              0.10159999877214432
+            ],
+            [
+              -13.862154960632324,
+              23.415433883666992,
+              0.10159999877214432
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.94470500946045,
+              -13.862154960632324
+            ],
+            [
+              23.415433883666992,
+              23.415433883666992
+            ],
+            [
+              -1.5240000486373901,
+              0.10159999877214432
+            ]
+          ]
+        },
+        {
+          "index": 7,
+          "materialSlot": 0,
+          "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -13.94470500946045,
+              23.415433883666992,
+              -1.5240000486373901
+            ],
+            [
+              -13.862154960632324,
+              23.415433883666992,
+              0.10159999877214432
+            ],
+            [
+              -11.347554206848145,
+              23.415433883666992,
+              -1.5240000486373901
+            ]
+          ],
+          "worldBounds": [
+            [
+              -13.94470500946045,
+              -11.347554206848145
+            ],
+            [
+              23.415433883666992,
+              23.415433883666992
+            ],
+            [
+              -1.5240000486373901,
+              0.10159999877214432
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "NLPW_existing_feature_plane",
+      "unit": "North",
+      "room": "Powder 2",
+      "object": "IFC | IfcWallStandardCase | 18798112",
+      "data": "IFC | IfcWallStandardCase | 18798112.001",
+      "axis": "Y",
+      "planeCoordinateMetres": 21.188171387,
+      "normalSign": 1,
+      "originalPolygonIndices": [
+        0,
+        1,
+        18,
+        19,
+        22,
+        23,
+        34,
+        36,
+        40,
+        42,
+        43,
+        49
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -8.683730125427246,
+          -7.543904781341553
+        ],
+        [
+          21.18817138671875,
+          21.18817138671875
+        ],
+        [
+          -1.5240000486373901,
+          2.0320000648498535
+        ]
+      ],
+      "materialSlots": [
+        0
+      ],
+      "assignedMaterialNames": [
+        "Interior finish study | Indigo Edge"
+      ],
+      "originalPolygons": [
+        {
+          "index": 0,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              -0.8116626739501953
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              -1.5240000486373901
+            ],
+            [
+              -8.683730125427246,
+              21.18817138671875,
+              -1.5240000486373901
+            ]
+          ],
+          "worldBounds": [
+            [
+              -8.683730125427246,
+              -8.455400466918945
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              -1.5240000486373901,
+              -0.8116626739501953
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              1.549399971961975
+            ],
+            [
+              -7.6985955238342285,
+              21.18817138671875,
+              1.549399971961975
+            ],
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              0.6147007942199707
+            ]
+          ],
+          "worldBounds": [
+            [
+              -7.998199939727783,
+              -7.6985955238342285
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              0.6147007942199707,
+              1.549399971961975
+            ]
+          ]
+        },
+        {
+          "index": 18,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            1.6598492038610857e-06
+          ],
+          "worldVertices": [
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              -0.736599862575531
+            ],
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              -1.5240000486373901
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              -1.5240000486373901
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              -0.8116626739501953
+            ],
+            [
+              -8.431340217590332,
+              21.18817138671875,
+              -0.7365999221801758
+            ]
+          ],
+          "worldBounds": [
+            [
+              -8.455400466918945,
+              -7.998199939727783
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              -1.5240000486373901,
+              -0.736599862575531
+            ]
+          ]
+        },
+        {
+          "index": 19,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -8.683730125427246,
+              21.18817138671875,
+              -0.7366001605987549
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              -0.7365999221801758
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              -0.8116626739501953
+            ],
+            [
+              -8.683730125427246,
+              21.18817138671875,
+              -1.5240000486373901
+            ]
+          ],
+          "worldBounds": [
+            [
+              -8.683730125427246,
+              -8.455400466918945
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              -1.5240000486373901,
+              -0.7365999221801758
+            ]
+          ]
+        },
+        {
+          "index": 22,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              -0.7365999221801758
+            ],
+            [
+              -8.431340217590332,
+              21.18817138671875,
+              -0.7365999221801758
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              -0.8116626739501953
+            ]
+          ],
+          "worldBounds": [
+            [
+              -8.455400466918945,
+              -8.431340217590332
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              -0.8116626739501953,
+              -0.7365999221801758
+            ]
+          ]
+        },
+        {
+          "index": 23,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -7.543904781341553,
+              21.18817138671875,
+              -0.7365999221801758
+            ],
+            [
+              -7.543904781341553,
+              21.18817138671875,
+              -1.5240000486373901
+            ],
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              -1.5240000486373901
+            ],
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              -0.736599862575531
+            ]
+          ],
+          "worldBounds": [
+            [
+              -7.998199939727783,
+              -7.543904781341553
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              -1.5240000486373901,
+              -0.736599862575531
+            ]
+          ]
+        },
+        {
+          "index": 34,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -8.683730125427246,
+              21.18817138671875,
+              1.549399971961975
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              1.549399971961975
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              -0.7365999221801758
+            ],
+            [
+              -8.683730125427246,
+              21.18817138671875,
+              -0.7366001605987549
+            ]
+          ],
+          "worldBounds": [
+            [
+              -8.683730125427246,
+              -8.455400466918945
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              -0.7366001605987549,
+              1.549399971961975
+            ]
+          ]
+        },
+        {
+          "index": 36,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            5.307044261826377e-07
+          ],
+          "worldVertices": [
+            [
+              -7.543904781341553,
+              21.18817138671875,
+              1.5493998527526855
+            ],
+            [
+              -7.543904781341553,
+              21.18817138671875,
+              -0.7365999221801758
+            ],
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              -0.736599862575531
+            ],
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              0.6147007942199707
+            ],
+            [
+              -7.6985955238342285,
+              21.18817138671875,
+              1.549399971961975
+            ]
+          ],
+          "worldBounds": [
+            [
+              -7.998199939727783,
+              -7.543904781341553
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              -0.7365999221801758,
+              1.549399971961975
+            ]
+          ]
+        },
+        {
+          "index": 40,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -8.683730125427246,
+              21.18817138671875,
+              2.0320000648498535
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              2.0320000648498535
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              1.549399971961975
+            ],
+            [
+              -8.683730125427246,
+              21.18817138671875,
+              1.549399971961975
+            ]
+          ],
+          "worldBounds": [
+            [
+              -8.683730125427246,
+              -8.455400466918945
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              1.549399971961975,
+              2.0320000648498535
+            ]
+          ]
+        },
+        {
+          "index": 42,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              2.0320000648498535
+            ],
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              2.0320000648498535
+            ],
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              1.549399971961975
+            ],
+            [
+              -8.455400466918945,
+              21.18817138671875,
+              1.549399971961975
+            ]
+          ],
+          "worldBounds": [
+            [
+              -8.455400466918945,
+              -7.998199939727783
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              1.549399971961975,
+              2.0320000648498535
+            ]
+          ]
+        },
+        {
+          "index": 43,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              2.0320000648498535
+            ],
+            [
+              -7.543904781341553,
+              21.18817138671875,
+              2.0320000648498535
+            ],
+            [
+              -7.6985955238342285,
+              21.18817138671875,
+              1.549399971961975
+            ],
+            [
+              -7.998199939727783,
+              21.18817138671875,
+              1.549399971961975
+            ]
+          ],
+          "worldBounds": [
+            [
+              -7.998199939727783,
+              -7.543904781341553
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              1.549399971961975,
+              2.0320000648498535
+            ]
+          ]
+        },
+        {
+          "index": 49,
+          "materialSlot": 0,
+          "material": "Interior finish study | Indigo Edge",
+          "worldNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -7.543904781341553,
+              21.18817138671875,
+              2.0320000648498535
+            ],
+            [
+              -7.543904781341553,
+              21.18817138671875,
+              1.5493998527526855
+            ],
+            [
+              -7.6985955238342285,
+              21.18817138671875,
+              1.549399971961975
+            ]
+          ],
+          "worldBounds": [
+            [
+              -7.6985955238342285,
+              -7.543904781341553
+            ],
+            [
+              21.18817138671875,
+              21.18817138671875
+            ],
+            [
+              1.5493998527526855,
+              2.0320000648498535
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "S2_vanity_backing_wall",
+      "unit": "South",
+      "room": "Bath 2",
+      "object": "IFC | IfcWallStandardCase | 12590818",
+      "data": "IFC | IfcWallStandardCase | 12590818",
+      "axis": "X",
+      "planeCoordinateMetres": -7.442304611,
+      "normalSign": 1,
+      "originalPolygonIndices": [
+        4,
+        5
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -7.442304611206055,
+          -7.442304611206055
+        ],
+        [
+          12.299758911132812,
+          14.461934089660645
+        ],
+        [
+          8.53439998626709,
+          11.382963180541992
+        ]
+      ],
+      "materialSlots": [
+        0
+      ],
+      "assignedMaterialNames": [
+        "1529 Wieland | warm white wall fallback"
+      ],
+      "originalPolygons": [
+        {
+          "index": 4,
+          "materialSlot": 0,
+          "material": "1529 Wieland | warm white wall fallback",
+          "worldNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -7.442304611206055,
+              12.299758911132812,
+              11.382963180541992
+            ],
+            [
+              -7.442304611206055,
+              12.299758911132812,
+              8.53439998626709
+            ],
+            [
+              -7.442304611206055,
+              14.461934089660645,
+              8.53439998626709
+            ]
+          ],
+          "worldBounds": [
+            [
+              -7.442304611206055,
+              -7.442304611206055
+            ],
+            [
+              12.299758911132812,
+              14.461934089660645
+            ],
+            [
+              8.53439998626709,
+              11.382963180541992
+            ]
+          ]
+        },
+        {
+          "index": 5,
+          "materialSlot": 0,
+          "material": "1529 Wieland | warm white wall fallback",
+          "worldNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -7.442304611206055,
+              14.461934089660645,
+              11.382963180541992
+            ],
+            [
+              -7.442304611206055,
+              12.299758911132812,
+              11.382963180541992
+            ],
+            [
+              -7.442304611206055,
+              14.461934089660645,
+              8.53439998626709
+            ]
+          ],
+          "worldBounds": [
+            [
+              -7.442304611206055,
+              -7.442304611206055
+            ],
+            [
+              12.299758911132812,
+              14.461934089660645
+            ],
+            [
+              8.53439998626709,
+              11.382963180541992
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "S3_vanity_backing_wall",
+      "unit": "South",
+      "room": "Bath 3",
+      "object": "IFC | IfcWall | 10870528",
+      "data": "IFC | IfcWall | 10870528",
+      "axis": "X",
+      "planeCoordinateMetres": -1.225654602,
+      "normalSign": -1,
+      "originalPolygonIndices": [
+        133,
+        135,
+        136,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        147,
+        148,
+        199,
+        200
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -1.2256546020507812,
+          -1.2256546020507812
+        ],
+        [
+          14.490509033203125,
+          24.77115821838379
+        ],
+        [
+          8.026399612426758,
+          11.480799674987793
+        ]
+      ],
+      "materialSlots": [
+        2,
+        3
+      ],
+      "assignedMaterialNames": [
+        "1529 Wieland | warm white wall fallback",
+        "South living | Recess-only charcoal lining"
+      ],
+      "originalPolygons": [
+        {
+          "index": 133,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              16.928909301757812
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        },
+        {
+          "index": 135,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              17.640108108520508
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        },
+        {
+          "index": 136,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              18.0465087890625
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        },
+        {
+          "index": 139,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              15.912908554077148,
+              16.928909301757812
+            ],
+            [
+              8.63599967956543,
+              11.277600288391113
+            ]
+          ]
+        },
+        {
+          "index": 140,
+          "materialSlot": 3,
+          "material": "1529 Wieland | warm white wall fallback",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              15.912908554077148,
+              16.928909301757812
+            ],
+            [
+              8.63599967956543,
+              11.277600288391113
+            ]
+          ]
+        },
+        {
+          "index": 141,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.52250862121582,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              14.8969087600708,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.8969087600708,
+              16.52250862121582
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 142,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.52250862121582,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              15.912908554077148,
+              16.928909301757812
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 143,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              16.52250862121582,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              16.52250862121582,
+              17.640108108520508
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 144,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              17.640108108520508,
+              18.0465087890625
+            ],
+            [
+              8.63599967956543,
+              11.277600288391113
+            ]
+          ]
+        },
+        {
+          "index": 145,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              17.640108108520508,
+              18.0465087890625
+            ],
+            [
+              8.63599967956543,
+              11.277600288391113
+            ]
+          ]
+        },
+        {
+          "index": 147,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.85930824279785,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              17.640108108520508,
+              18.85930824279785
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 148,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.85930824279785,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              16.52250862121582,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              16.52250862121582,
+              18.85930824279785
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 199,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ],
+            [
+              -1.2256546020507812,
+              24.77115821838379,
+              11.480799674987793
+            ],
+            [
+              -1.2256546020507812,
+              19.062509536743164,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              24.77115821838379
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        },
+        {
+          "index": 200,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ],
+            [
+              -1.2256546020507812,
+              19.062509536743164,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              19.062509536743164
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "S4_shared_wet_and_vanity_plane",
+      "unit": "South",
+      "room": "Bath 4",
+      "object": "IFC | IfcWallStandardCase | 16428814",
+      "data": "IFC | IfcWallStandardCase | 16428814",
+      "axis": "X",
+      "planeCoordinateMetres": -1.320904613,
+      "normalSign": -1,
+      "originalPolygonIndices": [
+        0,
+        1
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -1.3209046125411987,
+          -1.3209046125411987
+        ],
+        [
+          22.65660858154297,
+          24.796558380126953
+        ],
+        [
+          8.53439998626709,
+          11.265935897827148
+        ]
+      ],
+      "materialSlots": [
+        0
+      ],
+      "assignedMaterialNames": [
+        "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001"
+      ],
+      "originalPolygons": [
+        {
+          "index": 0,
+          "materialSlot": 0,
+          "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.3209046125411987,
+              24.796558380126953,
+              11.265935897827148
+            ],
+            [
+              -1.3209046125411987,
+              24.796558380126953,
+              8.53439998626709
+            ],
+            [
+              -1.3209046125411987,
+              22.65660858154297,
+              8.53439998626709
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.3209046125411987,
+              -1.3209046125411987
+            ],
+            [
+              22.65660858154297,
+              24.796558380126953
+            ],
+            [
+              8.53439998626709,
+              11.265935897827148
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "materialSlot": 0,
+          "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.3209046125411987,
+              22.65660858154297,
+              11.265935897827148
+            ],
+            [
+              -1.3209046125411987,
+              24.796558380126953,
+              11.265935897827148
+            ],
+            [
+              -1.3209046125411987,
+              22.65660858154297,
+              8.53439998626709
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.3209046125411987,
+              -1.3209046125411987
+            ],
+            [
+              22.65660858154297,
+              24.796558380126953
+            ],
+            [
+              8.53439998626709,
+              11.265935897827148
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    }
+  ],
+  "northBath2Niche": {
+    "floorReferenceZMetres": 5.283199787139893,
+    "backYMetres": 22.510559082,
+    "frontYMetres": 22.42165947,
+    "sillZMetres": 6.502399921,
+    "headZMetres": 6.959599972,
+    "modeledDepthMillimetres": 88.89961199999874,
+    "modeledClearHeightMillimetres": 457.20005100000003,
+    "modeledSillAboveFloorMillimetres": 1219.2001338601078,
+    "qualification": "Native model geometry, not field dimensions or a tested waterproofing/slope detail. Back extends into adjoining host limits; do not treat its full width as a measured visible opening."
+  },
+  "qualificationCorrection": "The immutable r01 ray receipt described glass as omitted too broadly. Separate non-wall objects were omitted; integrated glass in the North Bath 3 shower host was included and correctly labeled in its raw hits. It is not a tile candidate. Camera rays can pass through omitted mirrors/openings to a reverse wall face.",
+  "sceneOpened": false,
+  "sceneSaved": false,
+  "rendered": false
+}

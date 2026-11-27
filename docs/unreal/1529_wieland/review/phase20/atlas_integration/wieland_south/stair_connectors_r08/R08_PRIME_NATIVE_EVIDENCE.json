@@ -1,0 +1,30 @@
+{
+  "source": "Prime agent live UE 5.9 read-only line traces, reported during 2026-11-16 worker run",
+  "level": "live 1529 Wieland review level",
+  "trace_mode": "eye-level multi line trace ignoring render-hidden actors",
+  "render_hidden_actors_ignored": true,
+  "floor_support_verified": false,
+  "segments": [
+    {
+      "name": "Third_to_Fourth",
+      "keep_from_original_index": 220,
+      "keep_to_original_index": 227,
+      "remove_original_indices_inclusive": [221, 226],
+      "from_xyz_cm": [-603.76, -1060.0, 1339.0],
+      "to_xyz_cm": [-620.0, -1057.0, 1339.0],
+      "eye_ray_hits": 0,
+      "preflight_native_clearance": "PASS_EYE_RAY"
+    },
+    {
+      "name": "Fourth_to_Roof",
+      "keep_from_original_index": 359,
+      "keep_to_original_index": 367,
+      "remove_original_indices_inclusive": [360, 366],
+      "from_xyz_cm": [-527.0, -996.0, 1339.0],
+      "to_xyz_cm": [-523.76, -980.0, 1339.0],
+      "eye_ray_hits": 0,
+      "preflight_native_clearance": "PASS_EYE_RAY"
+    }
+  ],
+  "note": "These are observations supplied by prime, not independently executed Unreal calls. Ray clearance is not a walkable support or final film acceptance."
+}

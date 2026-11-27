@@ -1,0 +1,51 @@
+# R07 South Bath 4 | ELM Marseille Line Beige 3D authenticity / source-fidelity gate
+
+**Independent worker-28; source review 2026-11-22 (America/Chicago). Scope: current first-party public evidence for the proposed front wet shower wall only. Disposition: HOLD for any manufacturer-true 3D native appearance, construction approval, and procurement.**
+
+## Confirmed first-party product identity
+
+The exact live [ELM Surfaces Line Beige / Marseille page](https://www.elmsurfaces.com/product/line-beige-marseille) was loaded and inspected in the connected browser on 2026-11-22. Its visible product fields state **collection Marseille**, nominal **24 x 48**, **Looks 3D**, **finish Matte**, **thickness 9 mm**, and application categories **Back Splashes, Outdoor, Walls, Wet Areas**. These facts positively identify the intended product variant at the **listing/category** level. They do not establish the factory orderable SKU, calibrated manufactured body size, exact relief geometry, tile face variants or a reviewed shower assembly.
+
+**Important live-source correction to prior R07 author statement:** the page now displays one first-party **main product image** and a linked **53-page 2026 Marseille catalog PDF**; a categorical assertion that it has *no* relevant images is too strong. The product-specific main image is linked directly as:
+
+- [ELM first-party Line Beige image, CDN original endpoint](https://cdn.prod.website-files.com/6508c8490fee3dfe75080d5e/6a7b6fb82ef0442955a45ed7_lm_frame_neoclassical_beige_24x48_line_panel_web.jpg). Browser decoded natural size **2560 x 1280 pixels**. Filename indicates a **24x48 Line panel web image**; website displays a centered portrait crop. The whole original asset is **landscape 2:1**, whereas the proposed upright installed tile has portrait 1:2 ratio. The asset cannot be independently certified as a complete, straight-on, edge-to-edge actual manufactured tile body, full print master, dimensionally calibrated relief, complete face series, or production-lot sample. The page crop reveals visually fine parallel lines; no documented physical groove pitch, depth, cross section or direction can be derived from visual stripes alone.
+- [ELM first-party Marseille 2026 PDF](https://cdn.prod.website-files.com/6508c8490fee3dfe75080d5e/6a3c213eb00a2b6edbd39429_Marseille.pdf). The direct product link successfully opened in the browser's PDF viewer, which reported **53 pages** and visibly displayed the **2026 ELM Surfaces Marseille** cover. Its cover is a staged installation photograph; room photography, assembled panels, multiple product families, and brochure graphics are **not** independent exact-Line-Beige face files or physical section measurements. No product-specific relief pitch, depth, handedness, full face library or installation/cleaning/edge detail was verified from inspected catalog content. Catalog page-by-page technical extraction was **not completed**; absence of such information from all 53 pages is **not claimed**.
+- [Official Marseille collection](https://www.elmsurfaces.com/product-collection/marseille). Current Line Beige product page also hyperlinks **Line Grey, Line Ivory, Line White**, numerous **Flute, Combed, Groove, Wave, Stripe, Chisel, Bamboo** and other variants. None of these adjacent linked products qualifies as an interchangeable Line Beige image, print, tooling or color source.
+- [Official ELM sample-request entry](https://www.elmsurfaces.com/request-a-sample). It establishes a means to request samples; **no sample was requested, shipped, received or validated** in this read-only audit.
+
+The earlier author's claim **'More Product Images Coming Soon'** is consistent with a missing additional gallery/library, but it is **not evidence that the live product page has zero images**. Conversely, the newly identified main image and catalog link **do not clear the authentication threshold** for native 3D appearance generation.
+
+## Strict evidence counts and exclusions
+
+| Evidence class | Verified | Implication |
+| --- | --- | --- |
+| Exact ELM product listing / nominal size / 3D / Matte / 9 mm / Wet Areas category | **YES** | Conceptually eligible to study as a dimensional wet-wall candidate; category only |
+| First-party product-linked web panel preview | **ONE** (2560 x 1280 JPEG URL above) | Reference color/profile cue only; no full-body original/source-lot certification |
+| Complete exact-format *authentic individual face artwork* with uncropped tile bounds and manufacturer face ID | **ZERO VERIFIED** | STOP original-face shader mapping |
+| Verified distinct original face count, print-master sequence, indexed library, factory rotation permissions | **ZERO VERIFIED** | STOP claiming nonrepeating photorealism |
+| Physical 3D relief measurement, groove direction/pitch/depth/profile, face geometry, tile-to-tile joins | **ZERO VERIFIED** | STOP bump, normal, displacement and fabricated relief; no orientation inference from web picture |
+| Factory/dealer code, live lot/shade/caliber, actual work size, side/edge profile and termination system | **NOT VERIFIED** | HOLD exact takeoff, module and trim detailing |
+| Actual batch sample, calibrated photograph, cleaning test, dimensional profile or physical installation | **NONE INSPECTED** | HOLD appearance/cleanability and acceptance |
+| Manufacturer-specific approval of exact product + waterproofing/backer/adhesive + penetrations + shower assembly | **NOT VERIFIED** | A generic Wet Areas field does not approve a shower detail |
+
+**Media exclusion:** The landing page image is a **manufacturer-linked web panel preview**, not proven actual 24x48 factory print master or metrically accurate scan. The original South Bath 4 room render depicts the previously modeled ribbed-looking source wall, not manufactured Marseille Line Beige. The Marseille catalog cover shows an assembled installation with furniture/lighting; color, vertical line directions, apparent shadow depth or flute contours in those pictures are not engineering dimensions. No other Marseille collection color/profile and no generic 3D bump, invented vector grooves, cloned panel, mirrored/rotated image, Adobe crop, synthetic PBR or AI texture counts as a true factory face.
+
+**Original file / SHA-256 receipt:** **No new files were downloaded to the approved audit folder**, and no local manufacturer originals were hashed. Thus there is **no newly verified local SHA-256** for the first-party web image or catalog. Their exact published source URLs and displayed browser pixel/page counts above are verified; **no hash is invented**. Existing immutable project render SHA values in the author's R07 report were left intact; this audit does not re-certify them.
+
+## Finite supplier request to change the disposition
+
+Request a single written answer/package from **ELM Surfaces for Marseille LINE BEIGE, Matte 3D, nominal 24x48, stated 9 mm**:
+
+1. **Identity and fulfillment:** exact ELM purchase/order code, original factory/manufacturer and product code, latest lot/shade/caliber, true manufactured work dimensions, actual thickness across *recessed and proud* portions, technical data sheet and stock/sample status.
+2. **True appearance:** one full uncropped orthographic photograph **per distinct produced original face**, with face IDs, actual face count, original file dimensions/filenames, current-print/lot applicability, lighting and color reference, and written visualization permissions; explicitly distinguish a selected-format product panel JPEG or marketing composite from real whole tiles. Supply one physically received full-size current-lot tile for profile and color calibration.
+3. **Dimensional relief:** written factory section or measured high-resolution physical scan/profile with groove **axis, pitch, crest/valley width, depth, radii, maximum projection**, edge behavior, intended orientation and permissible end matching/rotations. Confirm whether nominal **9 mm** is minimum, maximum or body-only thickness.
+4. **Wet wall and maintenance:** written exact-Line-Beige suitability for a **direct shower-spray wall** (including vertical grooves, penetrations, hard-water/soap buildup, permitted cleaners and cleaning method) and recommended grout/caulk/edge/inside-corner treatment; independently provide assembly design for original substrate, waterproof membrane, adhesive, anchors and actual existing fittings. Site approval is separate from material category.
+5. **Acceptance sample:** exact Line Beige and flat Cortar Bone Soft current-lot samples photographed together against the actual wood, pale vanity stone and BNX dark metal under neutral light; full-scale inside-corner interface mockup and finish section before any authoring or physical build.
+
+## South Bath 4 R07 consequence and decision
+
+The new ELM image suggests fine linear visual texture, and the official product **is** catalogued as 3D and Wet Areas. That is enough for a **provisional design concept** featuring the original shower **front plane IFC16428805** as a separate material field. It is **insufficient to claim** authentic relief direction, depth, luxury effect, controlled color or complete non-repeating selected-format shader.
+
+**HOLD — authentic 3D tactile appearance / native render / final material.** Do not build bump/normal/displacement or color atlas from the main image's apparent lines, catalog interiors, guessed dimensions, other Marseille looks, or the current original Bath4 ribbed-looking scene. **HOLD — physical shower detail / procurement.** The ELM Wet Areas taxonomy does not resolve the source near-zero fixture contact clearances, original level floor/BNX point drain, corners, membrane, drill/anchor and cleaning conditions. A technically honest original-photo + flat 2D zone diagram remains reviewable while the source request is outstanding.
+
+**Unverified limitations:** no factory/vendor correspondence, no physical sample, no complete catalog technical extraction, no manufacturer-authenticated face/lot identifiers, no visual native mapping or wet-wall assembly inspection. This is an independent **product source and authenticity audit**, not a blanket assertion that those sources or specifications do not exist outside the inspected public materials.

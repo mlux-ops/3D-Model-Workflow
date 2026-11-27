@@ -1,0 +1,10 @@
+E:\Claude\3D-Model-Workflow\output\belmont_bench_details_20261119\make_r10_blender.py:11: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world=bpy.data.worlds.new('Soft daylight');s.world.use_nodes=True;s.world.node_tree.nodes['Background'].inputs[0].default_value=(.84,.89,1,1);s.world.node_tree.nodes['Background'].inputs[1].default_value=.48
+E:\Claude\3D-Model-Workflow\output\belmont_bench_details_20261119\make_r10_blender.py:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.diffuse_color=(*c,1);m.use_nodes=True;bs=m.node_tree.nodes.get('Principled BSDF');bs.inputs['Base Color'].default_value=(*c,1);bs.inputs['Roughness'].default_value=rough;return m
+00:08.469  render           | Saved: 'E:\Claude\3D-Model-Workflow\output\belmont_bench_details_20261119\R10_render_54.png'
+00:15.813  render           | Saved: 'E:\Claude\3D-Model-Workflow\output\belmont_bench_details_20261119\R10_render_48.png'
+Info: Saved as "651_Belmont_Shower_Bench_R10_Width_Study.blend"
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

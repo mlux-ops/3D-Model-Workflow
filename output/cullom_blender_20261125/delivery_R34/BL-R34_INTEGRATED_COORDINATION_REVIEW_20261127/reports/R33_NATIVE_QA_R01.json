@@ -1,0 +1,1169 @@
+{
+  "project": "2300 W Cullom Avenue",
+  "job": "26-030",
+  "release": "BL-R33",
+  "validation_time_utc": "2026-11-27T06:06:07.099376+00:00",
+  "blender_version": "5.3.0",
+  "blender_build_hash": "02f0899d78e3",
+  "blend": {
+    "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\Cullom_Phase1_R33_Source_Reconciled_Visual_Refinement.blend",
+    "exists": true,
+    "bytes": 25864469,
+    "sha256": "e0a0d3273577e6f34c897f5c439e49d73e2b87d6185b9591d01db2992ffc043c"
+  },
+  "baseline_R32": {
+    "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R32\\Cullom_Phase1_R32_Interior_Exterior_Presentation.blend",
+    "exists": true,
+    "bytes": 25827591,
+    "sha256": "d189935d6095c16b95c6e019915e1b47092fd2348aab649f553c227769729876"
+  },
+  "counts": {
+    "scenes": 41,
+    "r33_scenes": 17,
+    "objects": 6355,
+    "meshes": 4052,
+    "mesh_datablocks": 3744,
+    "materials": 382,
+    "images": 37,
+    "collections": 271,
+    "cameras": 94,
+    "fonts": 1,
+    "libraries": 0
+  },
+  "r33_scenes_without_camera": [],
+  "r33_scenes": [
+    "R33 | Bath 2 interior",
+    "R33 | Bedroom 1 interior",
+    "R33 | Bedroom 2 interior",
+    "R33 | Bedroom 3 interior",
+    "R33 | Cullom street clear exterior",
+    "R33 | Dining interior",
+    "R33 | Kitchen interior",
+    "R33 | Living and gallery interior",
+    "R33 | Lower level spa vanity interior",
+    "R33 | Oakley frontage clear exterior",
+    "R33 | Powder room interior",
+    "R33 | Primary bathroom interior",
+    "R33 | Primary bedroom interior",
+    "R33 | Rear alley relationship - existing camera",
+    "R33 | Rooftop terrace relationship - existing camera",
+    "R33 | Source reconciliation - roof and stair review",
+    "R33 | Upper stair 18R diagnostic"
+  ],
+  "scene_records": [
+    {
+      "name": "01 | Phase1 Nov25 - R18 extended adjacent context",
+      "objects": 1270,
+      "camera": "R18 CTX | 12B 2312-2318 W Cullom street facade",
+      "engine": "CYCLES",
+      "resolution": [
+        1600,
+        1080
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_CONTEXT_R06\\inspection\\CTX12B_2312_2318_Frontage.png"
+    },
+    {
+      "name": "02 | Legacy Nov22 refined R03 - NOT current Phase1",
+      "objects": 4158,
+      "camera": "01 Exterior | Cullom and Oakley",
+      "engine": "CYCLES",
+      "resolution": [
+        1600,
+        1080
+      ],
+      "filepath": "//inspection\\"
+    },
+    {
+      "name": "R20 | Final property - Phase 2 Garage Option A",
+      "objects": 1307,
+      "camera": "R20 | Final property - Phase 2 Garage Option A Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1600,
+        1200
+      ],
+      "filepath": "//"
+    },
+    {
+      "name": "R20 | Final property - Phase 2 Garage Option B",
+      "objects": 1307,
+      "camera": "R20 | Final property - Phase 2 Garage Option B Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1600,
+        1200
+      ],
+      "filepath": "//"
+    },
+    {
+      "name": "R21 | Phase 2A open-space test - Garage A",
+      "objects": 17,
+      "camera": "R21 | Phase 2A open-space test - Garage A Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "//"
+    },
+    {
+      "name": "R21 | Phase 2A open-space test - Garage B",
+      "objects": 17,
+      "camera": "R21 | Phase 2A open-space test - Garage B Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "//"
+    },
+    {
+      "name": "R22 | Final property - Garage Option A axis corrected",
+      "objects": 1289,
+      "camera": "R22 | Final property - Garage Option A axis corrected Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1600,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R22\\inspection\\R22_Final_Property_Garage_Option_A.png"
+    },
+    {
+      "name": "R22 | Final property - Garage Option B axis corrected",
+      "objects": 1289,
+      "camera": "R22 | Final property - Garage Option B axis corrected Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1600,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R22\\inspection\\R22_Final_Property_Garage_Option_B.png"
+    },
+    {
+      "name": "R22 | Garage Option A isolated elevation diagnostic",
+      "objects": 20,
+      "camera": "R22 | Garage Option A isolated elevation diagnostic Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1600,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R22\\inspection\\R22_Garage_Option_A_Elevation_Diagnostic.png"
+    },
+    {
+      "name": "R22 | Garage Option B isolated elevation diagnostic",
+      "objects": 20,
+      "camera": "R22 | Garage Option B isolated elevation diagnostic Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1600,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R22\\inspection\\R22_Garage_Option_B_Elevation_Diagnostic.png"
+    },
+    {
+      "name": "R23 | Integrated site aerial - Garage Option A",
+      "objects": 1290,
+      "camera": "R23 | Integrated site aerial - Garage Option A Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R23\\inspection\\R23_Integrated_Site_Aerial_Option_A.png"
+    },
+    {
+      "name": "R23 | Integrated site aerial - Garage Option B",
+      "objects": 1290,
+      "camera": "R23 | Integrated site aerial - Garage Option B Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R23\\inspection\\R23_Integrated_Site_Aerial_Option_B.png"
+    },
+    {
+      "name": "R23 | Site plan - Garage Option A",
+      "objects": 1290,
+      "camera": "R23 | Site plan - Garage Option A Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R23\\inspection\\R23_Site_Plan_Option_A.png"
+    },
+    {
+      "name": "R23 | Site plan - Garage Option B",
+      "objects": 1290,
+      "camera": "R23 | Site plan - Garage Option B Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R23\\inspection\\R23_Site_Plan_Option_B.png"
+    },
+    {
+      "name": "R26 | Coordinated site aerial - Garage Option A",
+      "objects": 966,
+      "camera": "R26 | Coordinated site aerial - Garage Option A Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R26\\inspection\\R26_Coordinated_Site_Aerial_Option_A.png"
+    },
+    {
+      "name": "R26 | Coordinated site aerial - Garage Option B",
+      "objects": 966,
+      "camera": "R26 | Coordinated site aerial - Garage Option B Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R26\\inspection\\R26_Coordinated_Site_Aerial_Option_B.png"
+    },
+    {
+      "name": "R26 | Coordinated site plan - Garage Option A",
+      "objects": 966,
+      "camera": "R26 | Coordinated site plan - Garage Option A Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R26\\inspection\\R26_Coordinated_Site_Plan_Option_A.png"
+    },
+    {
+      "name": "R26 | Coordinated site plan - Garage Option B",
+      "objects": 966,
+      "camera": "R26 | Coordinated site plan - Garage Option B Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R26\\inspection\\R26_Coordinated_Site_Plan_Option_B.png"
+    },
+    {
+      "name": "R28 | Cullom street facade - existing camera",
+      "objects": 1270,
+      "camera": "CTX | 01 Cullom street",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R28\\inspection\\cullom_street_facade__existing_camera.png"
+    },
+    {
+      "name": "R28 | Oakley frontage - existing camera",
+      "objects": 1270,
+      "camera": "CTX | 03 Oakley frontage",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R28\\inspection\\oakley_frontage__existing_camera.png"
+    },
+    {
+      "name": "R29 | First floor interior cutaway",
+      "objects": 818,
+      "camera": "R29 First floor Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R29\\inspection\\first_floor_interior_cutaway.png"
+    },
+    {
+      "name": "R29 | Lower level interior cutaway",
+      "objects": 818,
+      "camera": "R29 Lower level Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R29\\inspection\\lower_level_interior_cutaway.png"
+    },
+    {
+      "name": "R29 | Roof interior cutaway",
+      "objects": 818,
+      "camera": "R29 Roof Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R29\\inspection\\roof_interior_cutaway.png"
+    },
+    {
+      "name": "R29 | Second floor interior cutaway",
+      "objects": 818,
+      "camera": "R29 Second floor Camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2000,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R29\\inspection\\second_floor_interior_cutaway.png"
+    },
+    {
+      "name": "R33 | Bath 2 interior",
+      "objects": 280,
+      "camera": "07 | Bath2 double vanity",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\bath_2_interior.png"
+    },
+    {
+      "name": "R33 | Bedroom 1 interior",
+      "objects": 280,
+      "camera": "17 | Bedroom 1",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\bedroom_1_interior.png"
+    },
+    {
+      "name": "R33 | Bedroom 2 interior",
+      "objects": 280,
+      "camera": "18 | Bedroom 2",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\bedroom_2_interior.png"
+    },
+    {
+      "name": "R33 | Bedroom 3 interior",
+      "objects": 280,
+      "camera": "19 | Bedroom 3",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\bedroom_3_interior.png"
+    },
+    {
+      "name": "R33 | Cullom street clear exterior",
+      "objects": 1270,
+      "camera": "CTX | 01 Cullom street",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2200,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\cullom_street_clear_exterior.png"
+    },
+    {
+      "name": "R33 | Dining interior",
+      "objects": 196,
+      "camera": "22 | Native dining assembly",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\dining_interior.png"
+    },
+    {
+      "name": "R33 | Kitchen interior",
+      "objects": 196,
+      "camera": "03 | Kitchen / island",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\kitchen_interior.png"
+    },
+    {
+      "name": "R33 | Living and gallery interior",
+      "objects": 196,
+      "camera": "05 | Living and gallery",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\living_and_gallery_interior.png"
+    },
+    {
+      "name": "R33 | Lower level spa vanity interior",
+      "objects": 150,
+      "camera": "08 | Lower level spa vanity",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\lower_level_spa_vanity_interior.png"
+    },
+    {
+      "name": "R33 | Oakley frontage clear exterior",
+      "objects": 1270,
+      "camera": "CTX | 03 Oakley frontage",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2200,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\oakley_frontage_clear_exterior.png"
+    },
+    {
+      "name": "R33 | Powder room interior",
+      "objects": 196,
+      "camera": "14 | Powder CAD coordination",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\powder_room_interior.png"
+    },
+    {
+      "name": "R33 | Primary bathroom interior",
+      "objects": 280,
+      "camera": "06 | Primary bath and exact Kohler",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\primary_bathroom_interior.png"
+    },
+    {
+      "name": "R33 | Primary bedroom interior",
+      "objects": 280,
+      "camera": "13 | Primary bedroom CAD coordination",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\primary_bedroom_interior.png"
+    },
+    {
+      "name": "R33 | Rear alley relationship - existing camera",
+      "objects": 1270,
+      "camera": "CTX | 05 rear alley relationship",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2200,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\rear_alley_relationship_existing_camera.png"
+    },
+    {
+      "name": "R33 | Rooftop terrace relationship - existing camera",
+      "objects": 1270,
+      "camera": "R14 CTX | 07 rooftop relationship",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2200,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\rooftop_terrace_relationship_existing_camera.png"
+    },
+    {
+      "name": "R33 | Source reconciliation - roof and stair review",
+      "objects": 1277,
+      "camera": "R33 | Roof stair review camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        2200,
+        1400
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\source_reconciliation_roof_and_stair_review.png"
+    },
+    {
+      "name": "R33 | Upper stair 18R diagnostic",
+      "objects": 74,
+      "camera": "R33 | Upper stair diagnostic camera",
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        1800,
+        1200
+      ],
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\upper_stair_18r_diagnostic.png"
+    }
+  ],
+  "images": [
+    {
+      "name": "CTX | Cook County 2025 ortho - masked subject",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_CONTEXT_R01\\CookCounty_2025_context_underlay.jpg",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_CONTEXT_R01\\CookCounty_2025_context_underlay.jpg",
+      "exists": true
+    },
+    {
+      "name": "Render Result",
+      "source": "VIEWER",
+      "packed": false
+    },
+    {
+      "name": "SU 020 | Finish White Oak Chevron",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0020.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0020.png",
+      "exists": true
+    },
+    {
+      "name": "SU 020 | Finish White Oak Chevron.001",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0020.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0020.png",
+      "exists": true
+    },
+    {
+      "name": "SU 021 | Finish Marble Large Format",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0021.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0021.png",
+      "exists": true
+    },
+    {
+      "name": "SU 021 | Finish Marble Large Format.001",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0021.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0021.png",
+      "exists": true
+    },
+    {
+      "name": "SU 039 | EXT FC Board-Batten - Warm White",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0039.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0039.png",
+      "exists": true
+    },
+    {
+      "name": "SU 039 | EXT FC Board-Batten - Warm White.001",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0039.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0039.png",
+      "exists": true
+    },
+    {
+      "name": "SU 040 | EXT FC Panel - Charcoal",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0040.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0040.png",
+      "exists": true
+    },
+    {
+      "name": "SU 041 | EXT Cedar Soffit (accent)",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0041.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0041.png",
+      "exists": true
+    },
+    {
+      "name": "SU 055 | Study Cedar",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0055.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0055.png",
+      "exists": true
+    },
+    {
+      "name": "SU 056 | Study Limestone",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0056.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0056.png",
+      "exists": true
+    },
+    {
+      "name": "SU 057 | Study Bronze Seam",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0057.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0057.png",
+      "exists": true
+    },
+    {
+      "name": "SU 061 | Door - Panel",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0061.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0061.png",
+      "exists": true
+    },
+    {
+      "name": "SU 062 | Finish Taj Mahal Quartzite",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0062.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0062.png",
+      "exists": true
+    },
+    {
+      "name": "SU 062 | Finish Taj Mahal Quartzite.001",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0062.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0062.png",
+      "exists": true
+    },
+    {
+      "name": "SU 064 | Finish White Oak",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0064.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0064.png",
+      "exists": true
+    },
+    {
+      "name": "SU 064 | Finish White Oak.001",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0064.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0064.png",
+      "exists": true
+    },
+    {
+      "name": "SU 072 | Masonry - Quick Brik 6x8x16 CMU",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0072.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0072.png",
+      "exists": true
+    },
+    {
+      "name": "SU 073 | Wood - Stained",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0073.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0073.png",
+      "exists": true
+    },
+    {
+      "name": "SU 077 | Countertop(1)",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0077.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0077.png",
+      "exists": true
+    },
+    {
+      "name": "SU 080 | Wood-Marvin-Pine",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0080.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0080.png",
+      "exists": true
+    },
+    {
+      "name": "SU 084 | 09 23 00_Gypsum Wall Board",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0084.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0084.png",
+      "exists": true
+    },
+    {
+      "name": "SU 098 | Masonry - HeatNGlo - Brick as Specified",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0098.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0098.png",
+      "exists": true
+    },
+    {
+      "name": "SU 106 | [Grass Light Green]",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0106.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0106.png",
+      "exists": true
+    },
+    {
+      "name": "SU 108 | Softwood, Lumber",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0108.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0108.png",
+      "exists": true
+    },
+    {
+      "name": "SU 115 | Concrete, Cast-in-Place gray",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0115.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0115.png",
+      "exists": true
+    },
+    {
+      "name": "SU 123 | Concrete, Lightweight",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0123.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0123.png",
+      "exists": true
+    },
+    {
+      "name": "SU 125 | Cherry",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0125.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0125.png",
+      "exists": true
+    },
+    {
+      "name": "SU 131 | Roofing, EPDM Membrane",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0131.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0131.png",
+      "exists": true
+    },
+    {
+      "name": "SU 133 | Wood - Birch",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0133.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0133.png",
+      "exists": true
+    },
+    {
+      "name": "SU 140 | Countertop",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0140.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0140.png",
+      "exists": true
+    },
+    {
+      "name": "SU 153 | [Herringbone]",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0153.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0153.png",
+      "exists": true
+    },
+    {
+      "name": "SU 156 | ID Tile porcelain",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0156.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0156.png",
+      "exists": true
+    },
+    {
+      "name": "SU 156 | ID Tile porcelain.001",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0156.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0156.png",
+      "exists": true
+    },
+    {
+      "name": "SU 157 | ID Tile mosaic",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0157.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0157.png",
+      "exists": true
+    },
+    {
+      "name": "SU 157 | ID Tile mosaic.001",
+      "source": "FILE",
+      "packed": true,
+      "filepath": "//..\\recovered_assets\\textures\\MAT_0157.png",
+      "resolved_path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\..\\recovered_assets\\textures\\MAT_0157.png",
+      "exists": true
+    }
+  ],
+  "missing_unpacked_images": [],
+  "fonts": [
+    {
+      "name": "Bfont Regular",
+      "filepath": "<builtin>",
+      "resolved_path": null,
+      "builtin": true,
+      "packed": false,
+      "exists": true
+    }
+  ],
+  "missing_fonts": [],
+  "libraries": [],
+  "missing_libraries": [],
+  "stair_18_objects": [
+    {
+      "name": "2F to roof | riser 18",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.927201,
+        0.01397,
+        0.142875
+      ],
+      "world_bounds": [
+        [
+          10.793139,
+          11.72034
+        ],
+        [
+          6.3627,
+          6.37667
+        ],
+        [
+          8.118475,
+          8.26135
+        ]
+      ],
+      "collections": [
+        "2F to roof | stair flight",
+        "R33 | Upper stair diagnostic geometry"
+      ]
+    },
+    {
+      "name": "2F to roof | riser 18.001",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.927201,
+        0.01397,
+        0.142875
+      ],
+      "world_bounds": [
+        [
+          10.793139,
+          11.72034
+        ],
+        [
+          6.3627,
+          6.37667
+        ],
+        [
+          8.118475,
+          8.26135
+        ]
+      ],
+      "collections": [
+        "2F to roof | stair flight.001",
+        "R33 | Upper stair diagnostic geometry"
+      ]
+    },
+    {
+      "name": "2F to roof | tread 18",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.927201,
+        0.284702,
+        0.0508
+      ],
+      "world_bounds": [
+        [
+          10.793139,
+          11.72034
+        ],
+        [
+          6.091968,
+          6.37667
+        ],
+        [
+          8.26135,
+          8.31215
+        ]
+      ],
+      "collections": [
+        "2F to roof | stair flight",
+        "R33 | Upper stair diagnostic geometry"
+      ]
+    },
+    {
+      "name": "2F to roof | tread 18.001",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.927201,
+        0.284702,
+        0.0508
+      ],
+      "world_bounds": [
+        [
+          10.793139,
+          11.72034
+        ],
+        [
+          6.091968,
+          6.37667
+        ],
+        [
+          8.26135,
+          8.31215
+        ]
+      ],
+      "collections": [
+        "2F to roof | stair flight.001",
+        "R33 | Upper stair diagnostic geometry"
+      ]
+    }
+  ],
+  "render_register": {
+    "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\reports\\R33_FINAL_RENDER_REGISTER.json",
+    "entries": 18,
+    "missing_files": [],
+    "files": [
+      {
+        "scene": "R33 | Bath 2 interior",
+        "file": "bath_2_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\bath_2_interior.png",
+        "exists": true,
+        "bytes": 2453585
+      },
+      {
+        "scene": "R33 | Bedroom 1 interior",
+        "file": "bedroom_1_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\bedroom_1_interior.png",
+        "exists": true,
+        "bytes": 2640755
+      },
+      {
+        "scene": "R33 | Bedroom 2 interior",
+        "file": "bedroom_2_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\bedroom_2_interior.png",
+        "exists": true,
+        "bytes": 2631391
+      },
+      {
+        "scene": "R33 | Bedroom 3 interior",
+        "file": "bedroom_3_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\bedroom_3_interior.png",
+        "exists": true,
+        "bytes": 2516746
+      },
+      {
+        "scene": "R33 | Cullom street clear exterior",
+        "file": "cullom_street_clear_exterior.png",
+        "resolution": [
+          2200,
+          1400
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\cullom_street_clear_exterior.png",
+        "exists": true,
+        "bytes": 3453025
+      },
+      {
+        "scene": "R33 | Dining interior",
+        "file": "dining_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\dining_interior.png",
+        "exists": true,
+        "bytes": 2796617
+      },
+      {
+        "scene": "R33 | Kitchen interior",
+        "file": "kitchen_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\kitchen_interior.png",
+        "exists": true,
+        "bytes": 2271871
+      },
+      {
+        "scene": "R33 | Living and gallery interior",
+        "file": "living_and_gallery_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\living_and_gallery_interior.png",
+        "exists": true,
+        "bytes": 2676205
+      },
+      {
+        "scene": "R33 | Lower level spa vanity interior",
+        "file": "lower_level_spa_vanity_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\lower_level_spa_vanity_interior.png",
+        "exists": true,
+        "bytes": 2270683
+      },
+      {
+        "scene": "R33 | Oakley frontage clear exterior",
+        "file": "oakley_frontage_clear_exterior.png",
+        "resolution": [
+          2200,
+          1400
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\oakley_frontage_clear_exterior.png",
+        "exists": true,
+        "bytes": 3461648
+      },
+      {
+        "scene": "R33 | Powder room interior",
+        "file": "powder_room_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\powder_room_interior.png",
+        "exists": true,
+        "bytes": 2127332
+      },
+      {
+        "scene": "R33 | Primary bathroom interior",
+        "file": "primary_bathroom_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\primary_bathroom_interior.png",
+        "exists": true,
+        "bytes": 2673080
+      },
+      {
+        "scene": "R33 | Primary bedroom interior",
+        "file": "primary_bedroom_interior.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\primary_bedroom_interior.png",
+        "exists": true,
+        "bytes": 2661081
+      },
+      {
+        "scene": "R33 | Rear alley relationship - existing camera",
+        "file": "rear_alley_relationship_existing_camera.png",
+        "resolution": [
+          2200,
+          1400
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\rear_alley_relationship_existing_camera.png",
+        "exists": true,
+        "bytes": 4165227
+      },
+      {
+        "scene": "R33 | Rooftop terrace relationship - existing camera",
+        "file": "rooftop_terrace_relationship_existing_camera.png",
+        "resolution": [
+          2200,
+          1400
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\rooftop_terrace_relationship_existing_camera.png",
+        "exists": true,
+        "bytes": 4480867
+      },
+      {
+        "scene": "R33 | Source reconciliation - roof and stair review",
+        "file": "source_reconciliation_roof_and_stair_review.png",
+        "resolution": [
+          2200,
+          1400
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\source_reconciliation_roof_and_stair_review.png",
+        "exists": true,
+        "bytes": 3067072
+      },
+      {
+        "scene": "R33 | Upper stair 18R diagnostic",
+        "file": "upper_stair_18r_diagnostic.png",
+        "resolution": [
+          1800,
+          1200
+        ],
+        "engine": "BLENDER_EEVEE",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\upper_stair_18r_diagnostic.png",
+        "exists": true,
+        "bytes": 2269326
+      },
+      {
+        "scene": "R33 | Source reconciliation - roof and stair review (alternate diagnostic output)",
+        "file": "source_reconciliation_roof_stair_review.png",
+        "resolution": [
+          2200,
+          1400
+        ],
+        "engine": "BLENDER_EEVEE",
+        "status": "DIAGNOSTIC ONLY - alternate source-review render; same composition class as the registered review view; not accepted for presentation or construction.",
+        "path": "E:\\Claude\\3D-Model-Workflow\\output\\cullom_blender_20261125\\delivery_R33\\renders\\source_reconciliation_roof_stair_review.png",
+        "exists": true,
+        "bytes": 3066915
+      }
+    ]
+  }
+}

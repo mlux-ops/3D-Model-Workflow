@@ -1,0 +1,3 @@
+# R17 coordination addendum
+R17 refines three adjacent Cullom address facades using address-matched listing images and the original G0.4 survey exhibit. Porch details and façade trims are visual interpretations; not measured, permitted or construction details. Listing photos do not establish current condition, full rear elevations or hidden construction.
+All prior architectural and plumbing holds remain. TOTO exact family geometry not recovered. Bath2/W206, primary shower, Sensori hydraulic/installation, rear stair/powder wall, H3 roof threshold, guard/glazing and fabrication supports require authoritative owner/architect/engineer/manufacturer/field resolution. PL-R03 remains unchanged; Brizo estimate $17,832. No finish database writes or procurement.

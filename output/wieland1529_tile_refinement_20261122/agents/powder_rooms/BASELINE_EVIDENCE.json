@@ -1,0 +1,225 @@
+{
+  "status": "DRAFT - baseline source evidence only",
+  "date": "2026-11-22",
+  "sourceNote": "Extracted from existing r01 JSON receipts. This worker has not opened or modified a native model. Color descriptions are visual judgments from current renders; stone product provenance is not established by native study names.",
+  "units": {
+    "North": {
+      "baselineModel": "E:\\Claude\\3D-Model-Workflow\\output\\wieland_bathroom_continuation_20261122\\native\\delivery\\models\\Wieland-North-Bathrooms-r01.blend",
+      "baselineSha256": "76c80339ba316fbb772648e6f8aad220afed7f2fe2957564362a09f10caa4f3d",
+      "verificationStatus": "PASS",
+      "retainedGeometry": {
+        "North Powder Room | 1.5-inch Taj Mahal floating shelf": {
+          "bounds": [
+            [
+              -9.956856727600098,
+              -8.817032814025879
+            ],
+            [
+              10.30270004272461,
+              10.759880065917969
+            ],
+            [
+              2.7813000679016113,
+              2.8194000720977783
+            ]
+          ],
+          "properties": {
+            "Stone thickness, inches": 1.5
+          },
+          "materials": [
+            "Taj Mahal quartzite | Bright honed vanity"
+          ]
+        },
+        "North Powder Room | Pietra Grey stone vessel": {
+          "bounds": [
+            [
+              -9.614001274108887,
+              -9.182398796081543
+            ],
+            [
+              10.347098350524902,
+              10.638701438903809
+            ],
+            [
+              2.8194000720977783,
+              2.9210000038146973
+            ]
+          ],
+          "properties": {
+            "Stone": "Honed Pietra Grey marble study"
+          },
+          "materials": [
+            "Pietra Grey marble | Honed vessel study"
+          ]
+        },
+        "North Powder Room | 18-inch flush ceiling-height mirror": {
+          "bounds": [
+            [
+              -9.626799583435059,
+              -9.169599533081055
+            ],
+            [
+              10.759880065917969,
+              10.76587963104248
+            ],
+            [
+              2.8194000720977783,
+              4.851399898529053
+            ]
+          ],
+          "properties": {
+            "Width, inches": 18
+          },
+          "materials": [
+            "Frameless mirror | Polished silver"
+          ]
+        }
+      },
+      "tileAssignment": [
+        {
+          "name": "Interior finish study | Camel and Wheat",
+          "layers": 1,
+          "origins": [
+            [
+              "X",
+              -9.4617
+            ]
+          ],
+          "visibleUsers": [
+            "IFC | IfcWallStandardCase | 15803346"
+          ],
+          "source": "Haze_Camel_BaseColor.png",
+          "textureNodes": [
+            {
+              "name": "Haze_Camel_BaseColor.png",
+              "path": "D:\\Unreal_Engine_Projects\\Wieland1527 5.9\\ImportStaging\\WielandMarketingSurfaces\\Haze_Camel_BaseColor.png",
+              "packed": true
+            },
+            {
+              "name": "Haze_Wheat_BaseColor.png",
+              "path": "D:\\Unreal_Engine_Projects\\Wieland1527 5.9\\ImportStaging\\WielandMarketingSurfaces\\Haze_Wheat_BaseColor.png",
+              "packed": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "sourceReceipts": [
+        "native/checks/North-candidate-summary.json",
+        "native/delivery/verification/North-final-verification-r01.json"
+      ],
+      "renderPaths": [
+        "native/delivery/review/renders/North/North-Powder-vanity.jpg",
+        "native/delivery/review/renders/North/North-Powder-faucet-detail.jpg"
+      ],
+      "floorIdentity": "Pending independent coordinate/face mapping by material QA. Shared floor-material receipts must not be treated as one room's complete floor specification."
+    },
+    "South": {
+      "baselineModel": "E:\\Claude\\3D-Model-Workflow\\output\\wieland_bathroom_continuation_20261122\\native\\delivery\\models\\Wieland-South-Bathrooms-r01.blend",
+      "baselineSha256": "fb92a759e20db449eca066be59c1e17d97fc50d450e2b5e1e934de5594831864",
+      "verificationStatus": "PASS",
+      "retainedGeometry": {
+        "South Powder Room | 1.5-inch Taj Mahal floating shelf": {
+          "bounds": [
+            [
+              -7.393096923828125,
+              -6.12152099609375
+            ],
+            [
+              18.741830825805664,
+              19.23080062866211
+            ],
+            [
+              12.535300254821777,
+              12.573399543762207
+            ]
+          ],
+          "properties": {
+            "Stone thickness, inches": 1.5
+          },
+          "materials": [
+            "Taj Mahal quartzite | Bright honed vanity"
+          ]
+        },
+        "South Powder Room | Pietra Grey stone vessel": {
+          "bounds": [
+            [
+              -6.9718017578125,
+              -6.54019832611084
+            ],
+            [
+              18.894798278808594,
+              19.1864013671875
+            ],
+            [
+              12.573399543762207,
+              12.674999237060547
+            ]
+          ],
+          "properties": {
+            "Stone": "Honed Pietra Grey marble study"
+          },
+          "materials": [
+            "Pietra Grey marble | Honed vessel study"
+          ]
+        },
+        "South Powder Room | 18-inch flush ceiling-height mirror": {
+          "bounds": [
+            [
+              -6.984600067138672,
+              -6.527400016784668
+            ],
+            [
+              18.735830307006836,
+              18.741830825805664
+            ],
+            [
+              12.573399543762207,
+              14.553897857666016
+            ]
+          ],
+          "properties": {
+            "Width, inches": 18
+          },
+          "materials": [
+            "Frameless mirror | Polished silver"
+          ]
+        }
+      },
+      "tileAssignment": [
+        {
+          "name": "Interior finish study | Earth Lines",
+          "layers": 1,
+          "origins": [
+            [
+              "X",
+              -6.883
+            ]
+          ],
+          "visibleUsers": [
+            "IFC | IfcWallStandardCase | 12384944"
+          ],
+          "source": "VeraForma_Earth_Lines_BaseColor.png",
+          "textureNodes": [
+            {
+              "name": "VeraForma_Earth_Lines_BaseColor.png",
+              "path": "D:\\Unreal_Engine_Projects\\Wieland1527 5.9\\ImportStaging\\WielandMarketingSurfaces\\VeraForma_Earth_Lines_BaseColor.png",
+              "packed": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "sourceReceipts": [
+        "native/checks/South-candidate-summary.json",
+        "native/delivery/verification/South-final-verification-r01.json"
+      ],
+      "renderPaths": [
+        "native/delivery/review/renders/South/South-Powder-vanity.jpg",
+        "native/delivery/review/renders/South/South-Powder-faucet-detail.jpg"
+      ],
+      "floorIdentity": "Pending independent coordinate/face mapping by material QA. Shared floor-material receipts must not be treated as one room's complete floor specification."
+    }
+  }
+}
+

@@ -1,0 +1,94 @@
+# Independent review register — 1529 N Wieland
+Date: 2026-11-22 | Reviewer: worker-10 | **OPEN / NO FINAL ACCEPTANCE**
+
+## Status
+- Baseline: all 28 selected individual renders and 5 contact sheets inspected; 11 room decisions in [BASELINE_CRITIQUE.md](BASELINE_CRITIQUE.md).
+- Built-project research: [BENCHMARKS.md](BENCHMARKS.md), including explicit limits and critique of prime references.
+- Current source QA: [CURRENT_TILE_REGISTER.md](../material_qa/CURRENT_TILE_REGISTER.md); primary source mismatches and wet-use holds remain open.
+- Proposed A/B scorecards: initial 18 reviewed in [GATE2_REVIEW_R01.md](GATE2_REVIEW_R01.md) and [South secondary supplement](GATE2_SOUTH_SECONDARY_R01.md). Eight revised North compact / South secondary proposals have now been rescored in [REVISION_REVIEW_R02.md](REVISION_REVIEW_R02.md), all REVISE. No PASS has been issued. All native/technical/final gates remain open.
+- New intake awaiting its own scores: North secondary r03, powder rooms r02 and South Bath 4 r03. The retired Carved Burgundy proposal remains historically REJECT; that verdict and its 6.250 score do not transfer to the new Terra B. Matrix entries below identify the exact latest reviewed revision, not automatic acceptance of the newest producer file.
+- Revised native before/after views: NOT RECEIVED.
+- External OpenAI Deep Research: STARTED / PENDING REPORT, per prime's latest update. No report received or reconciled.
+- Prime authorization for final signoff/worker finish: NOT RECEIVED.
+
+## Rubric
+The controlling rubric is [REVIEW_GATES.md](../../REVIEW_GATES.md), not a substituted critic threshold.
+
+| Code | Dimension | Weight |
+|---|---|---:|
+| H | Material hierarchy / restraint | 20% |
+| C | Architectural coherence / unit identity | 15% |
+| A | Authenticity / tactile richness | 15% |
+| L | Layout / scale / joints / edges / niche | 15% |
+| P | Color / reflectance / retained finishes | 10% |
+| I | Light / ambience / photographic quality | 10% |
+| T | Maintenance / wet or floor suitability / constructability | 10% |
+| D | Distinctive, lasting character | 5% |
+
+Weighted score = 0.20H + 0.15C + 0.15A + 0.15L + 0.10P + 0.10I + 0.10T + 0.05D.
+Target ≥8.5/10, no criterion <7/10, and no unresolved critical construction issue. Do not round up a sub-threshold score.
+
+Document-stage scores evaluate the submitted design evidence and must be labelled provisional. They cannot establish physical color, relief, wet performance or native appearance. Missing information is recorded explicitly; NR means not reviewable, not zero. A final score requires actual native views and technical evidence.
+
+**PASS:** the particular gate's evidence is adequate and the exact reviewed revision meets it. A document-stage advancement is never final native/owner acceptance.
+**REVISE:** an actionable correction can make the scheme reviewable or acceptable.
+**REJECT:** the submitted direction conflicts with retained constraints or the target hierarchy, or remains poor after the allowed documented revisions. A high average cannot override a critical hold.
+
+## Baseline decisions
+| Room | Verdict | Reference |
+|---|---|---|
+| North primary | REVISE + source hold | Baseline section / N01,N05,N11,N13,N14 |
+| South primary | REVISE + source hold | Baseline section / S01,S05 |
+| North Bath 2 | REVISE | N02,N06 |
+| North Bath 3 | REVISE | N03,N07,N15 |
+| North Bath 4 | REVISE + fixture/niche hold | N04,N08 |
+| North main powder | REJECT current stripe composition | N09,N12 |
+| North lower powder | REVISE | N10,N16 |
+| South Bath 2 | REVISE | S02,S06 |
+| South Bath 3 | REVISE + product/configuration hold | S03,S07 |
+| South Bath 4 | REVISE + wet-use hold | S04,S08,S10,S12 |
+| South powder | REVISE | S09,S11 |
+
+## Candidate intake
+| Room | Scheme | Revision/path | Scores H/C/A/L/P/I/T/D | Weighted | Verdict |
+|---|---|---|---|---|---|
+| North Bath 2 | A | north_secondary r02 / N2-A; frozen input in Gate 2 review | 7.5/8/6.5/6.5/7.5/7/4.5/8 | 6.950 | REVISE |
+| North Bath 2 | B | north_secondary r02 / N2-B; frozen input in Gate 2 review | 8.5/7.5/7/6.5/6.5/7/4.5/6.5 | 6.975 | REVISE |
+| North Bath 3 | A | north_secondary r02 / N3-A; frozen input in Gate 2 review | 8.5/8.5/7/6.5/8.5/7/4.5/8.5 | 7.425 | REVISE |
+| North Bath 3 | B | north_secondary r02 / N3-B; frozen input in Gate 2 review | 8.5/8/6.5/6.5/7.5/7/4.5/6.5 | 7.075 | REVISE |
+| North Bath 4 | A | north_compact r04 / N4-A; REVISION_REVIEW_R02 | 8.5/6.5/7/6/6.5/6.5/6.5/6 | 6.875 | REVISE |
+| North Bath 4 | B | north_compact r04 / N4-B; complete Clay enclosure | 8.5/7.5/7/6.5/8/7/6.5/7.5 | 7.375 | REVISE |
+| North main powder | A | powder_rooms r01a / N-PW-A; frozen input in Gate 2 review | 8.5/8.5/7/6.5/7/6.5/6.5/8 | 7.400 | REVISE |
+| North main powder | B | powder_rooms r01a / retired Carved Burgundy; Terra replacement pending score | 5.5/7.5/6.5/5.5/6.5/6.5/6/6.5 | 6.250 | REJECT historical composition |
+| North lower powder | A | north_compact r04 / N-LPW-A; REVISION_REVIEW_R02 | 8.5/8/6.5/6/8.5/7/6.5/7 | 7.325 | REVISE |
+| North lower powder | B | north_compact r04 / N-LPW-B; actual Topo replacement | 8/8/7/6.5/7.5/6/6.5/7 | 7.175 | REVISE |
+| South Bath 2 | A | south_secondary r03 / S2-A; genuine square Sand face added | 8.5/8.5/7.5/6.5/7.5/7/5.5/8 | 7.475 | REVISE |
+| South Bath 2 | B | south_secondary r03 / S2-B; Jasper replaces Soreno | 8.5/8.5/7.5/6.5/7.5/7/6.5/7 | 7.525 | REVISE |
+| South Bath 3 | A | south_secondary r03 / S3-A; source/assembly holds retained | 8.5/8.5/6.5/6.5/7.5/7/5.5/7.5 | 7.300 | REVISE |
+| South Bath 3 | B | south_secondary r03 / S3-B; full Jasper vanity plane | 9/8.5/7.5/6.5/8/6.5/6.5/7 | 7.625 | REVISE |
+| South Bath 4 | A | south_bath4 r02 / S4-A; frozen input in Gate 2 review | 8.5/8.5/7/6.5/8/7/5.5/7.5 | 7.425 | REVISE |
+| South Bath 4 | B | south_bath4 r02 / S4-B; frozen input in Gate 2 review | 8/8/6.5/6/8/7/4.5/6.5 | 6.950 | REVISE + wet hold |
+| South powder | A | powder_rooms r01a / S-PW-A; frozen input in Gate 2 review | 9/8.5/7.5/6.5/8.5/7.5/6.5/7.5 | 7.800 | REVISE |
+| South powder | B | powder_rooms r01a / S-PW-B; frozen input in Gate 2 review | 8/8/6.5/6/8.5/7/6/6.5 | 7.150 | REVISE |
+
+## Review event log
+| Event | Evidence | Disposition / next action |
+|---|---|---|
+| R00, baseline | 28 individual images / 5 sheets; r01 technical report; material QA register | Written room-specific critique, no candidate PASS |
+| R01, benchmarks | Architect/hotel/RIBA/supplier project sources; original photo receipts | Comparison-only; prime's Magnolia/NKI/Corte transfer critically qualified |
+| Coordination | First interim agents message failed OWNER_TRANSITION_IN_PROGRESS; later fresh consolidated report queued after prime directive | Routing resumed; error/resolution logged in central memory |
+| External research, earlier | Prime initially reported unavailable Deep Research connector | Historical access limitation; no supplementary research substituted |
+| R02, research status | Prime subsequently reports session started | STARTED / PENDING REPORT; reconciliation not performed |
+| R03, Gate 2 intake | Fourteen actual schemes; North secondary/compact/South Bath 4 r02, powder r01a; product images and powder diagrams inspected | Weighted provisional matrix and room-specific corrections issued; no PASS, model authoring or owner selection |
+| R03, source conflicts | Producer audit revisions read before scoring; input snapshots and SHA256 retained | All Soreno floors/pan held; Cozy code revision unresolved; Bone Ribbed wet-use hold remains |
+| R04, South secondary | Actual r02 brief, factory/supplier faces, Soreno composite and Cordova evidence reviewed | Four additional REVISE scorecards issued; first-pass coverage 18/18, no PASS |
+| R04, new primary source | Cordova porcelain flyer PDF text and subsequently inspected full-page render confirm printed tile DCOF <0.39 / paver >0.60 | Source bytes/hash/page retained; reported to prime for independent QA; no typo/performance conclusion or wet-wall approval |
+| R04, narrow review audit | Read-only checker recalculated all 18 scores, compared register/scorecards and checked scope/variant claims against frozen briefs | No material discrepancy found; this checks the critique's consistency, not candidate/native/technical acceptance |
+| R05, first substantive revisions | North compact r04 three actual plates plus response; South secondary r03 response/native coordination and two new genuine faces; 15-file immutable receipt | Eight rescored REVISE; concrete composition/source gains recorded, light/photo scores unchanged until native evidence; no authoring or final authorization |
+| R05, next revised intake | North secondary r03 withdraws Soreno; powder r02 replaces rejected Carved with Terra; South Bath 4 r03 adds face/mount constraints | Independent re-review in progress; prior scores do not transfer automatically to new products |
+
+## Next review requirements
+Each producer sends exact room/scheme/revision and files; at least two verified products or explicit unresolved alternatives; 2–4 relevant built precedents; full surface extents; actual/nominal module and orientation; grout product/color/width; edges, corners and niche treatment; retained fixture/stone/wood compatibility; recommendation and budget/constructability risk without invented prices. Critic returns eight criterion scores with source-linked reasoning and a finite correction list.
+
+After written brief review, technical QA and explicit prime acceptance, visualization supplies matched native before/after room views plus close-ups, saved-file/packing verification and a material-change diff. Critic reviews those actual outputs separately. No worker finish is authorized by this register.
+

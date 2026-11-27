@@ -1,0 +1,101 @@
+{
+  "revision": "BL-R22",
+  "baseline": "BL-R21",
+  "native_source": "Cullom_Phase1_R21_Final_Property_Open_Space_Studies.blend",
+  "native_output": "Cullom_Phase1_R22_Survey_Coordination_Garage_Axis_Correction.blend",
+  "change_summary": "Corrected garage plan axes so X follows lot depth and Y follows lot width toward Oakley. New mutually exclusive R22 final-property scenes link only their selected garage option. Phase 1 root excludes both garage alternatives. R18-R21 release files are untouched.",
+  "coordinate_basis": {
+    "X": "lot depth from Cullom frontage toward rear",
+    "Y": "lot width toward Oakley side",
+    "status": "schematic local registration; not a survey coordinate transformation"
+  },
+  "garage_options": [
+    {
+      "option": "A",
+      "old_center_m": [
+        20.4908,
+        4.8768
+      ],
+      "target_center_m": [
+        23.1648,
+        7.9248
+      ],
+      "bounds_m": [
+        [
+          19.8168,
+          4.846,
+          -0.1
+        ],
+        [
+          26.5128,
+          11.0036,
+          2.65
+        ]
+      ],
+      "bounds_dimensions_m": [
+        6.696,
+        6.1576,
+        2.75
+      ],
+      "nominal_depth_ft": 20,
+      "nominal_width_ft": 12,
+      "area_sf": 240
+    },
+    {
+      "option": "B",
+      "old_center_m": [
+        21.4052,
+        3.6576
+      ],
+      "target_center_m": [
+        22.86,
+        4.7244
+      ],
+      "bounds_m": [
+        [
+          19.2072,
+          0.4264,
+          -0.1
+        ],
+        [
+          26.5128,
+          9.0224,
+          2.65
+        ]
+      ],
+      "bounds_dimensions_m": [
+        7.3056,
+        8.596,
+        2.75
+      ],
+      "nominal_depth_ft": 22,
+      "nominal_width_ft": 20,
+      "area_sf": 440
+    }
+  ],
+  "scenes": [
+    "R22 | Final property - Garage Option A axis corrected",
+    "R22 | Final property - Garage Option B axis corrected"
+  ],
+  "phase1": {
+    "scene": "01 | Phase1 Nov25 - R18 extended adjacent context",
+    "garage_A_linked": false,
+    "garage_B_linked": false
+  },
+  "source_authority": {
+    "Nov24_strategy_v2": "32.06 x 86 ft lot; options 12 x 20 and 20 x 22 ft",
+    "Nov19_plat_pdf": "retrieved and inspected, SHA-256 63127D58947989CB235D215A10049AD25C6A65FA246D399477C3B083B8BA01F4; no local EPSG:3435 registration yet",
+    "G0.6": "explicit surveyor placeholder",
+    "G0.7": "GIS-derived block exhibit, approximate / field verify"
+  },
+  "holds": [
+    "Exact survey coordinate transformation and parcel corner placement",
+    "Oakley curb cut/CDOT permit",
+    "225 SF / 15 ft circle compliance at final surveyed siting",
+    "Side/rear setbacks and 4310 N Oakley reversed-corner interpretation",
+    "Garage structure, reinforcement, lintels, roof drainage, foundations and fire separation",
+    "Overhead door track/opener headroom",
+    "Owner selection"
+  ],
+  "not_for_construction": true
+}

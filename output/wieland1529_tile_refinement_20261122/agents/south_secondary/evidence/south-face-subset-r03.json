@@ -1,0 +1,1114 @@
+{
+  "generated_utc": "2026-11-22T23:08:20.836848+00:00",
+  "status": "READ_ONLY_SOURCE_SUBSET_NOT_ACCEPTED_FINISH_EXTENTS",
+  "sources": {
+    "finish-scope-targets.json": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\visualization\\evidence\\r01\\finish-scope-targets.json",
+      "sha256": "d37edecf20bde5a39f24ca6257aa56a00f0f9a1cbf43bbe1ab7121f8c39a1571",
+      "bytes": 79848
+    },
+    "South-room-face-probe.json": {
+      "path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\visualization\\evidence\\r01\\South-room-face-probe.json",
+      "sha256": "61e8ab922ff990c450f9a23fc6a7c779bae95fd1d40cc598179478fa4f1f3269",
+      "bytes": 4888283
+    }
+  },
+  "source_blend_sha256": "fb92a759e20db449eca066be59c1e17d97fc50d450e2b5e1e934de5594831864",
+  "targets": [
+    {
+      "id": "S2_vanity_backing_wall",
+      "unit": "South",
+      "room": "Bath 2",
+      "object": "IFC | IfcWallStandardCase | 12590818",
+      "data": "IFC | IfcWallStandardCase | 12590818",
+      "axis": "X",
+      "planeCoordinateMetres": -7.442304611,
+      "normalSign": 1,
+      "originalPolygonIndices": [
+        4,
+        5
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -7.442304611206055,
+          -7.442304611206055
+        ],
+        [
+          12.299758911132812,
+          14.461934089660645
+        ],
+        [
+          8.53439998626709,
+          11.382963180541992
+        ]
+      ],
+      "materialSlots": [
+        0
+      ],
+      "assignedMaterialNames": [
+        "1529 Wieland | warm white wall fallback"
+      ],
+      "originalPolygons": [
+        {
+          "index": 4,
+          "materialSlot": 0,
+          "material": "1529 Wieland | warm white wall fallback",
+          "worldNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -7.442304611206055,
+              12.299758911132812,
+              11.382963180541992
+            ],
+            [
+              -7.442304611206055,
+              12.299758911132812,
+              8.53439998626709
+            ],
+            [
+              -7.442304611206055,
+              14.461934089660645,
+              8.53439998626709
+            ]
+          ],
+          "worldBounds": [
+            [
+              -7.442304611206055,
+              -7.442304611206055
+            ],
+            [
+              12.299758911132812,
+              14.461934089660645
+            ],
+            [
+              8.53439998626709,
+              11.382963180541992
+            ]
+          ]
+        },
+        {
+          "index": 5,
+          "materialSlot": 0,
+          "material": "1529 Wieland | warm white wall fallback",
+          "worldNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -7.442304611206055,
+              14.461934089660645,
+              11.382963180541992
+            ],
+            [
+              -7.442304611206055,
+              12.299758911132812,
+              11.382963180541992
+            ],
+            [
+              -7.442304611206055,
+              14.461934089660645,
+              8.53439998626709
+            ]
+          ],
+          "worldBounds": [
+            [
+              -7.442304611206055,
+              -7.442304611206055
+            ],
+            [
+              12.299758911132812,
+              14.461934089660645
+            ],
+            [
+              8.53439998626709,
+              11.382963180541992
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    },
+    {
+      "id": "S3_vanity_backing_wall",
+      "unit": "South",
+      "room": "Bath 3",
+      "object": "IFC | IfcWall | 10870528",
+      "data": "IFC | IfcWall | 10870528",
+      "axis": "X",
+      "planeCoordinateMetres": -1.225654602,
+      "normalSign": -1,
+      "originalPolygonIndices": [
+        133,
+        135,
+        136,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        147,
+        148,
+        199,
+        200
+      ],
+      "originalPolygonBoundsMetres": [
+        [
+          -1.2256546020507812,
+          -1.2256546020507812
+        ],
+        [
+          14.490509033203125,
+          24.77115821838379
+        ],
+        [
+          8.026399612426758,
+          11.480799674987793
+        ]
+      ],
+      "materialSlots": [
+        2,
+        3
+      ],
+      "assignedMaterialNames": [
+        "1529 Wieland | warm white wall fallback",
+        "South living | Recess-only charcoal lining"
+      ],
+      "originalPolygons": [
+        {
+          "index": 133,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              16.928909301757812
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        },
+        {
+          "index": 135,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              17.640108108520508
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        },
+        {
+          "index": 136,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              18.0465087890625
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        },
+        {
+          "index": 139,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              15.912908554077148,
+              16.928909301757812
+            ],
+            [
+              8.63599967956543,
+              11.277600288391113
+            ]
+          ]
+        },
+        {
+          "index": 140,
+          "materialSlot": 3,
+          "material": "1529 Wieland | warm white wall fallback",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              15.912908554077148,
+              16.928909301757812
+            ],
+            [
+              8.63599967956543,
+              11.277600288391113
+            ]
+          ]
+        },
+        {
+          "index": 141,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.52250862121582,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              14.8969087600708,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.8969087600708,
+              16.52250862121582
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 142,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              16.52250862121582,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              15.912908554077148,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              15.912908554077148,
+              16.928909301757812
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 143,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              16.52250862121582,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              16.928909301757812,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              16.52250862121582,
+              17.640108108520508
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 144,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              17.640108108520508,
+              18.0465087890625
+            ],
+            [
+              8.63599967956543,
+              11.277600288391113
+            ]
+          ]
+        },
+        {
+          "index": 145,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              17.640108108520508,
+              18.0465087890625
+            ],
+            [
+              8.63599967956543,
+              11.277600288391113
+            ]
+          ]
+        },
+        {
+          "index": 147,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.85930824279785,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              8.63599967956543
+            ],
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              17.640108108520508,
+              18.85930824279785
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 148,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              18.85930824279785,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              16.52250862121582,
+              8.026399612426758
+            ],
+            [
+              -1.2256546020507812,
+              17.640108108520508,
+              8.63599967956543
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              16.52250862121582,
+              18.85930824279785
+            ],
+            [
+              8.026399612426758,
+              8.63599967956543
+            ]
+          ]
+        },
+        {
+          "index": 199,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ],
+            [
+              -1.2256546020507812,
+              24.77115821838379,
+              11.480799674987793
+            ],
+            [
+              -1.2256546020507812,
+              19.062509536743164,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              24.77115821838379
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        },
+        {
+          "index": 200,
+          "materialSlot": 2,
+          "material": "South living | Recess-only charcoal lining",
+          "worldNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "worldVertices": [
+            [
+              -1.2256546020507812,
+              14.490509033203125,
+              11.480799674987793
+            ],
+            [
+              -1.2256546020507812,
+              19.062509536743164,
+              11.277600288391113
+            ],
+            [
+              -1.2256546020507812,
+              18.0465087890625,
+              11.277600288391113
+            ]
+          ],
+          "worldBounds": [
+            [
+              -1.2256546020507812,
+              -1.2256546020507812
+            ],
+            [
+              14.490509033203125,
+              19.062509536743164
+            ],
+            [
+              11.277600288391113,
+              11.480799674987793
+            ]
+          ]
+        }
+      ],
+      "acceptedFinishExtent": false,
+      "qualification": "Exact original source polygons selected by plane and facing direction. Their full bounds can extend beyond the room or above its finished ceiling; an accepted finish mask is still required."
+    }
+  ],
+  "static_records": [
+    {
+      "room": "Bath 2",
+      "container_type": "list",
+      "count": 5,
+      "first_record_keys": [
+        "name",
+        "kind",
+        "present",
+        "eligibleInActiveViewLayer",
+        "worldBounds",
+        "materials"
+      ],
+      "names": [
+        "Plumbing_Fixtures_Sink-Undermount-Lavatory-KOHLER-Verticyl_Rectangle-K-8189_0-White_4",
+        "Plumbing_Fixtures_Toilet_1_270AA_101_9",
+        "Doors_Single-Flush1_28__x_96__-_IN_UNIT_10",
+        "Casework_Countertop139_Countertop_2",
+        "Plumbing_Fixtures_Bath-Alcove-KOHLER-Underscore_Rectangle-K-1957_Not_a_Type-See_Type_Catalog_2"
+      ],
+      "records": [
+        {
+          "name": "Plumbing_Fixtures_Sink-Undermount-Lavatory-KOHLER-Verticyl_Rectangle-K-8189_0-White_4",
+          "kind": "basin",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -7.380093097686768,
+              -7.040381908416748
+            ],
+            [
+              13.974574089050293,
+              14.409588813781738
+            ],
+            [
+              8.986837387084961,
+              9.16966438293457
+            ]
+          ],
+          "materials": [
+            "MI_W1529_R_Kohler-Vitreous_China-0-White",
+            "MI_W1529_R_Kohler-Metal-CP-Polished_Chrome.001"
+          ]
+        },
+        {
+          "name": "Plumbing_Fixtures_Toilet_1_270AA_101_9",
+          "kind": "toilet",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -7.432765960693359,
+              -6.690237998962402
+            ],
+            [
+              13.296758651733398,
+              13.741215705871582
+            ],
+            [
+              8.533904075622559,
+              9.31637191772461
+            ]
+          ],
+          "materials": [
+            "Vitreous_China-American_Standard-020-White.001"
+          ]
+        },
+        {
+          "name": "Doors_Single-Flush1_28__x_96__-_IN_UNIT_10",
+          "kind": "door",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -5.95956563949585,
+              -5.78811502456665
+            ],
+            [
+              13.572930335998535,
+              14.487330436706543
+            ],
+            [
+              8.53439998626709,
+              11.074399948120117
+            ]
+          ],
+          "materials": [
+            "BM_White_Dove_-_Semi_Gloss.001",
+            "BM_White_Dove_-_Eggshell.003"
+          ]
+        },
+        {
+          "name": "Casework_Countertop139_Countertop_2",
+          "kind": "vanity",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -7.458160400390625,
+              -7.0009613037109375
+            ],
+            [
+              13.92535400390625,
+              14.458755493164062
+            ],
+            [
+              8.889999389648438,
+              9.19480037689209
+            ]
+          ],
+          "materials": [
+            "MI_W1529_C_Countertop_1_.001"
+          ]
+        },
+        {
+          "name": "Plumbing_Fixtures_Bath-Alcove-KOHLER-Underscore_Rectangle-K-1957_Not_a_Type-See_Type_Catalog_2",
+          "kind": "tub",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -7.459378242492676,
+              -5.933048725128174
+            ],
+            [
+              12.299664497375488,
+              13.112686157226562
+            ],
+            [
+              8.53439998626709,
+              9.102506637573242
+            ]
+          ],
+          "materials": [
+            "MI_W1529_C_Default.001",
+            "MI_W1529_R_Kohler-Metal-CP-Polished_Chrome.001"
+          ]
+        }
+      ]
+    },
+    {
+      "room": "Bath 3",
+      "container_type": "list",
+      "count": 5,
+      "first_record_keys": [
+        "name",
+        "kind",
+        "present",
+        "eligibleInActiveViewLayer",
+        "worldBounds",
+        "materials"
+      ],
+      "names": [
+        "Casework_Countertop122_Countertop_2",
+        "Plumbing_Fixtures_Toilet_1_270AA_101_8",
+        "Doors_Single-Flush1_28__x_96__-_IN_UNIT_15",
+        "Plumbing_Fixtures_Bath-Alcove-KOHLER-Underscore_Rectangle-K-1957_Not_a_Type-See_Type_Catalog",
+        "Plumbing_Fixtures_Sink-Undermount-Lavatory-KOHLER-Verticyl_Rectangle-K-8189_0-White_3"
+      ],
+      "records": [
+        {
+          "name": "Casework_Countertop122_Countertop_2",
+          "kind": "vanity",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -1.76129150390625,
+              -1.198822021484375
+            ],
+            [
+              16.189132690429688,
+              16.646331787109375
+            ],
+            [
+              8.889999389648438,
+              9.19480037689209
+            ]
+          ],
+          "materials": [
+            "MI_W1529_C_Countertop_1_.001"
+          ]
+        },
+        {
+          "name": "Plumbing_Fixtures_Toilet_1_270AA_101_8",
+          "kind": "toilet",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -2.3630456924438477,
+              -1.9185748100280762
+            ],
+            [
+              16.22372055053711,
+              16.966476440429688
+            ],
+            [
+              8.533904075622559,
+              9.316953659057617
+            ]
+          ],
+          "materials": [
+            "Vitreous_China-American_Standard-020-White.001"
+          ]
+        },
+        {
+          "name": "Doors_Single-Flush1_28__x_96__-_IN_UNIT_15",
+          "kind": "door",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -2.140040397644043,
+              -1.2256402969360352
+            ],
+            [
+              17.697254180908203,
+              17.86870574951172
+            ],
+            [
+              8.53439998626709,
+              11.074399948120117
+            ]
+          ],
+          "materials": [
+            "BM_White_Dove_-_Semi_Gloss.001",
+            "BM_White_Dove_-_Eggshell.003"
+          ]
+        },
+        {
+          "name": "Plumbing_Fixtures_Bath-Alcove-KOHLER-Underscore_Rectangle-K-1957_Not_a_Type-See_Type_Catalog",
+          "kind": "tub",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -3.335176467895508,
+              -2.5209004878997803
+            ],
+            [
+              16.20071792602539,
+              17.727041244506836
+            ],
+            [
+              8.53439998626709,
+              9.099658966064453
+            ]
+          ],
+          "materials": [
+            "MI_W1529_C_Default.001",
+            "MI_W1529_R_Kohler-Metal-CP-Polished_Chrome.001"
+          ]
+        },
+        {
+          "name": "Plumbing_Fixtures_Sink-Undermount-Lavatory-KOHLER-Verticyl_Rectangle-K-8189_0-White_3",
+          "kind": "basin",
+          "present": true,
+          "eligibleInActiveViewLayer": true,
+          "worldBounds": [
+            [
+              -1.7048165798187256,
+              -1.2698240280151367
+            ],
+            [
+              16.260860443115234,
+              16.600570678710938
+            ],
+            [
+              8.986837387084961,
+              9.169657707214355
+            ]
+          ],
+          "materials": [
+            "MI_W1529_R_Kohler-Vitreous_China-0-White",
+            "MI_W1529_R_Kohler-Metal-CP-Polished_Chrome.001"
+          ]
+        }
+      ]
+    }
+  ],
+  "derived_observations": [
+    {
+      "room": "Bath 2",
+      "object": "Plumbing_Fixtures_Sink-Undermount-Lavatory-KOHLER-Verticyl_Rectangle-K-8189_0-White_4",
+      "kind": "basin",
+      "signed_aabb_gap_to_v_plane_mm": 62.21151331323238,
+      "qualification": "Bounding-box relationship to an infinite source plane; not an evaluated contact/clearance or construction test."
+    },
+    {
+      "room": "Bath 2",
+      "object": "Plumbing_Fixtures_Toilet_1_270AA_101_9",
+      "kind": "toilet",
+      "signed_aabb_gap_to_v_plane_mm": 9.538650306640584,
+      "qualification": "Bounding-box relationship to an infinite source plane; not an evaluated contact/clearance or construction test."
+    },
+    {
+      "room": "Bath 2",
+      "object": "Casework_Countertop139_Countertop_2",
+      "kind": "vanity",
+      "signed_aabb_gap_to_v_plane_mm": -15.855789390625041,
+      "qualification": "Bounding-box relationship to an infinite source plane; not an evaluated contact/clearance or construction test."
+    },
+    {
+      "room": "Bath 2",
+      "object": "Plumbing_Fixtures_Bath-Alcove-KOHLER-Underscore_Rectangle-K-1957_Not_a_Type-See_Type_Catalog_2",
+      "kind": "tub",
+      "aabb_size_inches": [
+        60.09171328206701,
+        32.00872676579033,
+        22.366403594730407
+      ],
+      "qualification": "Recorded object name and source bounding box are not a verified installed product or finished tub junction."
+    },
+    {
+      "room": "Bath 3",
+      "object": "Casework_Countertop122_Countertop_2",
+      "kind": "vanity",
+      "signed_aabb_gap_to_v_plane_mm": -26.832580515625093,
+      "qualification": "Bounding-box relationship to an infinite source plane; not an evaluated contact/clearance or construction test."
+    },
+    {
+      "room": "Bath 3",
+      "object": "Plumbing_Fixtures_Toilet_1_270AA_101_8",
+      "kind": "toilet",
+      "signed_aabb_gap_to_v_plane_mm": 692.9202080280761,
+      "qualification": "Bounding-box relationship to an infinite source plane; not an evaluated contact/clearance or construction test."
+    },
+    {
+      "room": "Bath 3",
+      "object": "Plumbing_Fixtures_Bath-Alcove-KOHLER-Underscore_Rectangle-K-1957_Not_a_Type-See_Type_Catalog",
+      "kind": "tub",
+      "aabb_size_inches": [
+        32.05810944865069,
+        60.09146923155297,
+        22.25429054320328
+      ],
+      "qualification": "Recorded object name and source bounding box are not a verified installed product or finished tub junction."
+    },
+    {
+      "room": "Bath 3",
+      "object": "Plumbing_Fixtures_Sink-Undermount-Lavatory-KOHLER-Verticyl_Rectangle-K-8189_0-White_3",
+      "kind": "basin",
+      "signed_aabb_gap_to_v_plane_mm": 44.16942601513662,
+      "qualification": "Bounding-box relationship to an infinite source plane; not an evaluated contact/clearance or construction test."
+    }
+  ],
+  "limits": "Original host polygons and search envelopes are not approved room boundaries, field measurements, assembly clearances or tile cuts."
+}

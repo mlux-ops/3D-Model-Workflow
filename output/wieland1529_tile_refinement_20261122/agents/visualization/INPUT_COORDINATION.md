@@ -1,0 +1,66 @@
+# A/B input coordination — native visualization
+
+2026-11-22 · worker-11 · preparatory review r01. **Native appearance changes remain held.** This is an implementation check of the submitted design briefs, not a critic verdict, product certification, accepted scheme matrix or owner selection.
+
+**Current-revision addendum:** [REVISION_RECONCILIATION_R02.md](REVISION_RECONCILIATION_R02.md) supersedes this document's earlier proposed-product table using 34 stable review snapshots captured at 23:13 UTC. Soreno, Antracita and Carved are withdrawn from those active proposals; Chalk, Capri, Topo, Jasper and Terra require their exact new dispositions. The earlier table below remains the first-review history. Native appearance is still held; the revised critic review covers eight options and returns 8 REVISE / 0 PASS.
+
+## Evidence and authority
+
+The corrected North and South r01 models have passed the fresh read-only audits described in [NATIVE_INVENTORY.md](NATIVE_INVENTORY.md). [NATIVE_SURFACE_LAYERS.md](NATIVE_SURFACE_LAYERS.md) records contributing shader branches, physical modules and masks. [CAMERA_PARITY.md](CAMERA_PARITY.md) records all 28 selected views, including all six r02 framing overrides. [MAP_SOURCE_REVIEW.md](MAP_SOURCE_REVIEW.md) separates available bitmap evidence from manufacturer face-count claims.
+
+The additional [surface-plane-inventory.json](evidence/r01/surface-plane-inventory.json) derives 127 eligible material-slot plane groups from the already saved native polygon receipts. It opens no Blender scene. Plane groups precede procedural masks and occlusion; they are not a finished-surface takeoff or permission to replace an entire host.
+
+[ROOM_FACE_ROUTING.md](ROOM_FACE_ROUTING.md) adds fresh read-only identification of the proposed vanity backing planes, North Bath 2 niche/partial-height faces and the extended shared wall hosts. Both sequential native probes passed unchanged-source checks. Exact source polygons are identified; accepted finish/ceiling boundaries and physical edge details remain open.
+
+The critic has now issued the first complete review: **17 REVISE, North main Powder B REJECT composition, 0 PASS** across 18 proposals. [GATE2_DISPOSITION.md](GATE2_DISPOSITION.md) records the complete scorecards read and this integrator's response. An accepted Gate 2 revision, applicable candidate-specific product QA and prime acceptance are still required before any native appearance change. The material QA register read for this check was modified at 22:40 UTC and had not yet accepted the later author A/B submissions. Its older research-status sentence does not supersede prime's later instruction: **external Deep Research started; report pending**.
+
+## Nine-room implementation register
+
+The product names below identify the authors' proposals. They do not independently clear purchasing identity, use, source images, relief or construction interfaces.
+
+| Room / author revision | Proposed A/B scope | Verified native anchor | Remaining implementation decision |
+| --- | --- | --- | --- |
+| North Bath 2 — north_secondary visual brief r02 | A Cordova Avorio; B Cozy Dove on wet walls and existing niche. Bounded vanity wall proposed in Soreno Ivory. Baseline floor retained while Soreno floor evidence is held. | Copper and Sandstone niche share IFC wall 12459747; actual niche polygons are retained. Controls wall 12459687 is currently painted. Partial-height wall 15501471 must retain its existing limit. Bath 2 floor is the local Clay branch of the shared North floor shader. | Identify exact painted wet/vanity face extents; capture all niche head, sill and return faces, not only the two back polygons. Resolve exact 3D/Cozy supplied product and face data. Retain the modeled tub; source/schedule size discrepancy prevents a construction setout claim. |
+| North Bath 3 — north_secondary visual brief r02 | A Cozy Sage; B Soreno Ivory on three wet faces and the complete bounded vanity wall. Baseline floor and point-drain pan retained. | Three Emerald materials use the shower liner ending 2_3. Pan remains Ivory; corrected point drain and mixed BNX/Brushed Black Chrome hardware stay fixed. Room floor is the Grey branch of the shared North floor shader. | Identify the dry vanity face and its corners/baseboard boundary. Recompute course cuts from actual supplied body plus joint against the retained valve. Do not convert a floor test value into pan approval, add a niche or create a linear drain. |
+| North Bath 4 — north_compact layout r03 | A flat Bone horizontal on replaced wet faces; B complete Clay fitting wall with vertical Bone wet returns. Current floor and dry cabinet retained. | Existing Charcoal materials have several bounded face masks on multiple hosts; Bone floor has its own two-region shader. | Confirm the complete fitting-wall plane and existing recess faces. Retain upper painted limits and the unresolved basin/tub configuration. New drain, basin, tiled ceiling or pan is outside scope. |
+| North main Powder — powder_rooms r01a | A Plaster 2.0 Espresso; B actual Carved Burgundy mesh on the existing vanity wall only. | IFC 15803346, Camel/Wheat material, room-facing normal -Y. Wall and retained mirror finish planes coincide within about 0.004 mm model precision. | Exact A body/calibre and full faces; B real chip/sheet geometry, joint, profile and relief depth; fixed mirror/stone cut-edge detail. A nominal 8 mm catalog gauge does not prove B's maximum relief height or adhesive capacity. |
+| North Lower Powder — north_compact layout r03 | A Bone Reed; B Bottega Antracita cut from stated 1200 x 1200 stock, existing feature wall only. | Indigo Edge material and world mapping are recorded; retained stone, mirror, toilet and corrected paper holder remain locked. | Measured flanking wall limits and cut widths; full Reed face/profile; no invented 24 x 48 Antracita SKU, mirrored marks across the mirror, new floor or geometry. |
+| South Bath 2 — south_secondary r02 | A one Dust Blue back wall with Sand returns/vanity/floor; B Soreno Taupe wet/vanity walls with Sand floor. | Five Sapphire material variants include IFC 16428780, 10937080, 10889683, 16428596 and restored party wall. Local floor is the Grey branch of the shared South shader. | Assign actual W-L/W-E1/W-E2 faces before calculating blue proportion; identify complete dry V face. Resolve supplied Dust Blue code and true calibre. Sand floor needs exact application QA; Soreno is excluded from that floor. |
+| South Bath 3 — south_secondary r02 | A horizontal Cordova Avorio wet/vanity walls with Sand floor; B vertical Sand walls and square Sand floor. | Three Opal material variants have exact bounded wet masks; local floor is the Bone branch. The existing alcove tub remains. | Verify dry V face, actual source faces and Cordova 3D profile/use. The schedule drain/native tub conflict remains explicit; no shower pan, falls or quantity inference. |
+| South Bath 4 — south_bath4 r02 | A Clay wet/dry walls and level floor; B one conditional Ribbed plane, flat Bone fitting/vanity planes and Charcoal level floor. Separate Anti-Slip pan proposals remain held. | Three wall masks are known. Charcoal floor is Mix Shader.001 / Principled BSDF.002 on the shared South floor. Exact shader bounds are available; these are not the pan survey. | Identify vanity/towel-bar dry extension and actual fitting-bearing plane. Obtain separate floor/pan QA and drain-specific cut plan. Ribbed wet-use/profile hold remains. B-flat is a separate author-proposed fallback requiring recorded acceptance. |
+| South Powder — powder_rooms r01a | A Bottega Caliza 596 x 1200; B Bone Reed 598 x 1198 on the existing vanity wall only. | IFC 12384944, Earth Lines material, room-facing normal +Y. Fresh polygon evidence closes the previously missing wall-plane measurement; wall and mirror are effectively flush. | Caliza is nominally 2.9 mm thicker than the current published Earth Lines reference before adhesive/tolerances. Preserve finish plane; physical assembly remains held. Reed needs actual profile/face and cut-edge data. Retain current floor and the correct 8-inch mini towel bar. |
+
+## Finite conditions before the next native step
+
+| ID | Condition / evidence needed | Native consequence |
+| --- | --- | --- |
+| I01 | Producers revise the 17 REVISE proposals and resubmit the rejected North powder B; prime supplies the exact accepted room/scheme/revision and applicable product-QA disposition. | Freeze one accepted input manifest only after that acceptance; the current 18 proposals supply no authorization. |
+| I02 | Every new dry or formerly painted wet surface has exact existing object/slot, room-facing normal, physical boundary and retained opening list. | Extend a material only within that bounded face. Existing wet masks do not establish a whole vanity wall. |
+| I03 | Exact source asset set is accepted with image URL, hash, pixel dimensions, body represented, permitted rotations and distinct-face count. | No room photo or multi-tile swatch stretched onto one tile; no rotated/upscaled single face presented as multiple genuine faces. |
+| I04 | Body size, field joint, installed pitch, orientation and course origin are separate accepted inputs. | Preserve mesh/UV data and use material-level scale. The current imperial Cortar pitch is not automatically the proposed actual-body pitch. |
+| I05 | Floor and pan scopes have independent applicable QA and surface attribution. | Keep North Bath 2/3 held floors/pan at baseline. South proposed floors/pans do not advance merely because wall palettes advance. |
+| I06 | Actual recessed niche/return geometry is identified; unknown recesses remain unassigned. | No invented niches or filling of existing niches. Preserve sill/head/return geometry and document visible cuts. |
+| I07 | Dimensional products have profile amplitude and grout depth independently supported, with positive clearance above grout floor. | No guessed relief depth from overall tile thickness. Bump cannot certify silhouette, physical edge or substrate build-up. |
+| I08 | Mirror, stone, hardware and threshold interfaces remain on the locked source planes. | A material-only study cannot resolve a thickness conflict; no fixture relocation or wall extrusion to hide it. |
+| I09 | A/B have identical view and lighting manifests, plus any required shared full-room view. | Use fresh baseline and candidate renders at the same settings. The original 12-second gallery is contextual evidence only. |
+| I10 | Independent saved-file reopen verifies the accepted change allow-list and every protected object/material dependency. | Preserve all 85 fixture assemblies, all 9,217 objects and geometry/UV/custom-normal data. Candidate appearance acceptance remains separate. |
+| I11 | Critic reviews the actual native images and technical QA closes or explicitly dispositions remaining limits. Deep Research findings are dispositioned. | No final signoff, published package or worker finish without prime's subsequent written authorization. |
+
+## How the changes will stay bounded
+
+Each A and B derivative starts independently from the byte-identical r01 baseline. Clone only the material/dependency required for an accepted object-slot or existing shader branch. Keep every unaffected branch graph and source bitmap unchanged. New painted-to-tile extents require an explicit world-position and face-normal selection on existing surfaces; they must not broaden to another room simply because a host wall spans both. Preserve polygon material indices wherever material-level masking can express the accepted scope, so geometry fingerprints remain directly comparable.
+
+For the shared North and South floors, change only the named accepted branch and physical mapping inputs. Keep higher-priority masks and non-target branch ordering intact. The outer material name is never the room selector. Preserved floor/pan studies must be labeled as retained baseline, not quietly shown as a fully coordinated accepted finish package.
+
+A separately authorized low-resolution pilot can establish assignment, interface visibility and camera parity before the full sequential render queue. It would still be a draft if source faces or physical relief remain unresolved. No such pilot is authorized by this document.
+
+## Source briefs examined
+
+- North secondary: [NATIVE_BASELINE.md](../north_secondary/NATIVE_BASELINE.md), [Bath 2 visual brief](../north_secondary/NORTH_BATH_2_VISUAL_BRIEF.md), [Bath 3 visual brief](../north_secondary/NORTH_BATH_3_VISUAL_BRIEF.md).
+- North compact: [LAYOUT_DETAILS.md](../north_compact/LAYOUT_DETAILS.md).
+- Powder rooms: [SCHEME_MATRIX.json](../powder_rooms/SCHEME_MATRIX.json), [PRESENTATION_DIRECTION.md](../powder_rooms/PRESENTATION_DIRECTION.md), [MIRROR_EDGE_CONTROL.md](../powder_rooms/MIRROR_EDGE_CONTROL.md), [REVIEW_HANDOFF.md](../powder_rooms/REVIEW_HANDOFF.md).
+- South secondary: [SCHEMES.md](../south_secondary/SCHEMES.md), revision 02.
+- South Bath 4: [SCHEMES.md](../south_bath4/SCHEMES.md), revision 02.
+- Independent QA: [MATERIAL_CANDIDATE_QA.md](../material_qa/MATERIAL_CANDIDATE_QA.md), interim version read at the time above.
+
+This register records those revisions as observed; later critic or prime instructions can revise the accepted work queue without editing any author source file.

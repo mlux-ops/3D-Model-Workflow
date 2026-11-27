@@ -1,0 +1,123 @@
+{
+  "file": "Cullom_Phase1_R13_Context_Final.blend",
+  "sha256": "d4dd5f6030c03d27555b4968e98ab71b956cd9f931afff6a29fdff895e57b6f8",
+  "source_R12_sha256": "772e78b025f493b82099f07cccd98fa1d4000fa6f946c95a50b05849cf442b7f",
+  "scene": "01 | Phase1 Nov25 - R13 neighborhood context",
+  "legacy": "02 | Legacy Nov22 refined R03 - NOT current Phase1",
+  "cameras": {
+    "CTX01_Cullom_Street": "CTX | 01 Cullom street",
+    "CTX02_Corner": "CTX | 02 Cullom Oakley corner",
+    "CTX03_Oakley_Street": "CTX | 03 Oakley frontage",
+    "CTX04_Neighborhood_Aerial": "CTX | 04 neighborhood aerial",
+    "CTX05_Rear_Alley": "CTX | 05 rear alley relationship",
+    "CTX06_Full_Context": "CTX | 06 full 660ft context"
+  },
+  "original_cameras": {
+    "01_Exterior": "01 | Phase1 exterior corner",
+    "02_Roof": "02 | Roof enclosure and parapet",
+    "03_Kitchen": "03 | Kitchen / island",
+    "04_Stair": "04 | Helix from first floor hall",
+    "05_Living": "05 | Living and gallery",
+    "06_PrimaryBath": "06 | Primary bath and exact Kohler",
+    "07_HallBath": "07 | Bath2 double vanity",
+    "08_LL_Bath": "08 | Lower level spa vanity",
+    "09_LL_Rec": "09 | Lower level circulation",
+    "10_1F_Cutaway": "10 | First floor axonometric",
+    "11_2F_Cutaway": "11 | Second floor axonometric",
+    "12_LL_Cutaway": "12 | Lower level axonometric",
+    "13_PrimaryBedroom": "13 | Primary bedroom CAD coordination",
+    "14_Powder": "14 | Powder CAD coordination",
+    "15_PrimaryVanity": "15 | Primary vanity exact Kohler",
+    "16_PrimaryWC": "16 | Primary WC nominal proxy",
+    "17_Bedroom1": "17 | Bedroom 1",
+    "18_Bedroom2": "18 | Bedroom 2",
+    "19_Bedroom3": "19 | Bedroom 3",
+    "20_RearStair": "20 | Rear stair coordination",
+    "21_PrimaryShower": "21 | Primary shower plan geometry",
+    "22_Dining": "22 | Native dining assembly",
+    "23_KitchenFaucet": "23 | Kitchen faucet reach study"
+  },
+  "source_meshes_preserved": 699,
+  "context_meshes": 390,
+  "building_count": 185,
+  "facade_studies": 19,
+  "tree_candidates": 65,
+  "parcel_count": 114,
+  "context_collections": {
+    "terrain": "01 | Terrain - LiDAR ground interpolation and aerial underlay",
+    "roads": "02 | Street and alley surfaces - approximate ortho tracing",
+    "walks": "03 | Sidewalks curbs and parkways - approximate",
+    "near": "04 | Immediate buildings - GIS footprints and heights",
+    "far": "05 | Distant buildings - GIS massing",
+    "garages": "06 | Likely accessory buildings and garages",
+    "details": "07 | Interpreted near facade details - NOT surveyed",
+    "trees": "08 | Vegetation - 2025 aerial canopy interpretation",
+    "parcels": "09 | Parcel and registration witnesses - GIS not survey",
+    "cams": "10 | Context inspection cameras"
+  },
+  "excluded_historical_structures": [
+    567200,
+    567517
+  ],
+  "architectural_changes": "None. Existing source-dependent R12 holds preserved. TOTO native extraction still unexecuted per last receipt. No plumbing database changes.",
+  "price_estimate": 17832,
+  "initial_native_sha256": "c44e5f868791ff702da1173a20bff2df100a5b36a816e853934b2415fdf59af0",
+  "camera_refinements": {
+    "CTX01_Cullom_Street": [
+      [
+        -31,
+        13,
+        7
+      ],
+      [
+        22,
+        16,
+        16
+      ],
+      24,
+      null
+    ],
+    "CTX03_Oakley_Street": [
+      [
+        40,
+        -10,
+        6
+      ],
+      [
+        37,
+        16,
+        15
+      ],
+      18,
+      null
+    ],
+    "CTX05_Rear_Alley": [
+      [
+        120,
+        -26,
+        61
+      ],
+      [
+        55,
+        16,
+        14
+      ],
+      29,
+      null
+    ],
+    "CTX06_Full_Context": [
+      [
+        43,
+        16,
+        950
+      ],
+      [
+        43,
+        16,
+        0
+      ],
+      35,
+      1090
+    ]
+  }
+}

@@ -1,0 +1,6039 @@
+{
+  "checkedUtc": "2026-11-22T23:33:17.851735+00:00",
+  "status": "AUTHOR_RECONCILIATION_OF_INDEPENDENT_READ_ONLY_EVIDENCE_NOT_TECHNICAL_PASS",
+  "inputs": [
+    {
+      "role": "probe",
+      "file": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\visualization\\evidence\\interfaces_r01\\North-interface-probe.json",
+      "sha256": "7430a8608ebf2d5e27ef420680da2b1e20973363f8cada0095483801802d2304"
+    },
+    {
+      "role": "summary",
+      "file": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\visualization\\evidence\\interfaces_r01\\interface-summary.json",
+      "sha256": "fa42d82ac73193e69651bfa4461673ba2b6b6c37ba0dd1961a06b64d441deff1"
+    },
+    {
+      "role": "findings",
+      "file": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\visualization\\evidence\\interfaces_r01\\interface-findings.json",
+      "sha256": "fab696f929b341fa9e59e4bd9f6d49cb31787198bd3099d387e0c28f7f82f310"
+    },
+    {
+      "role": "setout",
+      "file": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\north_compact\\COMPACT_SETOUT_BASIS.json",
+      "sha256": "57ac1abce5c373d00fd2979a20121bc9a128903119335e7d7469d475ea3e1293"
+    }
+  ],
+  "sameSourceBlend": true,
+  "sourceBlendSha256": "76c80339ba316fbb772648e6f8aad220afed7f2fe2957564362a09f10caa4f3d",
+  "independentProbeStatus": "READ_ONLY_INTERFACE_PROBE_PASS",
+  "powderFlanks": {
+    "unit": "North",
+    "room": "Powder 2",
+    "leftInsideCornerX": -8.683730125427246,
+    "rightInsideCornerX": -7.645504474639893,
+    "mirrorX": [
+      -8.455400466918945,
+      -7.998199939727783
+    ],
+    "mirrorZ": [
+      -0.7365999817848206,
+      1.549399971961975
+    ],
+    "leftFlankMm": 228.32965850830078,
+    "rightFlankMm": 352.6954650878906,
+    "leftCornerIfc": "11221731",
+    "rightCornerIfc": "12635534"
+  },
+  "flankWidthDeltasMm": {
+    "viewerLeftXMaxMm": 0.0,
+    "viewerRightXMinMm": 0.0
+  },
+  "powderCeilingMinusMirrorTopMmRange": [
+    -0.00011920928955078125,
+    0.00011920928955078125
+  ],
+  "roomClosures": [
+    {
+      "unit": "North",
+      "room": "Bath 4",
+      "overheadHits": 25,
+      "overheadZ": [
+        1.6160746812820435,
+        1.616075038909912
+      ],
+      "overheadObjects": [
+        "Floors_Floor_Generic_-_1_-2__2"
+      ],
+      "floorHits": 25,
+      "floorZ": [
+        -1.5239999294281006,
+        -1.5239996910095215
+      ]
+    },
+    {
+      "unit": "North",
+      "room": "Powder 2",
+      "overheadHits": 25,
+      "overheadZ": [
+        1.5493998527526855,
+        1.5494000911712646
+      ],
+      "overheadObjects": [
+        "Ceilings_Compound_Ceiling_GWB_69"
+      ],
+      "floorHits": 25,
+      "floorZ": [
+        -1.5240000486373901,
+        -1.5239999294281006
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Bath 4",
+      "planningBounds": [
+        -13.888,
+        -11.348,
+        23.415,
+        24.939,
+        -1.524,
+        1.616
+      ],
+      "overheadGroups": [
+        {
+          "object": "Floors_Floor_Generic_-_1_-2__2",
+          "zMetres": 1.616075,
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "sampleCount": 25,
+          "sampleOrigins": [
+            [
+              -13.848,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -13.848,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -13.848,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -13.848,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -13.848,
+              24.899,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              24.899,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              24.899,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              24.899,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              24.899,
+              -0.12400000000000011
+            ]
+          ],
+          "materials": [
+            "MI_W1529_R_Gypsum_Wall_Board.002"
+          ]
+        }
+      ],
+      "floorGroups": [
+        {
+          "object": "Floors_Floor_Generic_-_10__3",
+          "zMetres": -1.524,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sampleCount": 25,
+          "sampleOrigins": [
+            [
+              -13.848,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              23.455,
+              -0.12400000000000011
+            ],
+            [
+              -13.848,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              23.816,
+              -0.12400000000000011
+            ],
+            [
+              -13.848,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              24.177,
+              -0.12400000000000011
+            ],
+            [
+              -13.848,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              24.538,
+              -0.12400000000000011
+            ],
+            [
+              -13.848,
+              24.899,
+              -0.12400000000000011
+            ],
+            [
+              -13.233,
+              24.899,
+              -0.12400000000000011
+            ],
+            [
+              -12.618000000000002,
+              24.899,
+              -0.12400000000000011
+            ],
+            [
+              -12.003000000000002,
+              24.899,
+              -0.12400000000000011
+            ],
+            [
+              -11.388000000000002,
+              24.899,
+              -0.12400000000000011
+            ]
+          ],
+          "materials": [
+            "Interior finish study | North Bath 4 | Cortar Bone Soft floor"
+          ]
+        }
+      ],
+      "floorFaceGroups": [
+        {
+          "object": "Floors_Floor_Generic_-_10__3",
+          "material": "Interior finish study | North Bath 4 | Cortar Bone Soft floor",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "count": 2,
+          "polygonIds": [
+            71,
+            80
+          ],
+          "worldBounds": [
+            [
+              -13.971267700195312,
+              -6.778730392456055
+            ],
+            [
+              14.359153747558594,
+              30.03076934814453
+            ],
+            [
+              -1.5239999294281006,
+              -1.5239999294281006
+            ]
+          ]
+        }
+      ],
+      "fixedObjects": [
+        {
+          "object": "Casework_Countertop14_Countertop",
+          "worldBounds": [
+            [
+              -12.103179931640625,
+              -11.347549438476562
+            ],
+            [
+              24.482223510742188,
+              24.939422607421875
+            ],
+            [
+              -0.9143999814987183,
+              -0.6095999479293823
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 24,
+          "polygonCount": 44
+        },
+        {
+          "object": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_22",
+          "worldBounds": [
+            [
+              -11.372940063476562,
+              -11.20149040222168
+            ],
+            [
+              23.437654495239258,
+              24.37745475769043
+            ],
+            [
+              -1.5239999294281006,
+              1.0033001899719238
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 120,
+          "polygonCount": 194
+        },
+        {
+          "object": "IFC | IfcWall | 10534415",
+          "worldBounds": [
+            [
+              -14.147904396057129,
+              -13.862154960632324
+            ],
+            [
+              14.357158660888672,
+              25.110883712768555
+            ],
+            [
+              0.10159999877214432,
+              15.241684913635254
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 199,
+          "polygonCount": 450
+        },
+        {
+          "object": "IFC | IfcWall | 16269574",
+          "worldBounds": [
+            [
+              -13.94470500946045,
+              -13.335104942321777
+            ],
+            [
+              24.86323356628418,
+              25.110883712768555
+            ],
+            [
+              -1.5240000486373901,
+              1.616075038909912
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 13,
+          "polygonCount": 22
+        },
+        {
+          "object": "IFC | IfcWallStandardCase | 10548153",
+          "worldBounds": [
+            [
+              -14.147904396057129,
+              -13.862154960632324
+            ],
+            [
+              24.51398468017578,
+              30.23596954345703
+            ],
+            [
+              0.10159999877214432,
+              2.0002501010894775
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 24,
+          "polygonCount": 48
+        },
+        {
+          "object": "IFC | IfcWallStandardCase | 18131310",
+          "worldBounds": [
+            [
+              -13.862154960632324,
+              -12.903305053710938
+            ],
+            [
+              24.51398468017578,
+              24.685434341430664
+            ],
+            [
+              -1.5240000486373901,
+              1.8287999629974365
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 8,
+          "polygonCount": 12
+        },
+        {
+          "object": "IFC | IfcWallStandardCase | 18131375",
+          "worldBounds": [
+            [
+              -13.023954391479492,
+              -12.903305053710938
+            ],
+            [
+              24.685434341430664,
+              24.939434051513672
+            ],
+            [
+              -1.5240000486373901,
+              1.8287999629974365
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 8,
+          "polygonCount": 12
+        },
+        {
+          "object": "Plumbing_Fixtures_Toilet_1_270AA_101_17",
+          "worldBounds": [
+            [
+              -12.706872940063477,
+              -12.262415885925293
+            ],
+            [
+              24.16437530517578,
+              24.906904220581055
+            ],
+            [
+              -1.5244953632354736,
+              -0.7420275807380676
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 3446,
+          "polygonCount": 3002
+        }
+      ]
+    },
+    {
+      "name": "Powder 2",
+      "planningBounds": [
+        -8.684,
+        -7.646,
+        21.188,
+        23.373,
+        -1.524,
+        1.549
+      ],
+      "overheadGroups": [
+        {
+          "object": "Ceilings_Compound_Ceiling_GWB_69",
+          "zMetres": 1.5494,
+          "normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "sampleCount": 25,
+          "sampleOrigins": [
+            [
+              -8.644,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -8.644,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -8.644,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -8.644,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -8.644,
+              23.333,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              23.333,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              23.333,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              23.333,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              23.333,
+              -0.12400000000000011
+            ]
+          ],
+          "materials": [
+            "MI_W1529_R_Gypsum_Wall_Board"
+          ]
+        }
+      ],
+      "floorGroups": [
+        {
+          "object": "Floors_Floor_Generic_-_10__3",
+          "zMetres": -1.524,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sampleCount": 25,
+          "sampleOrigins": [
+            [
+              -8.644,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              21.227999999999998,
+              -0.12400000000000011
+            ],
+            [
+              -8.644,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              21.75425,
+              -0.12400000000000011
+            ],
+            [
+              -8.644,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              22.2805,
+              -0.12400000000000011
+            ],
+            [
+              -8.644,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              22.80675,
+              -0.12400000000000011
+            ],
+            [
+              -8.644,
+              23.333,
+              -0.12400000000000011
+            ],
+            [
+              -8.4045,
+              23.333,
+              -0.12400000000000011
+            ],
+            [
+              -8.165000000000001,
+              23.333,
+              -0.12400000000000011
+            ],
+            [
+              -7.9255,
+              23.333,
+              -0.12400000000000011
+            ],
+            [
+              -7.686000000000001,
+              23.333,
+              -0.12400000000000011
+            ]
+          ],
+          "materials": [
+            "Interior finish study | North Bath 4 | Cortar Bone Soft floor"
+          ]
+        }
+      ],
+      "floorFaceGroups": [
+        {
+          "object": "Floors_Floor_Generic_-_10__3",
+          "material": "Interior finish study | North Bath 4 | Cortar Bone Soft floor",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "count": 2,
+          "polygonIds": [
+            71,
+            74
+          ],
+          "worldBounds": [
+            [
+              -13.971267700195312,
+              -4.693918228149414
+            ],
+            [
+              18.64858055114746,
+              30.03076934814453
+            ],
+            [
+              -1.5239999294281006,
+              -1.5239999294281006
+            ]
+          ]
+        }
+      ],
+      "fixedObjects": [
+        {
+          "object": "Casework_Countertop157_Countertop_2",
+          "worldBounds": [
+            [
+              -8.804367065429688,
+              -7.6391448974609375
+            ],
+            [
+              21.18816375732422,
+              21.645362854003906
+            ],
+            [
+              -0.9143999814987183,
+              -0.6095994710922241
+            ]
+          ],
+          "eligibleInActiveViewLayer": false,
+          "vertexCount": 162,
+          "polygonCount": 256
+        },
+        {
+          "object": "North Powder 2 | 18-inch flush ceiling-height mirror",
+          "worldBounds": [
+            [
+              -8.455400466918945,
+              -7.998199939727783
+            ],
+            [
+              21.182170867919922,
+              21.188169479370117
+            ],
+            [
+              -0.7365999817848206,
+              1.549399971961975
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 8,
+          "polygonCount": 6
+        },
+        {
+          "object": "Plumbing_Fixtures_Sink-Drop_In-Under_Mount-KOHLER-Iron_Plains-K-5400_Not_a_Type-See_Type_Catalog_2",
+          "worldBounds": [
+            [
+              -8.457134246826172,
+              -7.984977722167969
+            ],
+            [
+              21.219911575317383,
+              21.620136260986328
+            ],
+            [
+              -0.761017918586731,
+              -0.5982227921485901
+            ]
+          ],
+          "eligibleInActiveViewLayer": false,
+          "vertexCount": 1064,
+          "polygonCount": 1203
+        },
+        {
+          "object": "Plumbing_Fixtures_Toilet_1_270AA_101_15",
+          "worldBounds": [
+            [
+              -8.459823608398438,
+              -8.015366554260254
+            ],
+            [
+              22.59352684020996,
+              23.336055755615234
+            ],
+            [
+              -1.5244953632354736,
+              -0.7420275807380676
+            ]
+          ],
+          "eligibleInActiveViewLayer": true,
+          "vertexCount": 3446,
+          "polygonCount": 3002
+        }
+      ]
+    }
+  ],
+  "assemblies": [
+    {
+      "room": "Bath 4",
+      "assemblyId": "north-3-16",
+      "name": "Ecostat S thermostatic trim",
+      "sku": "15757701",
+      "legacyHost": "IFC | IfcWall | 16275500",
+      "legacyPoint": [
+        -13.406,
+        23.41543,
+        -0.424
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Bath 4 | 15757701 | Circular escutcheon",
+          "worldBounds": [
+            [
+              -13.45460033416748,
+              -13.304600715637207
+            ],
+            [
+              24.505565643310547,
+              24.513565063476562
+            ],
+            [
+              -0.379800021648407,
+              -0.2298000454902649
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18131310",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.001",
+                "point": [
+                  -13.379600524902344,
+                  24.51398468017578,
+                  -0.30480003356933594
+                ],
+                "worldNormal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.0044193267822265625
+              }
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "source_tile_plane_19",
+              "object": "IFC | IfcWallStandardCase | 18131310",
+              "axis": "Y",
+              "planeCoordinateMetres": 24.51398468017578,
+              "normalSign": -1,
+              "signedRangeMetres": [
+                0.00041961669921875,
+                0.008419036865234375
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.452520370483398,
+                  -13.306680679321289
+                ],
+                [
+                  24.513565063476562,
+                  24.513565063476562
+                ],
+                [
+                  -0.3777194619178772,
+                  -0.23188060522079468
+                ]
+              ],
+              "nearestVertexCount": 48
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 15757701 | Rounded control body",
+          "worldBounds": [
+            [
+              -13.41260051727295,
+              -13.346600532531738
+            ],
+            [
+              24.47356414794922,
+              24.50656509399414
+            ],
+            [
+              -0.3378000259399414,
+              -0.27180004119873047
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18131310",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.001",
+                "point": [
+                  -13.379600524902344,
+                  24.51398468017578,
+                  -0.30480003356933594
+                ],
+                "worldNormal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.023920059204101562
+              }
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "source_tile_plane_19",
+              "object": "IFC | IfcWallStandardCase | 18131310",
+              "axis": "Y",
+              "planeCoordinateMetres": 24.51398468017578,
+              "normalSign": -1,
+              "signedRangeMetres": [
+                0.007419586181640625,
+                0.0404205322265625
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.412280082702637,
+                  -13.34692096710205
+                ],
+                [
+                  24.50656509399414,
+                  24.50656509399414
+                ],
+                [
+                  -0.3374793529510498,
+                  -0.27212071418762207
+                ]
+              ],
+              "nearestVertexCount": 48
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 15757701 | Low-profile grip",
+          "worldBounds": [
+            [
+              -13.389100074768066,
+              -13.370100975036621
+            ],
+            [
+              24.46456527709961,
+              24.481565475463867
+            ],
+            [
+              -0.31880003213882446,
+              -0.2688000202178955
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18131310",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.001",
+                "point": [
+                  -13.379600524902344,
+                  24.51398468017578,
+                  -0.29380002617836
+                ],
+                "worldNormal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.04092025384306908
+              }
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "source_tile_plane_19",
+              "object": "IFC | IfcWallStandardCase | 18131310",
+              "axis": "Y",
+              "planeCoordinateMetres": 24.51398468017578,
+              "normalSign": -1,
+              "signedRangeMetres": [
+                0.03241920471191406,
+                0.049419403076171875
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.385100364685059,
+                  -13.374100685119629
+                ],
+                [
+                  24.481565475463867,
+                  24.481565475463867
+                ],
+                [
+                  -0.3148000240325928,
+                  -0.2728000283241272
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "room": "Bath 4",
+      "assemblyId": "north-3-17",
+      "name": "Trio/Quattro diverter trim",
+      "sku": "04232700",
+      "legacyHost": "IFC | IfcWall | 16275500",
+      "legacyPoint": [
+        -13.406,
+        23.41543,
+        -0.199
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Bath 4 | 04232700 | Circular escutcheon",
+          "worldBounds": [
+            [
+              -13.422600746154785,
+              -13.336600303649902
+            ],
+            [
+              24.505565643310547,
+              24.513565063476562
+            ],
+            [
+              -0.09380003809928894,
+              -0.007800012826919556
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18131310",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.001",
+                "point": [
+                  -13.379600524902344,
+                  24.51398468017578,
+                  -0.05080002546310425
+                ],
+                "worldNormal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.0044193267822265625
+              }
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "source_tile_plane_19",
+              "object": "IFC | IfcWallStandardCase | 18131310",
+              "axis": "Y",
+              "planeCoordinateMetres": 24.51398468017578,
+              "normalSign": -1,
+              "signedRangeMetres": [
+                0.00041961669921875,
+                0.008419036865234375
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.420519828796387,
+                  -13.3386812210083
+                ],
+                [
+                  24.513565063476562,
+                  24.513565063476562
+                ],
+                [
+                  -0.09171946346759796,
+                  -0.009880587458610535
+                ]
+              ],
+              "nearestVertexCount": 48
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 04232700 | Rounded control body",
+          "worldBounds": [
+            [
+              -13.402600288391113,
+              -13.356600761413574
+            ],
+            [
+              24.47356414794922,
+              24.50656509399414
+            ],
+            [
+              -0.07380002737045288,
+              -0.027800023555755615
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18131310",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.001",
+                "point": [
+                  -13.379600524902344,
+                  24.51398468017578,
+                  -0.05080002546310425
+                ],
+                "worldNormal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.023920059204101562
+              }
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "source_tile_plane_19",
+              "object": "IFC | IfcWallStandardCase | 18131310",
+              "axis": "Y",
+              "planeCoordinateMetres": 24.51398468017578,
+              "normalSign": -1,
+              "signedRangeMetres": [
+                0.007419586181640625,
+                0.0404205322265625
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.4022798538208,
+                  -13.356921195983887
+                ],
+                [
+                  24.50656509399414,
+                  24.50656509399414
+                ],
+                [
+                  -0.07347933948040009,
+                  -0.02812071144580841
+                ]
+              ],
+              "nearestVertexCount": 48
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 04232700 | Low-profile grip",
+          "worldBounds": [
+            [
+              -13.389100074768066,
+              -13.370100975036621
+            ],
+            [
+              24.46456527709961,
+              24.481565475463867
+            ],
+            [
+              -0.06480002403259277,
+              -0.014800027012825012
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18131310",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.001",
+                "point": [
+                  -13.379600524902344,
+                  24.51398468017578,
+                  -0.03980002552270889
+                ],
+                "worldNormal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.04092026129364967
+              }
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "source_tile_plane_19",
+              "object": "IFC | IfcWallStandardCase | 18131310",
+              "axis": "Y",
+              "planeCoordinateMetres": 24.51398468017578,
+              "normalSign": -1,
+              "signedRangeMetres": [
+                0.03241920471191406,
+                0.049419403076171875
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.385100364685059,
+                  -13.374100685119629
+                ],
+                [
+                  24.481565475463867,
+                  24.481565475463867
+                ],
+                [
+                  -0.06080003082752228,
+                  -0.018800020217895508
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "room": "Bath 4",
+      "assemblyId": "north-3-18",
+      "name": "Shower arm and escutcheon",
+      "sku": "04186703",
+      "legacyHost": "IFC | IfcWall | 16275500",
+      "legacyPoint": [
+        -13.406,
+        23.41543,
+        0.636
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Bath 4 | 04186703 | Round wall flange",
+          "worldBounds": [
+            [
+              -13.437000274658203,
+              -13.375
+            ],
+            [
+              23.415433883666992,
+              23.422433853149414
+            ],
+            [
+              0.47700005769729614,
+              0.5390000939369202
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 10534415",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 137,
+                "materialSlot": 1,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.003",
+                "point": [
+                  -13.862154960632324,
+                  23.418933868408203,
+                  0.5080000758171082
+                ],
+                "worldNormal": [
+                  1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.45615482330322266
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.406000137329102,
+                  23.415433883666992,
+                  0.5080000758171082
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.0034999847412109375
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                -3.3300651125500735e-10,
+                0.006999969149415364
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.435005187988281,
+                  -13.376995086669922
+                ],
+                [
+                  23.415433883666992,
+                  23.415433883666992
+                ],
+                [
+                  0.4789956212043762,
+                  0.5370045304298401
+                ]
+              ],
+              "nearestVertexCount": 48
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 04186703 | Curved shower arm",
+          "worldBounds": [
+            [
+              -13.416999816894531,
+              -13.395000457763672
+            ],
+            [
+              23.41943359375,
+              23.653390884399414
+            ],
+            [
+              0.46532100439071655,
+              0.5190080404281616
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 10534415",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 137,
+                "materialSlot": 1,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.003",
+                "point": [
+                  -13.862154960632324,
+                  23.53641128540039,
+                  0.4921645224094391
+                ],
+                "worldNormal": [
+                  1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.45615482330322266
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.406000137329102,
+                  23.415433883666992,
+                  0.4921645224094391
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.12097740173339844
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                0.003999709750001301,
+                0.23795700039941536
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.416999816894531,
+                  -13.395000457763672
+                ],
+                [
+                  23.41943359375,
+                  23.41943359375
+                ],
+                [
+                  0.4975384473800659,
+                  0.5184617042541504
+                ]
+              ],
+              "nearestVertexCount": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "room": "Bath 4",
+      "assemblyId": "north-3-19",
+      "name": "Croma Select S 180",
+      "sku": "04388700",
+      "legacyHost": "North Bath 4 | 04186703 | Curved shower arm",
+      "legacyPoint": [
+        -13.406,
+        23.64403,
+        0.579
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Bath 4 | 04388700 | Shaped spray housing",
+          "worldBounds": [
+            [
+              -13.49966049194336,
+              -13.312339782714844
+            ],
+            [
+              23.550373077392578,
+              23.737693786621094
+            ],
+            [
+              0.45100006461143494,
+              0.4800000488758087
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 10534415",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 137,
+                "materialSlot": 1,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.003",
+                "point": [
+                  -13.862154960632324,
+                  23.644033432006836,
+                  0.4655000567436218
+                ],
+                "worldNormal": [
+                  1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.45615482330322266
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.406000137329102,
+                  23.415433883666992,
+                  0.4655000567436218
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.22859956324100494
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 04388700 | Inset face",
+          "worldBounds": [
+            [
+              -13.496160507202148,
+              -13.315839767456055
+            ],
+            [
+              23.55387306213379,
+              23.734193801879883
+            ],
+            [
+              0.45030006766319275,
+              0.4523000419139862
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 10534415",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 137,
+                "materialSlot": 1,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.003",
+                "point": [
+                  -13.862154960632324,
+                  23.644033432006836,
+                  0.4513000547885895
+                ],
+                "worldNormal": [
+                  1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.45615482330322266
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.406000137329102,
+                  23.415433883666992,
+                  0.4513000547885895
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.22859953343868256
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 04388700 | Ball joint collar",
+          "worldBounds": [
+            [
+              -13.420952796936035,
+              -13.391047477722168
+            ],
+            [
+              23.62908172607422,
+              23.658985137939453
+            ],
+            [
+              0.4800000488758087,
+              0.5
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 10534415",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 137,
+                "materialSlot": 1,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.003",
+                "point": [
+                  -13.862154960632324,
+                  23.644033432006836,
+                  0.49000000953674316
+                ],
+                "worldNormal": [
+                  1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.45615482330322266
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.406000137329102,
+                  23.415433883666992,
+                  0.49000000953674316
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.22859954833984375
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 04388700 | Distinct silicone spray outlets",
+          "worldBounds": [
+            [
+              -13.490028381347656,
+              -13.321971893310547
+            ],
+            [
+              23.55965232849121,
+              23.728416442871094
+            ],
+            [
+              0.447500079870224,
+              0.45030006766319275
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 10534415",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 137,
+                "materialSlot": 1,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.003",
+                "point": [
+                  -13.862154960632324,
+                  23.64403533935547,
+                  0.4489000737667084
+                ],
+                "worldNormal": [
+                  1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.4561547636985779
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 4,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.406000137329102,
+                  23.415433883666992,
+                  0.4489000737667084
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.22860145568847656
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        }
+      ]
+    },
+    {
+      "room": "Bath 4",
+      "assemblyId": "north-3-20",
+      "name": "Rainfinity 130, 500 shelf/outlet and Isiflex hose",
+      "sku": "26864701 + 26843701 + 28276703",
+      "legacyHost": "IFC | IfcWallStandardCase | 16072876",
+      "legacyPoint": [
+        -13.88756,
+        23.96,
+        -0.224
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Bath 4 | 26864701 + 26843701 + 28276703 | 500 mm wall holder and shelf",
+          "worldBounds": [
+            [
+              -13.652901649475098,
+              -13.157902717590332
+            ],
+            [
+              23.418447494506836,
+              23.524446487426758
+            ],
+            [
+              -0.3118000030517578,
+              -0.29580000042915344
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 16072876",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 1,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.002",
+                "point": [
+                  -13.887555122375488,
+                  23.471446990966797,
+                  -0.30379998683929443
+                ],
+                "worldNormal": [
+                  1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.48215290904045105
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 7,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.405402183532715,
+                  23.415433883666992,
+                  -0.30379998683929443
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.05601310729980469
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                0.0030136105068372387,
+                0.10901260342675911
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.647902488708496,
+                  -13.162901878356934
+                ],
+                [
+                  23.418447494506836,
+                  23.418447494506836
+                ],
+                [
+                  -0.3068000078201294,
+                  -0.30079999566078186
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 26864701 + 26843701 + 28276703 | Water outlet backing",
+          "worldBounds": [
+            [
+              -13.458901405334473,
+              -13.351902961730957
+            ],
+            [
+              23.415447235107422,
+              23.434446334838867
+            ],
+            [
+              -0.3288000226020813,
+              -0.25780001282691956
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 16072876",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 1,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.002",
+                "point": [
+                  -13.887555122375488,
+                  23.424945831298828,
+                  -0.2933000326156616
+                ],
+                "worldNormal": [
+                  1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.48215290904045105
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 7,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.405402183532715,
+                  23.415433883666992,
+                  -0.2933000326156616
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.009511948563158512
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                1.3351107423176245e-05,
+                0.01901245083886849
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -13.457501411437988,
+                  -13.353302955627441
+                ],
+                [
+                  23.415447235107422,
+                  23.415447235107422
+                ],
+                [
+                  -0.3274000287055969,
+                  -0.25920000672340393
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 26864701 + 26843701 + 28276703 | Outlet and holder",
+          "worldBounds": [
+            [
+              -13.266400337219238,
+              -13.228402137756348
+            ],
+            [
+              23.462446212768555,
+              23.527446746826172
+            ],
+            [
+              -0.3237999975681305,
+              -0.2857999801635742
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 7,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.247401237487793,
+                  23.415433883666992,
+                  -0.30479997396469116
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.07951164245605469
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 26864701 + 26843701 + 28276703 | Handset grip",
+          "worldBounds": [
+            [
+              -13.260388374328613,
+              -13.234414100646973
+            ],
+            [
+              23.512619018554688,
+              23.566171646118164
+            ],
+            [
+              -0.3883357048034668,
+              -0.2065565586090088
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 7,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.247401237487793,
+                  23.415433883666992,
+                  -0.2974461317062378
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.12396050244569778
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 26864701 + 26843701 + 28276703 | Shaped spray housing",
+          "worldBounds": [
+            [
+              -13.31240177154541,
+              -13.182400703430176
+            ],
+            [
+              23.49933624267578,
+              23.59804916381836
+            ],
+            [
+              -0.2525222897529602,
+              -0.15523095428943634
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.247401237487793,
+                  23.415433883666992,
+                  -0.20387661457061768
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.13325880467891693
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 26864701 + 26843701 + 28276703 | Inset face",
+          "worldBounds": [
+            [
+              -13.3089017868042,
+              -13.185900688171387
+            ],
+            [
+              23.508974075317383,
+              23.597497940063477
+            ],
+            [
+              -0.252001017332077,
+              -0.16517049074172974
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.247401237487793,
+                  23.415433883666992,
+                  -0.20858575403690338
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.1378021240234375
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 26864701 + 26843701 + 28276703 | Ball joint collar",
+          "worldBounds": [
+            [
+              -13.26235294342041,
+              -13.232449531555176
+            ],
+            [
+              23.518400192260742,
+              23.55070686340332
+            ],
+            [
+              -0.20558667182922363,
+              -0.17336416244506836
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.247401237487793,
+                  23.415433883666992,
+                  -0.189475417137146
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.11911962926387787
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 26864701 + 26843701 + 28276703 | Distinct silicone spray outlets",
+          "worldBounds": [
+            [
+              -13.306220054626465,
+              -13.188580513000488
+            ],
+            [
+              23.511838912963867,
+              23.597618103027344
+            ],
+            [
+              -0.25220197439193726,
+              -0.16803023219108582
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.247400283813477,
+                  23.415433883666992,
+                  -0.21011610329151154
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.1392955631017685
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 26864701 + 26843701 + 28276703 | Flexible hose with lazy loop",
+          "worldBounds": [
+            [
+              -13.61794376373291,
+              -13.186963081359863
+            ],
+            [
+              23.49045181274414,
+              23.563688278198242
+            ],
+            [
+              -0.9161759614944458,
+              -0.32280001044273376
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 16072876",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 1,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall.002",
+                "point": [
+                  -13.887555122375488,
+                  23.527069091796875,
+                  -0.619488000869751
+                ],
+                "worldNormal": [
+                  1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.48510172963142395
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 7,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -13.402453422546387,
+                  23.415433883666992,
+                  -0.619488000869751
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.11163519322872162
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        }
+      ]
+    },
+    {
+      "room": "Bath 4",
+      "assemblyId": "north-3-26",
+      "name": "square rail",
+      "sku": "41747700",
+      "legacyHost": "IFC | IfcWallStandardCase | 18140004",
+      "legacyPoint": [
+        -11.97,
+        24.93943,
+        -0.25
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Bath 4 | 41747700 | Flat wall mount 1",
+          "worldBounds": [
+            [
+              -12.219402313232422,
+              -12.18840217590332
+            ],
+            [
+              23.41456413269043,
+              23.42556381225586
+            ],
+            [
+              -0.26600000262260437,
+              -0.23399999737739563
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -12.203902244567871,
+                  23.415433883666992,
+                  -0.25
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.0046291351318359375
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                -0.0008697513095690113,
+                0.010129928255860676
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -12.21770191192627,
+                  -12.190102577209473
+                ],
+                [
+                  23.41456413269043,
+                  23.41456413269043
+                ],
+                [
+                  -0.26429998874664307,
+                  -0.23569999635219574
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 41747700 | Flat wall mount 2",
+          "worldBounds": [
+            [
+              -12.844402313232422,
+              -12.81340217590332
+            ],
+            [
+              23.41456413269043,
+              23.42556381225586
+            ],
+            [
+              -0.26600000262260437,
+              -0.23399999737739563
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -12.828902244567871,
+                  23.415433883666992,
+                  -0.25
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.00462913466617465
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                -0.0008697513095690113,
+                0.010129928255860676
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -12.84270191192627,
+                  -12.815102577209473
+                ],
+                [
+                  23.41456413269043,
+                  23.41456413269043
+                ],
+                [
+                  -0.26429998874664307,
+                  -0.23569999635219574
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 41747700 | Return 1",
+          "worldBounds": [
+            [
+              -12.210902214050293,
+              -12.19690227508545
+            ],
+            [
+              23.42156410217285,
+              23.474563598632812
+            ],
+            [
+              -0.257999986410141,
+              -0.24199999868869781
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -12.203902244567871,
+                  23.415433883666992,
+                  -0.25
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.03262901306152344
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                0.006130218172852864,
+                0.0591297146328138
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -12.209502220153809,
+                  -12.198302268981934
+                ],
+                [
+                  23.42156410217285,
+                  23.42156410217285
+                ],
+                [
+                  -0.2565999925136566,
+                  -0.2433999925851822
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 41747700 | Return 2",
+          "worldBounds": [
+            [
+              -12.835902214050293,
+              -12.82190227508545
+            ],
+            [
+              23.42156410217285,
+              23.474563598632812
+            ],
+            [
+              -0.257999986410141,
+              -0.24199999868869781
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -12.828902244567871,
+                  23.415433883666992,
+                  -0.25
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.03262901306152344
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                0.006130218172852864,
+                0.0591297146328138
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -12.834502220153809,
+                  -12.823302268981934
+                ],
+                [
+                  23.42156410217285,
+                  23.42156410217285
+                ],
+                [
+                  -0.2565999925136566,
+                  -0.2433999925851822
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 41747700 | Straight flat rail",
+          "worldBounds": [
+            [
+              -12.828902244567871,
+              -12.203902244567871
+            ],
+            [
+              23.466064453125,
+              23.483062744140625
+            ],
+            [
+              -0.2574999928474426,
+              -0.24250000715255737
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -12.516402244567871,
+                  23.415433883666992,
+                  -0.25
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.059129711240530014
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        }
+      ]
+    },
+    {
+      "room": "Bath 4",
+      "assemblyId": "north-3-27",
+      "name": "square ring",
+      "sku": "41754700",
+      "legacyHost": "IFC | IfcWallStandardCase | 16275464",
+      "legacyPoint": [
+        -11.34755,
+        24.58,
+        -0.28
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Bath 4 | 41754700 | Flat wall mount 1",
+          "worldBounds": [
+            [
+              -11.358553886413574,
+              -11.347554206848145
+            ],
+            [
+              24.644100189208984,
+              24.675098419189453
+            ],
+            [
+              -0.11759999394416809,
+              -0.08559998869895935
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 16275464",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 31,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -11.347554206848145,
+                  24.65959930419922,
+                  -0.10159999132156372
+                ],
+                "worldNormal": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.005499839782714844
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18140004",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 1,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -11.35305404663086,
+                  24.939434051513672,
+                  -0.10159999132156372
+                ],
+                "worldNormal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.2798347771167755
+              }
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_22",
+                "kind": "door",
+                "evaluatedPolygonIndex": 80,
+                "materialSlot": 0,
+                "material": "BM_White_Dove_-_Semi_Gloss",
+                "point": [
+                  -11.35305404663086,
+                  24.37745475769043,
+                  -0.10159999132156372
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.28214454650878906
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Bath 4 | 41754700 | Open towel loop",
+          "worldBounds": [
+            [
+              -11.401766777038574,
+              -11.347554206848145
+            ],
+            [
+              24.55571937561035,
+              24.759796142578125
+            ],
+            [
+              -0.28508466482162476,
+              -0.09443831443786621
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 16275464",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 31,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -11.347554206848145,
+                  24.657756805419922,
+                  -0.18976148962974548
+                ],
+                "worldNormal": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.027106285095214844
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18140004",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 1,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -11.37466049194336,
+                  24.939434051513672,
+                  -0.18976148962974548
+                ],
+                "worldNormal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "distanceMetres": 0.28167724609375
+              }
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        }
+      ]
+    },
+    {
+      "room": "Bath 4",
+      "assemblyId": "north-3-28",
+      "name": "spare",
+      "sku": "41756700",
+      "legacyHost": "IFC | IfcWallStandardCase | 18140004",
+      "legacyPoint": [
+        -12.25,
+        24.93943,
+        -0.89
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Bath 4 | 41756700 | Flat wall mount 1",
+          "worldBounds": [
+            [
+              -11.795302391052246,
+              -11.764302253723145
+            ],
+            [
+              23.41456413269043,
+              23.42556381225586
+            ],
+            [
+              -0.9059999585151672,
+              -0.8740000128746033
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 16275464",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 33,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -11.347554206848145,
+                  23.420063018798828,
+                  -0.8899999856948853
+                ],
+                "worldNormal": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.4322481155395508
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -11.779802322387695,
+                  23.415433883666992,
+                  -0.8899999856948853
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.00462913466617465
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                -0.0008697513095690113,
+                0.010129928255860676
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -11.793601989746094,
+                  -11.766002655029297
+                ],
+                [
+                  23.41456413269043,
+                  23.41456413269043
+                ],
+                [
+                  -0.9042999744415283,
+                  -0.8756999969482422
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        },
+        {
+          "object": "North Bath 4 | 41756700 | Upright spare-roll arm",
+          "worldBounds": [
+            [
+              -11.78650188446045,
+              -11.773102760314941
+            ],
+            [
+              23.41456413269043,
+              23.48579216003418
+            ],
+            [
+              -0.8983606696128845,
+              -0.8039999604225159
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "Doors_Single-Flush1_30__x_96__-_IN_UNIT_22",
+                "kind": "door",
+                "evaluatedPolygonIndex": 30,
+                "materialSlot": 0,
+                "material": "BM_White_Dove_-_Semi_Gloss",
+                "point": [
+                  -11.372940063476562,
+                  23.450178146362305,
+                  -0.8511803150177002
+                ],
+                "worldNormal": [
+                  -0.9999999403953552,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.4068622291088104
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 16275500",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "Interior finish study | North Bath 4 | Cortar Charcoal wall",
+                "point": [
+                  -11.779802322387695,
+                  23.415433883666992,
+                  -0.8511803150177002
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.0347442589700222
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "N4_existing_fitting_wall_host",
+              "object": "IFC | IfcWall | 16275500",
+              "axis": "Y",
+              "planeCoordinateMetres": 23.415433884,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                -0.0008697513095690113,
+                0.07035827603418099
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -11.78650188446045,
+                  -11.773102760314941
+                ],
+                [
+                  23.41456413269043,
+                  23.41456413269043
+                ],
+                [
+                  -0.8963720798492432,
+                  -0.8836278915405273
+                ]
+              ],
+              "nearestVertexCount": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "room": "Powder 2",
+      "assemblyId": "north-5-32",
+      "name": "square ring",
+      "sku": "41784340",
+      "legacyHost": "IFC | IfcWall | 12635534",
+      "legacyPoint": [
+        -7.6455,
+        21.73,
+        -0.36
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Powder 2 | 41784340 | Flat wall mount 1",
+          "worldBounds": [
+            [
+              -7.6565046310424805,
+              -7.645504474639893
+            ],
+            [
+              21.714500427246094,
+              21.745498657226562
+            ],
+            [
+              -0.3760000169277191,
+              -0.3440000116825104
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 12635534",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -7.645504474639893,
+                  21.729999542236328,
+                  -0.36000001430511475
+                ],
+                "worldNormal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.005500316619873047
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Powder 2 | 41784340 | Open towel loop",
+          "worldBounds": [
+            [
+              -7.699700355529785,
+              -7.645504474639893
+            ],
+            [
+              21.6251163482666,
+              21.831138610839844
+            ],
+            [
+              -0.5434302687644958,
+              -0.35285714268684387
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 12635534",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -7.645504474639893,
+                  21.728126525878906,
+                  -0.44814372062683105
+                ],
+                "worldNormal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.02709818072617054
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        }
+      ]
+    },
+    {
+      "room": "Powder 2",
+      "assemblyId": "north-5-33",
+      "name": "shelf roll",
+      "sku": "41789340",
+      "legacyHost": "IFC | IfcWall | 12635534",
+      "legacyPoint": [
+        -7.6455,
+        22.83,
+        -0.86
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Powder 2 | 41789340 | Flat wall mount 1",
+          "worldBounds": [
+            [
+              -7.656806468963623,
+              -7.645806312561035
+            ],
+            [
+              22.81450080871582,
+              22.84549903869629
+            ],
+            [
+              -0.8759999871253967,
+              -0.8440000414848328
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 12635534",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -7.645504474639893,
+                  22.829999923706055,
+                  -0.8600000143051147
+                ],
+                "worldNormal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.005801677703857422
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Powder 2 | 41789340 | Open tissue arm",
+          "worldBounds": [
+            [
+              -7.742785930633545,
+              -7.645806312561035
+            ],
+            [
+              22.7239990234375,
+              22.842430114746094
+            ],
+            [
+              -0.8663721084594727,
+              -0.8536279201507568
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 12635534",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -7.645504474639893,
+                  22.783214569091797,
+                  -0.8600000143051147
+                ],
+                "worldNormal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.04879141226410866
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Powder 2 | 41789340 | Retaining end",
+          "worldBounds": [
+            [
+              -7.7428059577941895,
+              -7.724806308746338
+            ],
+            [
+              22.719999313354492,
+              22.7239990234375
+            ],
+            [
+              -0.8690000176429749,
+              -0.8510000109672546
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 12635534",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -7.645504474639893,
+                  22.722000122070312,
+                  -0.8600000143051147
+                ],
+                "worldNormal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.0883016586303711
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Powder 2 | 41789340 | Small upper shelf",
+          "worldBounds": [
+            [
+              -7.739806175231934,
+              -7.652806282043457
+            ],
+            [
+              22.707000732421875,
+              22.8489990234375
+            ],
+            [
+              -0.8210000395774841,
+              -0.8140000104904175
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 12635534",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -7.645504474639893,
+                  22.777999877929688,
+                  -0.8174999952316284
+                ],
+                "worldNormal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.050801753997802734
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        }
+      ]
+    },
+    {
+      "room": "Powder 2",
+      "assemblyId": "north-5-34",
+      "name": "dish",
+      "sku": "41746340",
+      "legacyHost": "IFC | IfcWallStandardCase | 18798112",
+      "legacyPoint": [
+        -7.87,
+        21.18817,
+        -0.45
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Powder 2 | 41746340 | Flat wall mount 1",
+          "worldBounds": [
+            [
+              -7.885499954223633,
+              -7.854499816894531
+            ],
+            [
+              21.18817138671875,
+              21.19917106628418
+            ],
+            [
+              -0.4659999907016754,
+              -0.4339999854564667
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 12635534",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -7.645504474639893,
+                  21.19367218017578,
+                  -0.44999998807907104
+                ],
+                "worldNormal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.22449541091918945
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18798112",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 36,
+                "materialSlot": 0,
+                "material": "Interior finish study | Indigo Edge",
+                "point": [
+                  -7.869999885559082,
+                  21.18817138671875,
+                  -0.44999998807907104
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  5.307044261826377e-07
+                ],
+                "distanceMetres": 0.005500793922692537
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "NLPW_existing_feature_plane",
+              "object": "IFC | IfcWallStandardCase | 18798112",
+              "axis": "Y",
+              "planeCoordinateMetres": 21.188171387,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                -2.8125057838224166e-10,
+                0.010999679284179109
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -7.883800029754639,
+                  -7.856199741363525
+                ],
+                [
+                  21.18817138671875,
+                  21.18817138671875
+                ],
+                [
+                  -0.4642999768257141,
+                  -0.435699999332428
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        },
+        {
+          "object": "North Powder 2 | 41746340 | Wall support",
+          "worldBounds": [
+            [
+              -7.884999752044678,
+              -7.855000019073486
+            ],
+            [
+              21.195171356201172,
+              21.263172149658203
+            ],
+            [
+              -0.4659999907016754,
+              -0.4490000009536743
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 12635534",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -7.645504474639893,
+                  21.229171752929688,
+                  -0.45749998092651367
+                ],
+                "worldNormal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.22449541091918945
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18798112",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 36,
+                "materialSlot": 0,
+                "material": "Interior finish study | Indigo Edge",
+                "point": [
+                  -7.869999885559082,
+                  21.18817138671875,
+                  -0.45749998092651367
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  5.307044261826377e-07
+                ],
+                "distanceMetres": 0.0410003662109375
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "NLPW_existing_feature_plane",
+              "object": "IFC | IfcWallStandardCase | 18798112",
+              "axis": "Y",
+              "planeCoordinateMetres": 21.188171387,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                0.006999969201171297,
+                0.07500076265820255
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -7.883599758148193,
+                  -7.856400012969971
+                ],
+                [
+                  21.195171356201172,
+                  21.195171356201172
+                ],
+                [
+                  -0.46459999680519104,
+                  -0.4503999948501587
+                ]
+              ],
+              "nearestVertexCount": 4
+            }
+          ]
+        },
+        {
+          "object": "North Powder 2 | 41746340 | Removable translucent dish",
+          "worldBounds": [
+            [
+              -7.925884246826172,
+              -7.814115524291992
+            ],
+            [
+              21.202287673950195,
+              21.314054489135742
+            ],
+            [
+              -0.44999998807907104,
+              -0.43909740447998047
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWall | 12635534",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -7.645504474639893,
+                  21.25817108154297,
+                  -0.44454869627952576
+                ],
+                "worldNormal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distanceMetres": 0.22449541091918945
+              }
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 18798112",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 36,
+                "materialSlot": 0,
+                "material": "Interior finish study | Indigo Edge",
+                "point": [
+                  -7.869999885559082,
+                  21.18817138671875,
+                  -0.44454869627952576
+                ],
+                "worldNormal": [
+                  0.0,
+                  1.0,
+                  5.307044261826377e-07
+                ],
+                "distanceMetres": 0.06999969482421875
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": [
+            {
+              "targetId": "NLPW_existing_feature_plane",
+              "object": "IFC | IfcWallStandardCase | 18798112",
+              "axis": "Y",
+              "planeCoordinateMetres": 21.188171387,
+              "normalSign": 1,
+              "signedRangeMetres": [
+                0.014116286950194734,
+                0.1258831021357416
+              ],
+              "nearestVertexToleranceMetres": 2e-05,
+              "nearestVertexBounds": [
+                [
+                  -7.869999885559082,
+                  -7.869999885559082
+                ],
+                [
+                  21.202287673950195,
+                  21.202287673950195
+                ],
+                [
+                  -0.4421115219593048,
+                  -0.4421115219593048
+                ]
+              ],
+              "nearestVertexCount": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "room": "Powder 2",
+      "assemblyId": "north-5-38",
+      "name": "Visible finish-matched lavatory drain cap",
+      "sku": "50100341",
+      "legacyHost": "Plumbing_Fixtures_Sink-Drop_In-Under_Mount-KOHLER-Iron_Plains-K-5400_Not_a_Type-See_Type_Catalog_2",
+      "legacyPoint": [
+        -8.221,
+        21.42,
+        -0.71645
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Powder 2 | 50100341 | Recessed outer collar",
+          "worldBounds": [
+            [
+              -8.257761001586914,
+              -8.195838928222656
+            ],
+            [
+              21.424236297607422,
+              21.486164093017578
+            ],
+            [
+              -0.7245960831642151,
+              -0.7205960750579834
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11221731",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 42,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -8.683730125427246,
+                  21.4552001953125,
+                  -0.7225960493087769
+                ],
+                "worldNormal": [
+                  0.9999999403953552,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.45693016052246094
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11285775",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell.001",
+                "point": [
+                  -8.226799964904785,
+                  21.137371063232422,
+                  -0.7225960493087769
+                ],
+                "worldNormal": [
+                  0.0,
+                  0.9999999403953552,
+                  -0.0
+                ],
+                "distanceMetres": 0.3178291320800781
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Powder 2 | 50100341 | Eased push cap",
+          "worldBounds": [
+            [
+              -8.252739906311035,
+              -8.200860023498535
+            ],
+            [
+              21.42926025390625,
+              21.48114013671875
+            ],
+            [
+              -0.7210960984230042,
+              -0.715096116065979
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11221731",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 42,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -8.683730125427246,
+                  21.4552001953125,
+                  -0.718096137046814
+                ],
+                "worldNormal": [
+                  0.9999999403953552,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.45693010091781616
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11285775",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell.001",
+                "point": [
+                  -8.226799964904785,
+                  21.137371063232422,
+                  -0.718096137046814
+                ],
+                "worldNormal": [
+                  0.0,
+                  0.9999999403953552,
+                  -0.0
+                ],
+                "distanceMetres": 0.3178291320800781
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        }
+      ]
+    },
+    {
+      "room": "Powder 2",
+      "assemblyId": "north-5-106",
+      "name": "Vanity faucet",
+      "sku": "73072341",
+      "legacyHost": "Existing fixture mount",
+      "legacyPoint": [
+        -7.95799,
+        21.42,
+        -0.6096
+      ],
+      "legacyMetadataQualification": "Historical labels only. Current evaluated world geometry and rays govern this receipt; old XYZ/host were not used to relocate or classify parts.",
+      "parts": [
+        {
+          "object": "North Powder 2 | 73072341 | Thin square base",
+          "worldBounds": [
+            [
+              -8.252800941467285,
+              -8.20080280303955
+            ],
+            [
+              21.229202270507812,
+              21.28120231628418
+            ],
+            [
+              -0.7365999817848206,
+              -0.7315999865531921
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11221731",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 42,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -8.683730125427246,
+                  21.255203247070312,
+                  -0.7340999841690063
+                ],
+                "worldNormal": [
+                  0.9999999403953552,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.45692822337150574
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11285775",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell.001",
+                "point": [
+                  -8.226801872253418,
+                  21.137371063232422,
+                  -0.7340999841690063
+                ],
+                "worldNormal": [
+                  0.0,
+                  0.9999999403953552,
+                  -0.0
+                ],
+                "distanceMetres": 0.11783217638731003
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Powder 2 | 73072341 | Rectilinear body",
+          "worldBounds": [
+            [
+              -8.247801780700684,
+              -8.205801963806152
+            ],
+            [
+              21.234203338623047,
+              21.276203155517578
+            ],
+            [
+              -0.7325999736785889,
+              -0.4762499928474426
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11221731",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 42,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -8.683730125427246,
+                  21.255203247070312,
+                  -0.6044249534606934
+                ],
+                "worldNormal": [
+                  0.9999999403953552,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.45692822337150574
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11285775",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell.001",
+                "point": [
+                  -8.226801872253418,
+                  21.137371063232422,
+                  -0.6044249534606934
+                ],
+                "worldNormal": [
+                  0.0,
+                  0.9999999403953552,
+                  -0.0
+                ],
+                "distanceMetres": 0.11783218383789062
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Powder 2 | 73072341 | Square waterfall arm",
+          "worldBounds": [
+            [
+              -8.24680233001709,
+              -8.206801414489746
+            ],
+            [
+              21.273202896118164,
+              21.452302932739258
+            ],
+            [
+              -0.4912499785423279,
+              -0.4762499928474426
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11221731",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 42,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -8.683730125427246,
+                  21.36275291442871,
+                  -0.48374998569488525
+                ],
+                "worldNormal": [
+                  0.9999999403953552,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.45692822337150574
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11285775",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell.001",
+                "point": [
+                  -8.226801872253418,
+                  21.137371063232422,
+                  -0.48374998569488525
+                ],
+                "worldNormal": [
+                  0.0,
+                  0.9999999403953552,
+                  -0.0
+                ],
+                "distanceMetres": 0.22538186609745026
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Powder 2 | 73072341 | Control hub",
+          "worldBounds": [
+            [
+              -8.237601280212402,
+              -8.216002464294434
+            ],
+            [
+              21.274202346801758,
+              21.292203903198242
+            ],
+            [
+              -0.5333999991416931,
+              -0.5117999911308289
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11221731",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 42,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -8.683730125427246,
+                  21.283203125,
+                  -0.522599995136261
+                ],
+                "worldNormal": [
+                  0.9999999403953552,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.45692822337150574
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11285775",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell.001",
+                "point": [
+                  -8.226801872253418,
+                  21.137371063232422,
+                  -0.522599995136261
+                ],
+                "worldNormal": [
+                  0.0,
+                  0.9999999403953552,
+                  -0.0
+                ],
+                "distanceMetres": 0.14583206176757812
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        },
+        {
+          "object": "North Powder 2 | 73072341 | Fine upright lever",
+          "worldBounds": [
+            [
+              -8.230801582336426,
+              -8.22280216217041
+            ],
+            [
+              21.287202835083008,
+              21.295202255249023
+            ],
+            [
+              -0.5442500114440918,
+              -0.4652499854564667
+            ]
+          ],
+          "nearestArchitectureFromBoundsCenter": [
+            {
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                -1,
+                0,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11221731",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 42,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell",
+                "point": [
+                  -8.683730125427246,
+                  21.291202545166016,
+                  -0.5047500133514404
+                ],
+                "worldNormal": [
+                  0.9999999403953552,
+                  0.0,
+                  0.0
+                ],
+                "distanceMetres": 0.45692822337150574
+              }
+            },
+            {
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                -1,
+                0
+              ],
+              "hit": {
+                "object": "IFC | IfcWallStandardCase | 11285775",
+                "kind": "wall",
+                "evaluatedPolygonIndex": 5,
+                "materialSlot": 0,
+                "material": "MI_WhiteDove_OC17_Eggshell.001",
+                "point": [
+                  -8.226801872253418,
+                  21.137371063232422,
+                  -0.5047500133514404
+                ],
+                "worldNormal": [
+                  0.0,
+                  0.9999999403953552,
+                  -0.0
+                ],
+                "distanceMetres": 0.15383148193359375
+              }
+            },
+            {
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": null
+            },
+            {
+              "direction": [
+                0,
+                0,
+                -1
+              ],
+              "hit": null
+            }
+          ],
+          "sourcePlaneContactCandidates": []
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Native geometric evidence only; no measured field or manufacturer mounting section.",
+    "No source, model, geometry, material, image or schedule was changed.",
+    "Material/profile, exact finish scope, physical build-up and prime authorization remain open."
+  ]
+}

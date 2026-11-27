@@ -1,0 +1,135 @@
+{
+  "currentVersion": 10.91,
+  "serviceDescription": "Elevation/IL_Cook_DSM_2022",
+  "name": "Elevation/IL_Cook_DSM_2022",
+  "description": "",
+  "extent": {
+    "xmin": 994999.9669000003,
+    "ymin": 1739999.8698999994,
+    "xmax": 1212499.9669000003,
+    "ymax": 2007500.8698999994,
+    "spatialReference": {
+      "wkt": "PROJCS[\"NAD_1983_2011_Illinois_East_ftUS\",GEOGCS[\"GCS_NAD83_2011\",DATUM[\"D_NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"false_easting\",984250.0],PARAMETER[\"false_northing\",0.0],PARAMETER[\"central_meridian\",-88.3333333333333],PARAMETER[\"scale_factor\",0.999975],PARAMETER[\"latitude_of_origin\",36.6666666666667],UNIT[\"Foot_US\",0.3048006096012192]],VERTCS[\"NAVD88 height (ftUS)\",VDATUM[\"North American Vertical Datum 1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"US survey foot\",0.3048006096012192]]"
+    }
+  },
+  "initialExtent": {
+    "xmin": 994999.9669000003,
+    "ymin": 1739999.8698999994,
+    "xmax": 1212499.9669000003,
+    "ymax": 2007500.8698999994,
+    "spatialReference": {
+      "wkt": "PROJCS[\"NAD_1983_2011_Illinois_East_ftUS\",GEOGCS[\"GCS_NAD83_2011\",DATUM[\"D_NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"false_easting\",984250.0],PARAMETER[\"false_northing\",0.0],PARAMETER[\"central_meridian\",-88.3333333333333],PARAMETER[\"scale_factor\",0.999975],PARAMETER[\"latitude_of_origin\",36.6666666666667],UNIT[\"Foot_US\",0.3048006096012192]],VERTCS[\"NAVD88 height (ftUS)\",VDATUM[\"North American Vertical Datum 1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"US survey foot\",0.3048006096012192]]"
+    }
+  },
+  "fullExtent": {
+    "xmin": 994999.9669000003,
+    "ymin": 1739999.8698999994,
+    "xmax": 1212499.9669000003,
+    "ymax": 2007500.8698999994,
+    "spatialReference": {
+      "wkt": "PROJCS[\"NAD_1983_2011_Illinois_East_ftUS\",GEOGCS[\"GCS_NAD83_2011\",DATUM[\"D_NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"false_easting\",984250.0],PARAMETER[\"false_northing\",0.0],PARAMETER[\"central_meridian\",-88.3333333333333],PARAMETER[\"scale_factor\",0.999975],PARAMETER[\"latitude_of_origin\",36.6666666666667],UNIT[\"Foot_US\",0.3048006096012192]],VERTCS[\"NAVD88 height (ftUS)\",VDATUM[\"North American Vertical Datum 1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"US survey foot\",0.3048006096012192]]"
+    }
+  },
+  "heightModelInfo": {
+    "heightModel": "gravity_related_height",
+    "vertCRS": "NAVD88 height (ftUS)",
+    "heightUnit": "us-foot"
+  },
+  "hasMultidimensions": false,
+  "pixelSizeX": 1,
+  "pixelSizeY": 1,
+  "datasetFormat": "GRID",
+  "uncompressedSize": 232725870000,
+  "blockWidth": 256,
+  "blockHeight": 16,
+  "compressionType": "None",
+  "bandNames": [
+    "Band_1"
+  ],
+  "allowCopy": true,
+  "allowAnalysis": true,
+  "bandCount": 1,
+  "noDataValue": 3.3999999521443642e+38,
+  "noDataValues": [
+    3.3999999521443642e+38
+  ],
+  "pixelType": "F32",
+  "minPixelSize": 0,
+  "maxPixelSize": 0,
+  "copyrightText": "",
+  "serviceDataType": "esriImageServiceDataTypeGeneric",
+  "serviceSourceType": "esriImageServiceSourceTypeDataset",
+  "minValues": [
+    218.8534698486328
+  ],
+  "maxValues": [
+    2300.61083984375
+  ],
+  "meanValues": [
+    680.2329726184278
+  ],
+  "stdvValues": [
+    77.24160583208528
+  ],
+  "objectIdField": "",
+  "fields": [],
+  "capabilities": "Image,Metadata,Mensuration",
+  "defaultMosaicMethod": "Center",
+  "allowedMosaicMethods": "",
+  "sortField": "",
+  "sortValue": null,
+  "sortAscending": true,
+  "mosaicOperator": "First",
+  "defaultCompressionQuality": 75,
+  "defaultResamplingMethod": "Bicubic",
+  "maxImageHeight": 4100,
+  "maxImageWidth": 15000,
+  "allowRasterFunction": true,
+  "rasterFunctionInfos": [
+    {
+      "name": "None",
+      "description": "Make a Raster or Raster Dataset into a Function Raster Dataset.",
+      "help": ""
+    },
+    {
+      "name": "Color Ramp",
+      "description": "Outputs a rendered raster.",
+      "help": ""
+    },
+    {
+      "name": "Hillshade",
+      "description": "Generates a grayscale model of a terrain with the sun's relative position taken into account for shading the terrain.",
+      "help": ""
+    }
+  ],
+  "rasterTypeInfos": [
+    {
+      "name": "Raster Dataset",
+      "description": "Supports all ArcGIS Raster Datasets",
+      "help": ""
+    }
+  ],
+  "mensurationCapabilities": "Basic",
+  "hasHistograms": true,
+  "hasColormap": false,
+  "hasRasterAttributeTable": false,
+  "minScale": 0,
+  "maxScale": 0,
+  "exportTilesAllowed": false,
+  "supportsStatistics": false,
+  "supportsAdvancedQueries": false,
+  "editFieldsInfo": null,
+  "ownershipBasedAccessControlForRasters": null,
+  "allowComputeTiePoints": false,
+  "useStandardizedQueries": true,
+  "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": false,
+    "supportsOrderBy": false,
+    "supportsDistinct": false,
+    "supportsPagination": false
+  },
+  "spatialReference": {
+    "wkt": "PROJCS[\"NAD_1983_2011_Illinois_East_ftUS\",GEOGCS[\"GCS_NAD83_2011\",DATUM[\"D_NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"false_easting\",984250.0],PARAMETER[\"false_northing\",0.0],PARAMETER[\"central_meridian\",-88.3333333333333],PARAMETER[\"scale_factor\",0.999975],PARAMETER[\"latitude_of_origin\",36.6666666666667],UNIT[\"Foot_US\",0.3048006096012192]],VERTCS[\"NAVD88 height (ftUS)\",VDATUM[\"North American Vertical Datum 1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"US survey foot\",0.3048006096012192]]"
+  }
+}

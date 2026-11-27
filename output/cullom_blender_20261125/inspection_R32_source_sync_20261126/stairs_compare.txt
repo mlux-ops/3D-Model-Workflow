@@ -1,0 +1,66 @@
+2300 W CULLOM - STAIRS: live SketchUp vs Revit (revit_stairs_1123.json, synced 11/23 10:23)          written 11/23
+Live model: 4-BIM Models\SU\2300 Cullom - 11.17.26 - V2 revE-1.skp (unsaved session, NOT saved by these jobs)
+All numbers in feet unless noted. SU frame / Revit frame: x = north from Cullom, y = west from Oakley.
+
+A. FRAME - the two shells are NOT congruent, so there is no single SU<->Revit offset
+   face                         Revit      SU        SU - Revit
+   rear (N) exterior            62.000     61.02     -0.98
+   rear (N) interior  1F        61.354     60.083    -1.271   <- owner's 11/22 rule: align N + E interior faces
+   rear (N) interior  LL        61.156     59.917    -1.239      (LL already rebuilt from Revit with this shift)
+   rear (N) interior  2F/roof   61.354     59.91     -1.444
+   front (S) main wall ext      12.700     11.10     -1.60
+   front (S) bay ext             9.700      7.75     -1.95
+   Oakley (E) exterior           3.559      2.71     -0.85
+   Oakley (E) interior           4.268      3.708    -0.560
+   west (W) interior 1F/2F      28.307     27.00     -1.307   (SU walls are 12 in thick, Revit 7 3/4 in)
+   west (W) interior LL         28.109     27.351    -0.758
+   west (W) exterior            28.953     28.00     -0.953
+   Z: SU = Revit + 0.35 at 1F (5.68), 2F (16.18), roof slab (26.68). LL finish in SU = -5.10 (Revit -5.167 + 0.07),
+      so LL-to-1F is 10.78 ft in SU vs 10.50 ft in Revit (3 3/8 in more).
+   => SU is ~9 in narrower inside and 4 to 8 in longer overall than Revit. Whatever face is used, the helix sits
+      2.1 to 2.6 ft too far NORTH in SU (see B). Registration used below ("REG"): x on the rear interior face
+      (-1.239 helix / -1.271 rear core), y on the west interior face (-1.307), z +0.35.
+
+B. PER-STAIR TABLE
+ #  Revit id  stair                         Revit footprint / levels                         SU now                                          delta (SU - Revit in REG)                 action
+ 1  2057406   helix LL-1F   17R @ 7.412     drum centre (40.271, 22.750), shaft R 5.362,     pid 6934208 'V2 - Stair U - horseshoe helix':   centre x +2.17 ft (north), y +0.09;      PREVIEW built, NOT committed
+    2057839   helix 1F-2F   17R @ 7.412     partition CL R 5.5295 (4.5 in), legs 1.7875,     centre (41.20, 21.53), enclosure R 5.30 with    radius -3/4 in; depth toward Oakley       (needs decision, see C)
+    2058266   helix 2F-roof 17R now,        front edge y 20.9625; inner eye R 2.30;          no drum wall thickness, front edge y 20.21,     -6 5/8 in (SU 6.62 ft deep, Revit 7.15);
+              18R @ 7 5/8 after roof raise  -> REG centre (39.03, 21.44), inner x 33.69-      inner x 35.90-46.50; 16R/flight @ 7.38 in,      16R vs 17R/17R/18R; SU top flight ends
+                                            44.37, outer 33.32-44.75, front edge y 19.66     15 treads; z -4.82 / 5.68 / 16.18 / 26.68       at 26.68, Revit roof walk 27.27+0.35=27.62
+    floor holes 1F/2F/ROOF (shaft 1818101)  D-shape 10.72 wide x 7.15 deep, same centre     rectangular 10.60 x 6.62 (x 35.9-46.5,          hole must move 2.2 ft S and grow 6 5/8 in  not cut (preview marks it in red)
+                                                                                            y 20.21-26.83) in slabs pid 6097343 (1F),       toward Oakley; old N strip to infill
+                                                                                            6097344 (2F), 6097352 (roof)
+ 2  2278465   rear core stair, 9R @ 7.111   run x 53.09-60.42, y 24.85-28.19, w 3.333,       pid 10021906..10022130 (8 oak treads) in        x +1.74 ft (north); y 0.00; z 0.00;       NOT moved (needs decision, see C)
+              11 in T, GRADE -> 1F           z 0 -> 5.333; top landing x 50.09-53.09;        'V2 - 1F rear core...' pid 10021168:            riser/tread/width identical.
+                                            bottom nosing 0.93 ft inside the rear wall,      x 53.56-60.90, y 23.54-26.88, z 0.35-5.68,     In SU the last tread runs 0.82 ft PAST the
+                                            connector floor at grade is its landing          9R @ 7.11                                       rear interior face into the wall opening.
+                                            -> REG x 51.82-59.15, y 23.55-26.88
+ 3  1818632   garage-deck stair (floating   run x 62.82-65.82, y 18.90-23.90; landing        pid 10024030 'R1818632 Stairs: Stair'           x -0.16; y +0.67; z: SU still has the     NOT touched - ambiguous
+              cantilever, 3 in cedar,       x 62.82-66.49, y 23.90-28.33; JSON gives         (11/22 Revit mesh): x 61.39-65.22,              11/22 mesh rising to the garage top       (Revit z data unclear; garage
+              open riser) 7R @ 6.571        base GRADE +0.222, top LANDING +0.722,           y 19.01-28.61, z 5.20-9.77                      (Revit 4.85-9.42); today's JSON bbox is   group has been moved in SU)
+                                            bbox z 0.22-7.89, run base 4.381 / top 7.667                                                    z 0.22-7.89. Also the SU garage group now
+                                            -> REG(garage) x 61.55-65.22, y 18.34-27.77                                                     sits 1.5 ft further west than the 11/22
+                                                                                                                                            job put it (N wall y 29.44-29.94).
+ 4  1787998   front/side-yard stair 8R      run x 9.87-12.70, y 19.81-26.22, w 2.833,        pid 9395506 'Front landing +5-4 ... stair DN':  SU run 4.0 wide vs 2.83; 7R vs 8R;        NOT touched - SU is the owner's
+              @ 7.50, +1.583 -> 1F          top at y 19.81 (landing y 16.47-19.81)           landing x 7.75-11.75 y 17.77-22.44; 6 treads    run starts 2.6-3.4 ft further west;       11/20 design (A102 rev 2)
+                                                                                            y 22.44-28.02, z 0.60 -> 5.68 (7R @ 8.7 in)     bottom at +0.25 (deck) vs +1.58
+ 5  1788169   entry steps 3R @ 6.333        x 34.85-37.85, y 10.57-12.40, +3.75 -> 1F        pid 7304111 'V2 - Entry': stone steps           SU steps 5.35 wide vs 3.0 and ~3 ft       NOT touched - SU is the owner's
+                                                                                            x 29.12-34.47, y 10.45-12.40, 4.68/5.18/5.68    further south; 2R + landing vs 3R         11/17 entry design
+ 6  1840843   front stoop stair 6R @ 6.667  x 27.62-32.20, y 0.56-3.39, grade -> +3.333      no stair group at that position (old Revit      Revit-only                                NOT touched
+                                                                                            'Front Stairs' imports are hidden); SU has a
+                                                                                            porch floor at stoop level 3.9-4.1 only
+
+C. WHY NOTHING WAS COMMITTED
+   Moving the helix to its Revit position is a 2.2 ft shift toward Cullom. The rooms around it in SU were laid out
+   around the OLD position, so the move collides with / opens gaps at:
+     1F  pantry walls x 35.5-35.9 (new drum outer face 33.32) -> pantry shrinks 5.6 ft -> 3.4 ft clear (Revit 3.78)
+     1F  powder W wall at 46.5 -> 1.75 ft gap to the drum unless the whole rear core (powder, landing, 9R stair,
+         display cabinet) also moves 1.74 ft south, which is what Revit shows (stair #2)
+     2F  primary WIC east wall x 34.21-34.59 + WIC shelving; bath 1 west wall x 46.5-46.88; closed chase 34.59-35.9
+     W wall  stair-hall windows x 38.9-41.9 (centred on the old stair), rear-wall infills/plugs
+     slabs   1F / 2F / roof holes (non-solid slab groups: face surgery needed)
+     LL  none - the Revit LL partitions already in SU fit the new drum exactly in x (0.55 ft gap behind it in y)
+     roof none in x - the Revit doghouse already in SU straddles the new drum (drum outer 33.32 vs wall face 33.40)
+   Preview images (model unchanged): su_ref_1123\preview_*_plan.png, preview_helix_3d_*.png.
+   Red lines in the 1F preview = Revit rear stair / landing / powder / drum-side walls in REG; blue = existing SU hole.

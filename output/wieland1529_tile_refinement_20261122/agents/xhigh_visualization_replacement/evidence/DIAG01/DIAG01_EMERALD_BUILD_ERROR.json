@@ -1,0 +1,11 @@
+{
+  "status": "DIAG01_STOP_NATIVE_ERROR",
+  "mode": "build",
+  "variant": "EMERALD",
+  "error": "Protected slot ownership changed",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization_replacement\\diag01_native.py\", line 521, in main\n    build(variant)\n    ~~~~~^^^^^^^^^\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization_replacement\\diag01_native.py\", line 316, in build\n    before = verify_full(None, include_packed=False)\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization_replacement\\diag01_native.py\", line 254, in verify_full\n    wet = check_wet_mesh(variant)\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization_replacement\\diag01_native.py\", line 164, in check_wet_mesh\n    require(ob.material_slots[slot].link == 'DATA', 'Protected slot ownership changed')\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization_replacement\\diag01_native.py\", line 86, in require\n    raise AssertionError(message)\nAssertionError: Protected slot ownership changed\n",
+  "opened_path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland_bathroom_continuation_20261122\\native\\delivery\\models\\Wieland-North-Bathrooms-r01.blend",
+  "source_sha": "76c80339ba316fbb772648e6f8aad220afed7f2fe2957564362a09f10caa4f3d",
+  "scene_saved_by_this_error_handler": false,
+  "generated_utc": "2026-11-23T01:42:19.711072+00:00"
+}

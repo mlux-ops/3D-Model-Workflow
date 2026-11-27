@@ -1,0 +1,174 @@
+{
+  "revision": "R05",
+  "file": "Cullom_Phase1_Refined_R05.blend",
+  "sha256": "8cb9fdd6d7b93437b63e1eac282c4e3dd5a181efc962b1c1894d64717e17606d",
+  "source_R04_sha256": "0496d6bbcf76c7462803986de2151498260d66d49b374fba991a9642938b8497",
+  "scene": "01 | Phase1 Nov25 - R05 refinement",
+  "legacy": "02 | Legacy Nov22 refined R03 - NOT current Phase1",
+  "changes": [
+    {
+      "type": "zero-area polygon removal",
+      "object": "P1_LL | wall assemblies - CAD profile",
+      "faces_removed": 3
+    },
+    {
+      "type": "zero-area polygon removal",
+      "object": "P1_LL | native CAD cut profile - unmodified",
+      "faces_removed": 11
+    },
+    {
+      "type": "zero-area polygon removal",
+      "object": "P1_1F | wall assemblies - CAD profile",
+      "faces_removed": 9
+    },
+    {
+      "type": "zero-area polygon removal",
+      "object": "P1_1F | native CAD cut profile - unmodified",
+      "faces_removed": 32
+    },
+    {
+      "type": "zero-area polygon removal",
+      "object": "P1_2F | wall assemblies - CAD profile",
+      "faces_removed": 5
+    },
+    {
+      "type": "zero-area polygon removal",
+      "object": "P1_2F | native CAD cut profile - unmodified",
+      "faces_removed": 29
+    },
+    {
+      "type": "grade interference",
+      "removed_footprint": [
+        187.2,
+        44.766,
+        776.7105882352981,
+        350.236
+      ]
+    },
+    {
+      "type": "cladding continuity",
+      "object": "P1_1F | finished slab and underside",
+      "faces": 6
+    },
+    {
+      "type": "cladding continuity",
+      "object": "P1_2F | finished slab and underside",
+      "faces": 6
+    },
+    {
+      "type": "wet finish",
+      "room": "Primary bath and WC",
+      "area_sf": 93.08496596048946,
+      "source_material_id": 156
+    },
+    {
+      "type": "wet finish",
+      "room": "Bath 2",
+      "area_sf": 75.64271232412104,
+      "source_material_id": 156
+    },
+    {
+      "type": "wet finish",
+      "room": "Bath 1",
+      "area_sf": 28.65824873392676,
+      "source_material_id": 157
+    },
+    {
+      "type": "wet finish",
+      "room": "Powder",
+      "area_sf": 22.367101652777105,
+      "source_material_id": 21
+    },
+    {
+      "type": "wet finish",
+      "room": "Lower bath 3 and WC",
+      "area_sf": 39.02893880046137,
+      "source_material_id": 156
+    }
+  ],
+  "wc": [
+    {
+      "name": "Primary WC",
+      "level": "P1_2F",
+      "anchor": [
+        278,
+        341
+      ],
+      "angle": 180,
+      "kind": "AP",
+      "width": 15,
+      "depth": 21.25,
+      "fit": true,
+      "wall_overlap_sq_in": 0.0
+    },
+    {
+      "name": "Powder WC",
+      "level": "P1_1F",
+      "anchor": [
+        576,
+        341
+      ],
+      "angle": 180,
+      "kind": "AP",
+      "width": 15,
+      "depth": 21.25,
+      "fit": true,
+      "wall_overlap_sq_in": 0.0
+    },
+    {
+      "name": "Bath 1 WC",
+      "level": "P1_2F",
+      "anchor": [
+        557,
+        303
+      ],
+      "angle": -90,
+      "kind": "Aquia",
+      "width": 15.5,
+      "depth": 28.3125,
+      "fit": true,
+      "wall_overlap_sq_in": 0.0
+    },
+    {
+      "name": "Bath 2 WC",
+      "level": "P1_2F",
+      "anchor": [
+        573,
+        131
+      ],
+      "angle": 90,
+      "kind": "Aquia",
+      "width": 15.5,
+      "depth": 28.3125,
+      "fit": false,
+      "wall_overlap_sq_in": 20.28223288699968
+    }
+  ],
+  "cameras": {
+    "01_Exterior": "01 | Phase1 exterior corner",
+    "02_Roof": "02 | Roof enclosure and parapet",
+    "03_Kitchen": "03 | Kitchen / island",
+    "04_Stair": "04 | Helix from first floor hall",
+    "05_Living": "05 | Living and gallery",
+    "06_PrimaryBath": "06 | Primary bath and exact Kohler",
+    "07_HallBath": "07 | Bath2 double vanity",
+    "08_LL_Bath": "08 | Lower level spa vanity",
+    "09_LL_Rec": "09 | Lower level circulation",
+    "10_1F_Cutaway": "10 | First floor axonometric",
+    "11_2F_Cutaway": "11 | Second floor axonometric",
+    "12_LL_Cutaway": "12 | Lower level axonometric",
+    "13_PrimaryBedroom": "13 | Primary bedroom CAD coordination",
+    "14_Powder": "14 | Powder CAD coordination",
+    "15_PrimaryVanity": "15 | Primary vanity exact Kohler"
+  },
+  "source_holds": [
+    "Bath 1 vanity - basin fit hold: selected exact basin exceeds nominal depth; do not silently scale or change cabinetry",
+    "Primary shower: A103 notes 72x42 curbless; reduced CAD outline must be coordinated with actual pan/drain, glass, valve and body sprays. No guessed mounting.",
+    "A104 doghouse exterior access/bifold threshold and exact opening omitted pending coordinated detail.",
+    "1F rear passage remains open per A102 hold; no unapproved door.",
+    "A101 lower-level rear foundation extent exceeds above-grade body; exact CAD retained.",
+    "LL bedroom escape opening, rear stair landing, window width/sill conflicts, full-height window guards and roof drainage remain held.",
+    "Brizo exact CAD unavailable (manufacturer challenge). No mislabelled fixtures; all selected SKU and pricing data preserved in linked database.",
+    "No new structural design or code certification; R03 original architectural design and rich furnishings retained as legacy scene."
+  ]
+}

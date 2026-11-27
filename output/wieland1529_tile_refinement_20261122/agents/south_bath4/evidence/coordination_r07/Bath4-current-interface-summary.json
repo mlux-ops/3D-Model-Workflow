@@ -1,0 +1,1075 @@
+{
+  "qualification": "Evaluated model geometry, not mounting-hole dimensions, field measurement, visible finish boundary, accepted cuts, physical bearing or assembly proof",
+  "source_receipts": [
+    {
+      "source": "visualization/evidence/interfaces_r01/South-interface-probe.json",
+      "bytes": 4293761,
+      "sha256": "ac1dd8fe54cdf45b8db21462c786129b3793be587fba944307563a992326f3d5"
+    },
+    {
+      "source": "visualization/evidence/interfaces_r01/North-interface-probe.json",
+      "bytes": 4620416,
+      "sha256": "7430a8608ebf2d5e27ef420680da2b1e20973363f8cada0095483801802d2304"
+    }
+  ],
+  "sourceRoomKeys": [
+    "name",
+    "planningBounds",
+    "architectureObjects",
+    "verticalClosureSamples",
+    "candidateFloorPolygons",
+    "fixedObjects",
+    "qualification"
+  ],
+  "assemblyCount": 10,
+  "assemblies": [
+    {
+      "assemblyId": "south-3-16",
+      "name": "Roccesco TempAssure and lever kit",
+      "sku": "T755110-BNXLHP + HL75110-BNX",
+      "parts": 6
+    },
+    {
+      "assemblyId": "south-3-17",
+      "name": "Levoir slide bar, handshower and hose",
+      "sku": "88798-BNX",
+      "parts": 12
+    },
+    {
+      "assemblyId": "south-3-18",
+      "name": "Shower arm and escutcheon",
+      "sku": "RP71648BNX",
+      "parts": 2
+    },
+    {
+      "assemblyId": "south-3-19",
+      "name": "Brizo 12-inch Linear Round raincan",
+      "sku": "81392-BNX-2.5",
+      "parts": 4
+    },
+    {
+      "assemblyId": "south-3-20",
+      "name": "Square tile-in drain",
+      "sku": "BT062415-BNX",
+      "parts": 10
+    },
+    {
+      "assemblyId": "south-3-24",
+      "name": "round rail",
+      "sku": "6924110-BNX",
+      "parts": 3
+    },
+    {
+      "assemblyId": "south-3-25",
+      "name": "round rail",
+      "sku": "6947110-BNX",
+      "parts": 3
+    },
+    {
+      "assemblyId": "south-3-26",
+      "name": "round tissue",
+      "sku": "6950110-BNX",
+      "parts": 3
+    },
+    {
+      "assemblyId": "south-3-29",
+      "name": "Visible finish-matched lavatory drain cap",
+      "sku": "RP72414BNX",
+      "parts": 2
+    },
+    {
+      "assemblyId": "south-3-210",
+      "name": "Roccesco vanity faucet",
+      "sku": "650110LF-BNX",
+      "parts": 6
+    }
+  ],
+  "selectedParts": [
+    {
+      "assemblyId": "south-3-16",
+      "sku": "T755110-BNXLHP + HL75110-BNX",
+      "object": "South Bath 4 | T755110-BNXLHP + HL75110-BNX | 7.5-inch shallow valve plate",
+      "worldBounds": [
+        [
+          -2.8453924655914307,
+          -2.837393045425415
+        ],
+        [
+          22.866552352905273,
+          23.057052612304688
+        ],
+        [
+          9.657949447631836,
+          9.84844970703125
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [
+        {
+          "object": "IFC | IfcWallStandardCase | 16428619",
+          "axis": "X",
+          "planeCoordinateMetres": -2.844904661178589,
+          "normalSign": 1,
+          "signedRangeMetres": [
+            -0.0004878044128417969,
+            0.007511615753173828
+          ],
+          "nearestVertexToleranceMetres": 2e-05,
+          "nearestVertexCount": 48,
+          "nearestVertexBounds": [
+            [
+              -2.8453924655914307,
+              -2.8453924655914307
+            ],
+            [
+              22.868633270263672,
+              23.054973602294922
+            ],
+            [
+              9.660030364990234,
+              9.846368789672852
+            ]
+          ]
+        }
+      ],
+      "architectureRays": [
+        {
+          "direction": [
+            -1,
+            0,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428619",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 30,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.002",
+            "point": [
+              -2.844904661178589,
+              22.961803436279297,
+              9.753199577331543
+            ],
+            "worldNormal": [
+              1.0,
+              0.0,
+              -0.0
+            ],
+            "distanceMetres": 0.0035119056701660156
+          }
+        },
+        {
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428805",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 5,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall",
+            "point": [
+              -2.841392755508423,
+              22.65660858154297,
+              9.753199577331543
+            ],
+            "worldNormal": [
+              0.0,
+              1.0,
+              -0.0
+            ],
+            "distanceMetres": 0.3051948547363281
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-17",
+      "sku": "88798-BNX",
+      "object": "South Bath 4 | 88798-BNX | Rectangular wall foot 1",
+      "worldBounds": [
+        [
+          -1.3316082954406738,
+          -1.3206086158752441
+        ],
+        [
+          22.84270477294922,
+          22.877704620361328
+        ],
+        [
+          9.732198715209961,
+          9.777198791503906
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [
+        {
+          "object": "IFC | IfcWallStandardCase | 16428814",
+          "axis": "X",
+          "planeCoordinateMetres": -1.320904613,
+          "normalSign": -1,
+          "signedRangeMetres": [
+            -0.0002959971247558091,
+            0.010703682440673878
+          ],
+          "nearestVertexToleranceMetres": 2e-05,
+          "nearestVertexCount": 4,
+          "nearestVertexBounds": [
+            [
+              -1.3206086158752441,
+              -1.3206086158752441
+            ],
+            [
+              22.844104766845703,
+              22.876304626464844
+            ],
+            [
+              9.733598709106445,
+              9.775798797607422
+            ]
+          ]
+        }
+      ],
+      "architectureRays": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428814",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 1,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+            "point": [
+              -1.3209046125411987,
+              22.860204696655273,
+              9.754698753356934
+            ],
+            "worldNormal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distanceMetres": 0.005203843582421541
+          }
+        },
+        {
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428805",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 4,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall",
+            "point": [
+              -1.326108455657959,
+              22.65660858154297,
+              9.754698753356934
+            ],
+            "worldNormal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "distanceMetres": 0.2035961151123047
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-17",
+      "sku": "88798-BNX",
+      "object": "South Bath 4 | 88798-BNX | Rectangular wall foot 2",
+      "worldBounds": [
+        [
+          -1.3316082954406738,
+          -1.3206086158752441
+        ],
+        [
+          22.84270477294922,
+          22.877704620361328
+        ],
+        [
+          10.33624267578125,
+          10.381242752075195
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [
+        {
+          "object": "IFC | IfcWallStandardCase | 16428814",
+          "axis": "X",
+          "planeCoordinateMetres": -1.320904613,
+          "normalSign": -1,
+          "signedRangeMetres": [
+            -0.0002959971247558091,
+            0.010703682440673878
+          ],
+          "nearestVertexToleranceMetres": 2e-05,
+          "nearestVertexCount": 4,
+          "nearestVertexBounds": [
+            [
+              -1.3206086158752441,
+              -1.3206086158752441
+            ],
+            [
+              22.844104766845703,
+              22.876304626464844
+            ],
+            [
+              10.337642669677734,
+              10.379842758178711
+            ]
+          ]
+        }
+      ],
+      "architectureRays": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428814",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 1,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+            "point": [
+              -1.3209046125411987,
+              22.860204696655273,
+              10.358742713928223
+            ],
+            "worldNormal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distanceMetres": 0.005203843116760254
+          }
+        },
+        {
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428805",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 4,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall",
+            "point": [
+              -1.326108455657959,
+              22.65660858154297,
+              10.358742713928223
+            ],
+            "worldNormal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "distanceMetres": 0.2035961151123047
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-18",
+      "sku": "RP71648BNX",
+      "object": "South Bath 4 | RP71648BNX | Round wall flange",
+      "worldBounds": [
+        [
+          -1.3276084661483765,
+          -1.3206084966659546
+        ],
+        [
+          22.930801391601562,
+          22.992801666259766
+        ],
+        [
+          10.591999053955078,
+          10.653999328613281
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [
+        {
+          "object": "IFC | IfcWallStandardCase | 16428814",
+          "axis": "X",
+          "planeCoordinateMetres": -1.320904613,
+          "normalSign": -1,
+          "signedRangeMetres": [
+            -0.00029611633404535986,
+            0.006703853148376515
+          ],
+          "nearestVertexToleranceMetres": 2e-05,
+          "nearestVertexCount": 48,
+          "nearestVertexBounds": [
+            [
+              -1.3206084966659546,
+              -1.3206084966659546
+            ],
+            [
+              22.932798385620117,
+              22.990806579589844
+            ],
+            [
+              10.593994140625,
+              10.65200424194336
+            ]
+          ]
+        }
+      ],
+      "architectureRays": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428814",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 1,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+            "point": [
+              -1.3209046125411987,
+              22.961801528930664,
+              10.62299919128418
+            ],
+            "worldNormal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distanceMetres": 0.0032038686331361532
+          }
+        },
+        {
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428805",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 4,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall",
+            "point": [
+              -1.3241084814071655,
+              22.65660858154297,
+              10.62299919128418
+            ],
+            "worldNormal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "distanceMetres": 0.3051929771900177
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-20",
+      "sku": "BT062415-BNX",
+      "object": "South Bath 4 | BT062415-BNX | Flush drain frame",
+      "worldBounds": [
+        [
+          -2.1338000297546387,
+          -2.0321998596191406
+        ],
+        [
+          22.910999298095703,
+          23.01259994506836
+        ],
+        [
+          8.535099983215332,
+          8.537799835205078
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [],
+      "architectureRays": [
+        {
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "hit": {
+            "object": "GEN_Baseboard_SouthPenthouse_Floor3",
+            "kind": "baseboard",
+            "evaluatedPolygonIndex": 838,
+            "materialSlot": 0,
+            "material": "South Bath 4 | Tile base within wet area",
+            "point": [
+              -2.0829999446868896,
+              22.66860580444336,
+              8.536449432373047
+            ],
+            "worldNormal": [
+              0.0,
+              1.0,
+              -0.0
+            ],
+            "distanceMetres": 0.2931938171386719
+          }
+        },
+        {
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "hit": {
+            "object": "Floors_Floor_Generic_-_1_-2_",
+            "kind": "floor",
+            "evaluatedPolygonIndex": 212,
+            "materialSlot": 2,
+            "material": "Interior finish study | South primary bath, shower floor and WC | Capri Oyster 24 x 24",
+            "point": [
+              -2.0829999446868896,
+              22.96179962158203,
+              8.53439998626709
+            ],
+            "worldNormal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distanceMetres": 0.0020494461059570312
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-20",
+      "sku": "BT062415-BNX",
+      "object": "South Bath 4 | BT062415-BNX | Square inner plate",
+      "worldBounds": [
+        [
+          -2.121608018875122,
+          -2.0443918704986572
+        ],
+        [
+          22.922683715820312,
+          23.00091552734375
+        ],
+        [
+          8.538200378417969,
+          8.538599967956543
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [],
+      "architectureRays": [
+        {
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "hit": {
+            "object": "GEN_Baseboard_SouthPenthouse_Floor3",
+            "kind": "baseboard",
+            "evaluatedPolygonIndex": 838,
+            "materialSlot": 0,
+            "material": "South Bath 4 | Tile base within wet area",
+            "point": [
+              -2.0829999446868896,
+              22.66860580444336,
+              8.538400650024414
+            ],
+            "worldNormal": [
+              0.0,
+              1.0,
+              -0.0
+            ],
+            "distanceMetres": 0.2931938171386719
+          }
+        },
+        {
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "hit": {
+            "object": "Floors_Floor_Generic_-_1_-2_",
+            "kind": "floor",
+            "evaluatedPolygonIndex": 212,
+            "materialSlot": 2,
+            "material": "Interior finish study | South primary bath, shower floor and WC | Capri Oyster 24 x 24",
+            "point": [
+              -2.0829999446868896,
+              22.96179962158203,
+              8.53439998626709
+            ],
+            "worldNormal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distanceMetres": 0.004000663757324219
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-24",
+      "sku": "6924110-BNX",
+      "object": "South Bath 4 | 6924110-BNX | Wall mount 1",
+      "worldBounds": [
+        [
+          -1.3282071352005005,
+          -1.3212071657180786
+        ],
+        [
+          24.299001693725586,
+          24.35099983215332
+        ],
+        [
+          10.02400016784668,
+          10.076000213623047
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [
+        {
+          "object": "IFC | IfcWallStandardCase | 16428814",
+          "axis": "X",
+          "planeCoordinateMetres": -1.320904613,
+          "normalSign": -1,
+          "signedRangeMetres": [
+            0.0003025527180786636,
+            0.007302522200500539
+          ],
+          "nearestVertexToleranceMetres": 2e-05,
+          "nearestVertexCount": 48,
+          "nearestVertexBounds": [
+            [
+              -1.3212071657180786,
+              -1.3212071657180786
+            ],
+            [
+              24.300996780395508,
+              24.3490047454834
+            ],
+            [
+              10.025995254516602,
+              10.074005126953125
+            ]
+          ]
+        }
+      ],
+      "architectureRays": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428814",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 0,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+            "point": [
+              -1.3209046125411987,
+              24.325000762939453,
+              10.050000190734863
+            ],
+            "worldNormal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distanceMetres": 0.0038025383837521076
+          }
+        },
+        {
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWall | 10534418",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 127,
+            "materialSlot": 1,
+            "material": "MI_WhiteDove_OC17_Eggshell.001",
+            "point": [
+              -1.3247071504592896,
+              24.77115821838379,
+              10.050000190734863
+            ],
+            "worldNormal": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "distanceMetres": 0.44615742564201355
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-24",
+      "sku": "6924110-BNX",
+      "object": "South Bath 4 | 6924110-BNX | Wall mount 2",
+      "worldBounds": [
+        [
+          -1.32820725440979,
+          -1.3212072849273682
+        ],
+        [
+          23.689001083374023,
+          23.740999221801758
+        ],
+        [
+          10.02400016784668,
+          10.076000213623047
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [
+        {
+          "object": "IFC | IfcWallStandardCase | 16428814",
+          "axis": "X",
+          "planeCoordinateMetres": -1.320904613,
+          "normalSign": -1,
+          "signedRangeMetres": [
+            0.00030267192736821436,
+            0.007302641409790089
+          ],
+          "nearestVertexToleranceMetres": 2e-05,
+          "nearestVertexCount": 48,
+          "nearestVertexBounds": [
+            [
+              -1.3212072849273682,
+              -1.3212072849273682
+            ],
+            [
+              23.690996170043945,
+              23.739004135131836
+            ],
+            [
+              10.025995254516602,
+              10.074005126953125
+            ]
+          ]
+        }
+      ],
+      "architectureRays": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428814",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 1,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+            "point": [
+              -1.3209046125411987,
+              23.71500015258789,
+              10.050000190734863
+            ],
+            "worldNormal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distanceMetres": 0.003802657127380371
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-25",
+      "sku": "6947110-BNX",
+      "object": "South Bath 4 | 6947110-BNX | Wall mount 1",
+      "worldBounds": [
+        [
+          -1.3279045820236206,
+          -1.3209046125411987
+        ],
+        [
+          24.385601043701172,
+          24.437599182128906
+        ],
+        [
+          9.744000434875488,
+          9.796000480651855
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [
+        {
+          "object": "IFC | IfcWallStandardCase | 16428814",
+          "axis": "X",
+          "planeCoordinateMetres": -1.320904613,
+          "normalSign": -1,
+          "signedRangeMetres": [
+            -4.588012192385804e-10,
+            0.006999969023620656
+          ],
+          "nearestVertexToleranceMetres": 2e-05,
+          "nearestVertexCount": 48,
+          "nearestVertexBounds": [
+            [
+              -1.3209046125411987,
+              -1.3209046125411987
+            ],
+            [
+              24.387596130371094,
+              24.435604095458984
+            ],
+            [
+              9.74599552154541,
+              9.794005393981934
+            ]
+          ]
+        }
+      ],
+      "architectureRays": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428814",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 0,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+            "point": [
+              -1.3209046125411987,
+              24.41160011291504,
+              9.770000457763672
+            ],
+            "worldNormal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distanceMetres": 0.003499984974041581
+          }
+        },
+        {
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWall | 10534418",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 127,
+            "materialSlot": 1,
+            "material": "MI_WhiteDove_OC17_Eggshell.001",
+            "point": [
+              -1.3244045972824097,
+              24.77115821838379,
+              9.770000457763672
+            ],
+            "worldNormal": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "distanceMetres": 0.35955810546875
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-25",
+      "sku": "6947110-BNX",
+      "object": "South Bath 4 | 6947110-BNX | Wall mount 2",
+      "worldBounds": [
+        [
+          -1.3279045820236206,
+          -1.3209046125411987
+        ],
+        [
+          24.18239974975586,
+          24.234397888183594
+        ],
+        [
+          9.744000434875488,
+          9.796000480651855
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [
+        {
+          "object": "IFC | IfcWallStandardCase | 16428814",
+          "axis": "X",
+          "planeCoordinateMetres": -1.320904613,
+          "normalSign": -1,
+          "signedRangeMetres": [
+            -4.588012192385804e-10,
+            0.006999969023620656
+          ],
+          "nearestVertexToleranceMetres": 2e-05,
+          "nearestVertexCount": 48,
+          "nearestVertexBounds": [
+            [
+              -1.3209046125411987,
+              -1.3209046125411987
+            ],
+            [
+              24.18439483642578,
+              24.232402801513672
+            ],
+            [
+              9.74599552154541,
+              9.794005393981934
+            ]
+          ]
+        }
+      ],
+      "architectureRays": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428814",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 0,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+            "point": [
+              -1.3209046125411987,
+              24.208398818969727,
+              9.770000457763672
+            ],
+            "worldNormal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distanceMetres": 0.0034999847412109375
+          }
+        }
+      ]
+    },
+    {
+      "assemblyId": "south-3-26",
+      "sku": "6950110-BNX",
+      "object": "South Bath 4 | 6950110-BNX | Wall mount 1",
+      "worldBounds": [
+        [
+          -1.3279045820236206,
+          -1.3209046125411987
+        ],
+        [
+          23.520000457763672,
+          23.571998596191406
+        ],
+        [
+          9.144000053405762,
+          9.196000099182129
+        ]
+      ],
+      "eligibleInActiveViewLayer": true,
+      "sourcePlaneContacts": [
+        {
+          "object": "IFC | IfcWallStandardCase | 16428814",
+          "axis": "X",
+          "planeCoordinateMetres": -1.320904613,
+          "normalSign": -1,
+          "signedRangeMetres": [
+            -4.588012192385804e-10,
+            0.006999969023620656
+          ],
+          "nearestVertexToleranceMetres": 2e-05,
+          "nearestVertexCount": 48,
+          "nearestVertexBounds": [
+            [
+              -1.3209046125411987,
+              -1.3209046125411987
+            ],
+            [
+              23.521995544433594,
+              23.570003509521484
+            ],
+            [
+              9.145995140075684,
+              9.194005012512207
+            ]
+          ]
+        }
+      ],
+      "architectureRays": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "hit": {
+            "object": "IFC | IfcWallStandardCase | 16428814",
+            "kind": "wall",
+            "evaluatedPolygonIndex": 0,
+            "materialSlot": 0,
+            "material": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall.001",
+            "point": [
+              -1.3209046125411987,
+              23.54599952697754,
+              9.170000076293945
+            ],
+            "worldNormal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distanceMetres": 0.0034999847412109375
+          }
+        }
+      ]
+    }
+  ],
+  "verticalClosure": {
+    "samples": 25,
+    "floorHits": 25,
+    "ceilingHits": 25,
+    "floorRangeMetres": [
+      8.53439998626709,
+      8.534408569335938
+    ],
+    "ceilingRangeMetres": [
+      11.325223922729492,
+      11.325223922729492
+    ],
+    "sampledFloorVariationMm": 0.00858306884765625,
+    "sampledMinFloorToCeilingMm": 2790.8153533935547
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "DIAG01_STOP_NATIVE_ERROR",
+  "mode": "verify",
+  "variant": "EMERALD",
+  "error": "'ImagePackedFile' object has no attribute 'size'",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization_replacement\\diag01_native.py\", line 532, in main\n    verify(variant)\n    ~~~~~~^^^^^^^^^\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization_replacement\\diag01_native.py\", line 370, in verify\n    result = verify_full(variant, include_packed=True)\n  File \"E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization_replacement\\diag01_native.py\", line 301, in verify_full\n    require(pi.size == old['bytes'] and sha256(pi.data).hexdigest() == old['sha256'],\n            ^^^^^^^\nAttributeError: 'ImagePackedFile' object has no attribute 'size'\n",
+  "opened_path": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\xhigh_visualization_replacement\\derivatives\\DIAG01\\Wieland-North-N3-CURRENT-EmeraldWet3Planes-FLAT_COLOR-NONRELEASE-DIAG01-v001.blend",
+  "source_sha": "76c80339ba316fbb772648e6f8aad220afed7f2fe2957564362a09f10caa4f3d",
+  "scene_saved_by_this_error_handler": false,
+  "generated_utc": "2026-11-23T01:44:16.885154+00:00"
+}

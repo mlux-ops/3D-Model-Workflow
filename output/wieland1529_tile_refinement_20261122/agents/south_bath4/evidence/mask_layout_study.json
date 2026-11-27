@@ -1,0 +1,155 @@
+{
+  "status": "MASK-BASED STUDY ONLY; NOT FINISHED-FACE SURVEY OR ACCEPTED LAYOUT",
+  "source": "E:\\Claude\\3D-Model-Workflow\\output\\wieland1529_tile_refinement_20261122\\agents\\visualization\\NATIVE_SURFACE_LAYERS.md",
+  "source_sha256": "5ea393d6774db4dbecbe5cd4a9f7e084394f33ebad722a7c51f75c8096101711",
+  "source_wall_layer": "Interior finish study | South Bath 4 | Cortar Bone Ribbed wall",
+  "source_floor_layer": "Interior finish study | South primary bath, shower floor and WC | Capri Oyster 24 x 24",
+  "source_wall_mask": {
+    "X": {
+      "min_m": -2.8452001,
+      "max_m": -1.3207999,
+      "span_mm": 1524.4002
+    },
+    "Z": {
+      "min_m": 8.5338001,
+      "max_m": 10.9652004,
+      "span_mm": 2431.4003
+    }
+  },
+  "source_floor_mask": {
+    "X": {
+      "min_m": -2.8450999,
+      "max_m": -1.3207,
+      "span_mm": 1524.3999000000001
+    },
+    "Y": {
+      "min_m": 22.6564007,
+      "max_m": 24.7901993,
+      "span_mm": 2133.7986000000024
+    }
+  },
+  "joint_mm": 2.0,
+  "catalog_body_mm": {
+    "wall": [
+      598,
+      1198,
+      9
+    ],
+    "floor_A": [
+      598,
+      598,
+      9
+    ],
+    "floor_B": [
+      298,
+      598,
+      9
+    ]
+  },
+  "uncovered_after_four_horizontal_or_two_vertical_full_bodies_mm": 33.40029999999979,
+  "resulting_extra_body_strip_after_another_2mm_joint_mm": 31.40029999999979,
+  "studies": [
+    {
+      "id": "A-W",
+      "title": "A / horizontal Clay wall",
+      "w": 1524.4002,
+      "h": 2431.4003,
+      "columns": [
+        761.2001,
+        761.2001
+      ],
+      "rows": [
+        314.7001499999999,
+        598.0,
+        598.0,
+        598.0,
+        314.7001499999999
+      ],
+      "color": [
+        171,
+        163,
+        151
+      ],
+      "note": "Two equal cut columns; check centre joint against fixed fittings."
+    },
+    {
+      "id": "B-W",
+      "title": "B / vertical Bone wall",
+      "w": 1524.4002,
+      "h": 2431.4003,
+      "columns": [
+        461.2001,
+        598.0,
+        461.2001
+      ],
+      "rows": [
+        614.7001499999999,
+        1198.0,
+        614.7001499999999
+      ],
+      "color": [
+        220,
+        215,
+        203
+      ],
+      "note": "Joint layout only. Ribbed profile and wet use remain unverified."
+    },
+    {
+      "id": "A-F",
+      "title": "A / square Clay floor mask",
+      "w": 1524.3999000000001,
+      "h": 2133.7986000000024,
+      "columns": [
+        461.19995000000006,
+        598.0,
+        461.19995000000006
+      ],
+      "rows": [
+        465.8993000000012,
+        598.0,
+        598.0,
+        465.8993000000012
+      ],
+      "color": [
+        171,
+        163,
+        151
+      ],
+      "note": "Mask rectangle only; door, perimeter and pan cuts are not resolved."
+    },
+    {
+      "id": "B-F",
+      "title": "B / Charcoal floor mask",
+      "w": 1524.3999000000001,
+      "h": 2133.7986000000024,
+      "columns": [
+        161.19995000000006,
+        298.0,
+        298.0,
+        298.0,
+        298.0,
+        161.19995000000006
+      ],
+      "rows": [
+        465.8993000000012,
+        598.0,
+        598.0,
+        465.8993000000012
+      ],
+      "color": [
+        102,
+        104,
+        99
+      ],
+      "note": "Long direction along model Y for comparison; confirm room orientation."
+    }
+  ],
+  "limitations": [
+    "Shader masks are not independent finished-face surveys or area takeoffs.",
+    "No fixture centres, niche outlines, exposed-edge build-up or thresholds have been measured here.",
+    "Actual corners and returns require integrator confirmation before using these cuts.",
+    "The level floor mask is not a point-drain pan or slope layout.",
+    "Colors are diagram tones, not calibrated physical samples; line widths are diagrammatic.",
+    "No Blender models, materials, lights, cameras or source images were modified."
+  ]
+}
