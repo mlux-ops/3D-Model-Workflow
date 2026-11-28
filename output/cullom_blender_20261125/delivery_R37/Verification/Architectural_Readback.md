@@ -1,0 +1,15 @@
+# R37 architectural and material readback
+
+**Cullom_BL-R37_Refined_House_Site_Garage.blend** · SHA-256 `2d190d0e193efe39d05cefcd3f915eca4e68e25875fcf537ce59dd48456a87ff` · Blender 5.3.0
+
+- **Native geometry.** 30,161 evaluated faces on 632 editable meshes. Blender validation repairs 0, render triangles at or below 10⁻¹² m² 0, unassigned faces 0. Among 13,612 textured triangle sides, 0 lack a bound UV layer and 0 have collapsed coordinates. The native audit also records 6,476 boundary edges and 112 edges with excessive incidence, using rounded 1 µm world coordinates.
+- **Footprint and support.** Across the four elevations and roof plan, 80 mm model-space projection stations show 0 lost and 0 added silhouette hits against `09j`. The support audit finds 5 disconnected object groups with a 2 mm contact window and 0 with a 10 mm contact window.
+- **Driveway and entry.** 2,600/2,600 driveway points and 25/25 garage slab points found a surface. The 640 ft² travel footprint has 0.00000 ft² uncovered beyond the 1/32 in joint allowance. At the main entry, 267/267 surface points hit and 13/13 elevations match within ½ in.
+- **House stair.** 13,842/13,842 interior-band headroom samples reach 80 in. Lowest sampled headroom is 89.428 in. The narrowest of 45 transverse center sections gives 36.122 in at 80 in overhead, measured at a 0.1 in pitch. Boarding and transfer bands contain 8,460 stations with 0 floor misses and 0 headroom misses. The 36 in basement approach has 0 floor misses and 0 headroom misses across 1,332 stations.
+  - Continuous clipping on all 45 treads recorded 4 nearly vertical riser or partition contacts below 0.0001 in² of projected area each and 1 wall-edge patch above that threshold. The Lower · Stair hall | Lower-level curved plaster return clips 0.319 in² of summed projection at the margin, at least 17.49 in from the centerline.
+- **Garage travel and track.** 15,773 walking stations have a minimum measured headroom of 80.055 in. The 1,848 transfer-portal stations have 0 floor misses and 0 headroom misses. 18 clipped walking volumes show 0 intruding surfaces. The overhead leaf's 362 poses with 4 panels each show 0 conflicting panels and a 5.255 in gap to the landing. The 12 bracket interfaces use 36 witnesses with a maximum measured distance of 0.000274 mm against a 0.020 mm tolerance.
+- **Cladding and glazing.** 1,740/1,740 west plinth stations present fiber cement. R1 finish matches 315/315 interior and adjacent control stations, and the mudroom shows glass-only crossings at 9/9 stations. The 23 exterior apertures have 334/345 glass-only rays.
+  - 6095711, 12/15 glass-only rays. Cullom 15 | frame (R37 | Dark bronze window extrusion, 3 rays).
+  - 6095713, 12/15 glass-only rays. Cullom 16 | frame (R37 | Dark bronze window extrusion, 3 rays).
+  - 6095721, 12/15 glass-only rays. Cullom 19 | frame (R37 | Dark bronze window extrusion, 3 rays).
+  - 6095724, 13/15 glass-only rays. 6934208/7015668/7015670 (SKP | V2 Wall White / Default Back, 2 rays).

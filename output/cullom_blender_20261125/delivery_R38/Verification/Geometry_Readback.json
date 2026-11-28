@@ -1,0 +1,542 @@
+{
+  "sha256": "03bbb3a1efa4db71fb9a4f1a6c792fa2f65f6d2782d01769c866455cdb288948",
+  "baseline_sha256": "2d190d0e193efe39d05cefcd3f915eca4e68e25875fcf537ce59dd48456a87ff",
+  "passed": true,
+  "object_counts": {
+    "MESH": 633,
+    "CAMERA": 6,
+    "LIGHT": 1,
+    "EMPTY": 13
+  },
+  "untouched_original_meshes": 624,
+  "edited_existing_objects": [
+    "First · Painted millwork 04",
+    "First · Powder and mudroom | Partition with door reveals",
+    "House · East base",
+    "House · East body",
+    "House · Oakley cedar corner | north return",
+    "House · South base",
+    "House · South body",
+    "House · South plinth"
+  ],
+  "new_objects": [
+    "House · Oakley and garage-side | folded bronze story flashing",
+    "Oakley | Markup detail",
+    "Oakley | Terrace connection"
+  ],
+  "retained_source_paints": 154,
+  "unchanged_original_materials": 229,
+  "new_materials": {
+    "Oakley | Matte black brick · vertical stack bond": "Assign the requested vertical stack-bond black brick and mortar to the exposed inset.",
+    "R38 | Warm grey cast concrete": "Assign a dedicated cast-concrete finish to the two marked panels and their returns."
+  },
+  "assets": {
+    "image_status_counts": {
+      "packed": 26
+    },
+    "nonpacked_paths": [],
+    "libraries": [],
+    "missing_datablocks": [],
+    "missing_modifier_references": []
+  },
+  "packed_images_match_baseline": true,
+  "geometry": {
+    "scene_sha256": "03bbb3a1efa4db71fb9a4f1a6c792fa2f65f6d2782d01769c866455cdb288948",
+    "triangle_export_sha256": "1ffe4ee4f249d84e975a58cd13b2d9408df773912f6eedad3e6b9b265f67fd36",
+    "spatial_tolerance_m": 5e-06,
+    "triangles": 52185,
+    "degenerate_triangles": 0,
+    "surfaces": {
+      "cross": {
+        "tri_pairs": 0,
+        "object_pairs": 0,
+        "self_tri_pairs": 0,
+        "measure": 0.0,
+        "both_triangle_altitudes_above_tolerance": 0
+      },
+      "coplanar_same": {
+        "tri_pairs": 0,
+        "object_pairs": 0,
+        "self_tri_pairs": 0,
+        "measure": 0.0,
+        "both_triangle_altitudes_above_tolerance": 0
+      },
+      "coplanar_opposed": {
+        "tri_pairs": 6949,
+        "object_pairs": 708,
+        "self_tri_pairs": 93,
+        "measure": 1631.2735129977762,
+        "both_triangle_altitudes_above_tolerance": 6949
+      },
+      "t_contact": {
+        "tri_pairs": 12119,
+        "object_pairs": 916,
+        "self_tri_pairs": 44,
+        "measure": 3000.182378441958,
+        "both_triangle_altitudes_above_tolerance": 11131
+      }
+    },
+    "continuation": {
+      "object_pairs": 0,
+      "self_object_pairs": 0,
+      "segment_records": 0,
+      "unique_segments": 0,
+      "total_length_m": 0,
+      "elapsed_s": 27.8,
+      "adjacency": "exhaustive 4D object-and-spatial bounding box"
+    },
+    "component_containment": {
+      "parts": 995,
+      "closed_parts": 837,
+      "open_parts": 158,
+      "coherent_input_closed": 837,
+      "degenerate_only_triangles": 0,
+      "opposite_nested_voids": 0,
+      "independent_surface_hits_available": true,
+      "closed_positive_overlap_candidates": 0,
+      "open_surfaces_enclosed": 0,
+      "sub_tolerance_open_component_witnesses": 19,
+      "findings": 0
+    },
+    "closed_volume": {
+      "measurable_volume_overlaps": 0,
+      "min_report_volume_m3": 1e-12,
+      "min_effective_thickness_m": 5e-06,
+      "below_tolerance": 380,
+      "sub_tolerance_sum_m3": 2.387017378025634e-05,
+      "object_pair_count": 0,
+      "largest_component_pair_volume_m3": 0,
+      "components": 995,
+      "native_closed": 837,
+      "accepted_solids": 837,
+      "rejected_closed": [],
+      "identified_cavities": 0,
+      "narrow_phase_pairs": 1079,
+      "boolean_errors": [],
+      "conditioned_shells": 1,
+      "input_signed_volume_area_and_bounds_validated": true
+    },
+    "conformed_volume": {
+      "measurable_volume_overlaps": 0,
+      "min_report_volume_m3": 1e-12,
+      "min_effective_thickness_m": 5e-06,
+      "below_tolerance": 380,
+      "sub_tolerance_sum_m3": 2.3870173788925027e-05,
+      "object_pair_count": 0,
+      "largest_component_pair_volume_m3": 0,
+      "components": 938,
+      "native_closed": 838,
+      "accepted_solids": 838,
+      "rejected_closed": [],
+      "identified_cavities": 0,
+      "narrow_phase_pairs": 1084,
+      "boolean_errors": [],
+      "conditioned_shells": 1,
+      "input_signed_volume_area_and_bounds_validated": true
+    },
+    "sheet_interiors": {
+      "sheet_triangles_tested": 8703,
+      "embedded_triangle_solid_pairs": 0,
+      "embedded_distinct_triangles": 0,
+      "object_pairs": 0,
+      "witness_clearance_sample_m": 5e-06
+    },
+    "opposed_faces": {
+      "pairs": 6949,
+      "total_m2": 1631.2735129977762,
+      "area_m2_by_class": {
+        "closed/closed | closed bodies meet": 1630.454880112895,
+        "closed/closed | nonplanar component, inspect backing": 0.00016178195024356366,
+        "closed/open | components have geometry in opposite half-spaces": 0.8184711029416805
+      },
+      "unbacked_planar_pair_count": 0,
+      "nonplanar_projected_area_by_cluster_representative_m2": {
+        "inconclusive local winding": 0.00016178195024356366
+      },
+      "nonplanar_cluster_representative_count": {
+        "inconclusive local winding": 1
+      }
+    }
+  },
+  "edited_mesh_topology": {
+    "First · Painted millwork 04": {
+      "native_components": [
+        1,
+        1
+      ],
+      "closed_components": [
+        1,
+        1
+      ],
+      "closed_volume_m3": [
+        2.1317908923696978,
+        2.079291812777928
+      ],
+      "edge_counts": [
+        {
+          "wire": 0,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "inconsistent_winding": 0
+        },
+        {
+          "wire": 0,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "inconsistent_winding": 0
+        }
+      ],
+      "newly_exposed_edge_portions": {}
+    },
+    "First · Powder and mudroom | Partition with door reveals": {
+      "native_components": [
+        1,
+        1
+      ],
+      "closed_components": [
+        1,
+        1
+      ],
+      "closed_volume_m3": [
+        1.506216463152498,
+        1.5025760410722926
+      ],
+      "edge_counts": [
+        {
+          "wire": 0,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "inconsistent_winding": 0
+        },
+        {
+          "wire": 0,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "inconsistent_winding": 0
+        }
+      ],
+      "newly_exposed_edge_portions": {}
+    },
+    "House · East base": {
+      "native_components": [
+        7,
+        8
+      ],
+      "closed_components": [
+        1,
+        1
+      ],
+      "closed_volume_m3": [
+        0.8102611128526749,
+        0.763246527619453
+      ],
+      "edge_counts": [
+        {
+          "wire": 0,
+          "boundary": 179,
+          "nonmanifold": 3,
+          "inconsistent_winding": 0
+        },
+        {
+          "wire": 0,
+          "boundary": 148,
+          "nonmanifold": 1,
+          "inconsistent_winding": 0
+        }
+      ],
+      "newly_exposed_edge_portions": {
+        "boundary": [
+          {
+            "endpoints_m": [
+              [
+                18.294937133789062,
+                6.347410202026367,
+                4.374006271362305
+              ],
+              [
+                18.294937133789062,
+                6.34745979309082,
+                4.374006271362305
+              ]
+            ],
+            "uncovered_length_m": 4.9591064453125e-05
+          },
+          {
+            "endpoints_m": [
+              [
+                18.294937133789062,
+                6.4617600440979,
+                4.374006271362305
+              ],
+              [
+                18.294937133789062,
+                6.461810111999512,
+                4.374006271362305
+              ]
+            ],
+            "uncovered_length_m": 5.0067901611328125e-05
+          },
+          {
+            "endpoints_m": [
+              [
+                18.565366744995117,
+                6.34745979309082,
+                4.374006271362305
+              ],
+              [
+                18.56536865234375,
+                6.052391529083252,
+                4.374006271362305
+              ]
+            ],
+            "uncovered_length_m": 0.295068264013733
+          },
+          {
+            "endpoints_m": [
+              [
+                18.565366744995117,
+                6.34745979309082,
+                4.374006271362305
+              ],
+              [
+                18.59973907470703,
+                6.34745979309082,
+                4.374006271362305
+              ]
+            ],
+            "uncovered_length_m": 0.03437232971191406
+          },
+          {
+            "endpoints_m": [
+              [
+                18.565366744995117,
+                6.461759567260742,
+                4.374006271362305
+              ],
+              [
+                18.56536865234375,
+                7.926484107971191,
+                4.374006271362305
+              ]
+            ],
+            "uncovered_length_m": 1.4647245407116911
+          },
+          {
+            "endpoints_m": [
+              [
+                18.565366744995117,
+                6.461759567260742,
+                4.374006271362305
+              ],
+              [
+                18.59973907470703,
+                6.4617600440979,
+                4.374006271362305
+              ]
+            ],
+            "uncovered_length_m": 0.03437232971522157
+          },
+          {
+            "endpoints_m": [
+              [
+                18.5914249420166,
+                7.926484107971191,
+                4.374006271362305
+              ],
+              [
+                18.59973907470703,
+                7.926484107971191,
+                4.374006271362305
+              ]
+            ],
+            "uncovered_length_m": 0.008314132690429688
+          },
+          {
+            "endpoints_m": [
+              [
+                18.5914249420166,
+                7.926484107971191,
+                4.374006271362305
+              ],
+              [
+                18.59973907470703,
+                7.926484107971191,
+                4.374006271362305
+              ]
+            ],
+            "uncovered_length_m": 0.008314132690429688
+          }
+        ]
+      }
+    },
+    "House · East body": {
+      "native_components": [
+        1,
+        4
+      ],
+      "closed_components": [
+        1,
+        4
+      ],
+      "closed_volume_m3": [
+        10.248839704365647,
+        10.249987435523904
+      ],
+      "edge_counts": [
+        {
+          "wire": 0,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "inconsistent_winding": 0
+        },
+        {
+          "wire": 0,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "inconsistent_winding": 0
+        }
+      ],
+      "newly_exposed_edge_portions": {}
+    },
+    "House · Oakley and garage-side | folded bronze story flashing": {
+      "native_components": [
+        null,
+        1
+      ],
+      "closed_components": [
+        null,
+        1
+      ],
+      "closed_volume_m3": [
+        null,
+        0.004032051075884859
+      ],
+      "edge_counts": [
+        null,
+        {
+          "wire": 0,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "inconsistent_winding": 0
+        }
+      ],
+      "newly_exposed_edge_portions": {}
+    },
+    "House · Oakley cedar corner | north return": {
+      "native_components": [
+        1,
+        1
+      ],
+      "closed_components": [
+        1,
+        1
+      ],
+      "closed_volume_m3": [
+        0.00578391801997845,
+        0.006053498754333472
+      ],
+      "edge_counts": [
+        {
+          "wire": 0,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "inconsistent_winding": 0
+        },
+        {
+          "wire": 0,
+          "boundary": 0,
+          "nonmanifold": 0,
+          "inconsistent_winding": 0
+        }
+      ],
+      "newly_exposed_edge_portions": {}
+    },
+    "House · South base": {
+      "native_components": [
+        6,
+        6
+      ],
+      "closed_components": [
+        0,
+        0
+      ],
+      "closed_volume_m3": [
+        0,
+        0
+      ],
+      "edge_counts": [
+        {
+          "wire": 0,
+          "boundary": 163,
+          "nonmanifold": 11,
+          "inconsistent_winding": 0
+        },
+        {
+          "wire": 0,
+          "boundary": 163,
+          "nonmanifold": 11,
+          "inconsistent_winding": 0
+        }
+      ],
+      "newly_exposed_edge_portions": {}
+    },
+    "House · South body": {
+      "native_components": [
+        5,
+        6
+      ],
+      "closed_components": [
+        0,
+        1
+      ],
+      "closed_volume_m3": [
+        0,
+        0.000556019393288476
+      ],
+      "edge_counts": [
+        {
+          "wire": 0,
+          "boundary": 391,
+          "nonmanifold": 5,
+          "inconsistent_winding": 0
+        },
+        {
+          "wire": 0,
+          "boundary": 391,
+          "nonmanifold": 5,
+          "inconsistent_winding": 0
+        }
+      ],
+      "newly_exposed_edge_portions": {}
+    },
+    "House · South plinth": {
+      "native_components": [
+        16,
+        16
+      ],
+      "closed_components": [
+        0,
+        0
+      ],
+      "closed_volume_m3": [
+        0,
+        0
+      ],
+      "edge_counts": [
+        {
+          "wire": 0,
+          "boundary": 502,
+          "nonmanifold": 13,
+          "inconsistent_winding": 0
+        },
+        {
+          "wire": 0,
+          "boundary": 505,
+          "nonmanifold": 13,
+          "inconsistent_winding": 0
+        }
+      ],
+      "newly_exposed_edge_portions": {}
+    }
+  }
+}

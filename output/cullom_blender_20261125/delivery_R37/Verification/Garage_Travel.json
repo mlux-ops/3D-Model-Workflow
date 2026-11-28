@@ -1,0 +1,74 @@
+{
+  "model": "C:\\Users\\cowey\\OneDrive\\Documents\\ChatGPT\\2300 W Cullom - Master Library\\03_Models\\BL-R37\\Cullom_BL-R37_Refined_House_Site_Garage.blend",
+  "walking_patches": {
+    "grade vestibule": {
+      "points": 3432,
+      "min_headroom_in": 96.54391139773873,
+      "min_at": [
+        747.1256896551724,
+        296.99907894736845,
+        "Garage \u00b7 Terrace flight and turning landing"
+      ]
+    },
+    "lower flight": {
+      "points": 3256,
+      "min_headroom_in": 80.05498518876205,
+      "min_at": [
+        785.915,
+        254.035,
+        "Garage \u00b7 Roof deck structure with stairwell"
+      ]
+    },
+    "turning landing and crosslink": {
+      "points": 3397,
+      "min_headroom_in": null
+    },
+    "upper flight": {
+      "points": 2664,
+      "min_headroom_in": null
+    },
+    "upper landing": {
+      "points": 1332,
+      "min_headroom_in": null
+    },
+    "terrace passage": {
+      "points": 1692,
+      "min_headroom_in": null
+    }
+  },
+  "fail_examples": [],
+  "continuous_clearance": {
+    "prisms": 18,
+    "checked_height_in": 80,
+    "numerical_boundary_in": 0.01,
+    "triangles_clipped": 52,
+    "penetrating_surfaces": 0,
+    "examples": []
+  },
+  "door_sweep": {
+    "poses": 362,
+    "rigid_panels_per_pose": 4,
+    "panel_width_in": 192,
+    "pin_spacing_in": 21,
+    "horizontal_fully_open": true,
+    "actual_leaf_envelope_inches": [
+      [
+        794.88985,
+        60.04999999999506,
+        4.255000000000362
+      ],
+      [
+        986.88985,
+        156.74500000055264,
+        101.12500000000495
+      ]
+    ],
+    "conflicting_poses": [],
+    "conflicting_pose_panels": 0,
+    "fixed_bvh_candidates": [
+      "Context \u00b7 Oakley and Cullom | street, walks, parkways an"
+    ],
+    "clearance_between_swept_leaf_and_landing_in": 5.254999999447364,
+    "track_to_landing_clearance_in": 3.0
+  }
+}

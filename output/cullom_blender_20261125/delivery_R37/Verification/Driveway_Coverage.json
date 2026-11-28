@@ -1,0 +1,43 @@
+{
+  "sha256": "2d190d0e193efe39d05cefcd3f915eca4e68e25875fcf537ce59dd48456a87ff",
+  "sections": [
+    {
+      "section": "Oakley roadway approach",
+      "area_in2": 7296.0,
+      "raw_missing_area_in2": 0.0,
+      "missing_at_edge_tolerance_in2": 0.0,
+      "missing_beyond_1_32in_joint_allowance_in2": 0.0,
+      "coverage_of_design_grade_percent": 100.0
+    },
+    {
+      "section": "Parkway ramp",
+      "area_in2": 17280.0,
+      "raw_missing_area_in2": 0.0,
+      "missing_at_edge_tolerance_in2": 0.0,
+      "missing_beyond_1_32in_joint_allowance_in2": 0.0,
+      "coverage_of_design_grade_percent": 100.0
+    },
+    {
+      "section": "Sidewalk and private approach",
+      "area_in2": 24192.0,
+      "raw_missing_area_in2": 9.600192,
+      "missing_at_edge_tolerance_in2": 7.872192,
+      "missing_beyond_1_32in_joint_allowance_in2": 0.0,
+      "coverage_of_design_grade_percent": 99.960317
+    },
+    {
+      "section": "Threshold and slab footprint including side stair",
+      "area_in2": 43392.0,
+      "raw_missing_area_in2": 0.001152,
+      "missing_at_edge_tolerance_in2": 0.0,
+      "missing_beyond_1_32in_joint_allowance_in2": 0.0,
+      "coverage_of_design_grade_percent": 99.999997
+    }
+  ],
+  "total_route_area_sq_ft": 640.0,
+  "uncovered_sq_ft_at_tolerance": 0.054668,
+  "uncovered_sq_ft_beyond_paving_joints": 0.0,
+  "grade_tolerance_in": 0.1,
+  "edge_tolerance_in": 0.003,
+  "method": "Clip every native non-turf upward triangle to the intended roadway, 2% ramp, sidewalk, sill and floor grade. Union their projected polygons over the 16-foot opening width. This checks floor coverage below the side stair; horizontal vehicle clear width is measured separately."
+}

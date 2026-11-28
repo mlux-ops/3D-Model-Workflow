@@ -1805,3 +1805,10 @@ For basement, second-floor and fourth-floor bed walls: horizontal rail lower/upp
 
 ## Deliverable status
 R06, same Library item libfile_d3bbeef37dd88191a254503c3f8d541e version5, remains current. No misleading R07 PDF issued. Need a measured native/DXF/DWG export of these three clean elevations with finished-floor, ceiling and wall faces present, or explicit dimension strings supplied from Revit. This would permit exact setting-out dimensions without changing the production model.
+
+## 2300 W Cullom BL-R36 and native SketchUp transfer — 2026-11-27
+
+- The registered Blender background connector timed out after 120 seconds while reading BL-R35. The same Blender Lab 1.0.3 package in the workflow checkout built and reopened BL-R36 successfully when its CLI helper used the explicit Blender 5.3.0 executable. The saved-file geometry and asset checks passed.
+- The managed Windows account could not use Python's restrictive temporary-directory ACL for SketchUp texture extraction. The reusable reader now stages outputs in a new directory that inherits the destination ACL and verifies the exported PNGs. Repeat extraction produced identical geometry, material records and all 26 texture files.
+- DriveFS returned “Incorrect function” when reading the project notes. The Google Drive connector supplied the project context, source authority and current SketchUp folder listing.
+- Blender reported local thumbnail and OptiX cache write errors under the managed account. The native model save, fresh readback and Cycles overview render completed. File hashes verified the release in the project library and native production folder.

@@ -1,0 +1,1324 @@
+{
+  "drawing_date": "2026-11-25",
+  "coordinate_frame": "Drawing x north from Cullom, y west from Oakley. Blender metre bounds are local.",
+  "documents": [
+    {
+      "file": "Phase1_Nov25.pdf",
+      "sha256": "efee3a67fc600aea9551ffb51e2eec3f3b74ec08bdd60726be05ed7d20f04642"
+    },
+    {
+      "file": "Phase1_DXF_Nov25_source.zip",
+      "sha256": "1c6917db46b3176515c7739fcb63180396e29215ec6459e2e28425bcdff6b50e"
+    },
+    {
+      "file": "P1_LL.dxf",
+      "sha256": "82adf26332267417e58c31480a509770859c4b4dde4e8b8c6aa9c944330b45c7"
+    },
+    {
+      "file": "P1_1F.dxf",
+      "sha256": "06cab89f57797aa17bf790c8f0f28b29bcab55709150d5f569ea6410e2b9a6f3"
+    },
+    {
+      "file": "P1_2F.dxf",
+      "sha256": "665035d29acb9e81801361416c9745f3da246181210a084a35042280326a1420"
+    },
+    {
+      "file": "P1_RF.dxf",
+      "sha256": "95e6d34ceca2d200d92024e4a86dade810c1c5755aae61c1826ff94f2148495d"
+    }
+  ],
+  "extent": "November 25 drawing controls matched to named objects in freshly read R32/R35 inventories. R32 names also independently checked against the archived R32 inspection. Bounds use world-axis boxes. Rough openings, code, survey, engineering and fixity are not inferred from jambs or tags.",
+  "rows": [
+    {
+      "element": "Phase 1 exterior envelope",
+      "drawing": "25 ft 7 in wide × 46 ft 4 in deep plus 3 ft cantilevered bay. PDF floor area about 2,473 sq ft; DXF about 2,475 sq ft.",
+      "locators": [
+        "Phase1_Nov25.pdf p. 1, phase summary",
+        "A-102 / P1_1F.dxf / MTEXT 116C"
+      ],
+      "R32_objects": [
+        "P1_1F | wall assemblies - CAD profile",
+        "P1_2F | wall assemblies - CAD profile"
+      ],
+      "R35_objects": [
+        "P1_1F | wall assemblies - CAD profile",
+        "P1_2F | wall assemblies - CAD profile"
+      ],
+      "coordination": "Model assembly bounds include projections. Floor area is a schematic input."
+    },
+    {
+      "element": "LL datum",
+      "drawing": "Drawing elevation -1.5748 m (project grade datum).",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DC",
+        "A-104 / P1_RF.dxf / MTEXT 2DF"
+      ],
+      "R32_objects": [
+        "P1_LL | finished slab and underside"
+      ],
+      "R35_objects": [
+        "P1_LL | finished slab and underside"
+      ],
+      "coordination": "Native slab top or wall base, per element.",
+      "measured_world_elevation_m": {
+        "R32": -1.5748,
+        "R35": -1.5748
+      }
+    },
+    {
+      "element": "1F datum",
+      "drawing": "Drawing elevation 1.6256 m (project grade datum).",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT CFC",
+        "A-104 / P1_RF.dxf / MTEXT 2DF"
+      ],
+      "R32_objects": [
+        "P1_1F | wall assemblies - CAD profile"
+      ],
+      "R35_objects": [
+        "P1_1F | wall assemblies - CAD profile"
+      ],
+      "coordination": "Native slab top or wall base, per element.",
+      "measured_world_elevation_m": {
+        "R32": 1.6256,
+        "R35": 1.6256
+      }
+    },
+    {
+      "element": "2F datum",
+      "drawing": "Drawing elevation 4.826 m (project grade datum).",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D00",
+        "A-104 / P1_RF.dxf / MTEXT 2DF"
+      ],
+      "R32_objects": [
+        "P1_2F | wall assemblies - CAD profile"
+      ],
+      "R35_objects": [
+        "P1_2F | wall assemblies - CAD profile"
+      ],
+      "coordination": "Native slab top or wall base, per element.",
+      "measured_world_elevation_m": {
+        "R32": 4.826,
+        "R35": 4.826
+      }
+    },
+    {
+      "element": "Sunken foyer and entry",
+      "drawing": "Foyer +4 ft 9 1/8 in with one 6 7/8 in rise to 1F. Entry 102 is a pivot door.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT C5B"
+      ],
+      "R32_objects": [
+        "A102 | sunken foyer +4ft9.125in",
+        "R19 | 1F 102 | leaf"
+      ],
+      "R35_objects": [
+        "A102 | sunken foyer +4ft9.125in",
+        "R19 | 1F 102 | leaf"
+      ],
+      "coordination": "Phase 1 entry assembly."
+    },
+    {
+      "element": "Powder room and door 103",
+      "drawing": "Powder WC on west wall and lavatory on east wall. North pocket-door opening runs from y 23 ft 7 1/4 in to 26 ft 0 5/8 in.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT C61"
+      ],
+      "R32_objects": [
+        "P1_1F | wall assemblies - CAD profile",
+        "R19 | 1F 103 | pocket leaf"
+      ],
+      "R35_objects": [
+        "P1_1F | wall assemblies - CAD profile",
+        "R19 | 1F 103 | pocket leaf"
+      ],
+      "coordination": "Pocket operation shown on A-102."
+    },
+    {
+      "element": "G01 rear opening",
+      "drawing": "Rear passage is open in the Revit basis. Confirm whether a door is wanted.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT C55",
+        "A-102 / P1_1F.dxf / MTEXT D01"
+      ],
+      "R32_objects": [
+        "R19 | 1F G01 | HOLD"
+      ],
+      "R35_objects": [
+        "R19 | 1F G01 | HOLD"
+      ],
+      "coordination": "Review marker."
+    },
+    {
+      "element": "LL door B05",
+      "drawing": "Outswing at laundry",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DE",
+        "A-101 / P1_LL.dxf / MTEXT 83B"
+      ],
+      "R32_objects": [
+        "R19 | LL B05 | leaf"
+      ],
+      "R35_objects": [
+        "R19 | LL B05 | leaf"
+      ],
+      "coordination": "Named R32/R35 coordination object."
+    },
+    {
+      "element": "LL door B06",
+      "drawing": "Opening held in inherited model",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DE"
+      ],
+      "R32_objects": [
+        "R19 | LL B06 | HOLD"
+      ],
+      "R35_objects": [
+        "R19 | LL B06 | HOLD"
+      ],
+      "coordination": "Named R32/R35 coordination object."
+    },
+    {
+      "element": "LL door B07",
+      "drawing": "30 in louvered outswing at mechanical room",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DE"
+      ],
+      "R32_objects": [
+        "R19 | LL B07 | louver frame"
+      ],
+      "R35_objects": [
+        "R19 | LL B07 | louver frame"
+      ],
+      "coordination": "Named R32/R35 coordination object."
+    },
+    {
+      "element": "LL door B08",
+      "drawing": "30 in gym/hall",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DE"
+      ],
+      "R32_objects": [
+        "R19 | LL B08 | leaf"
+      ],
+      "R35_objects": [
+        "R19 | LL B08 | leaf"
+      ],
+      "coordination": "Named R32/R35 coordination object."
+    },
+    {
+      "element": "LL door B09",
+      "drawing": "24 in sauna glass",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DE"
+      ],
+      "R32_objects": [
+        "R19 | LL B09 | glass"
+      ],
+      "R35_objects": [
+        "R19 | LL B09 | glass"
+      ],
+      "coordination": "Named R32/R35 coordination object."
+    },
+    {
+      "element": "LL door B10",
+      "drawing": "30 in bath pocket",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DE"
+      ],
+      "R32_objects": [
+        "R19 | LL B10 | pocket leaf"
+      ],
+      "R35_objects": [
+        "R19 | LL B10 | pocket leaf"
+      ],
+      "coordination": "Named R32/R35 coordination object."
+    },
+    {
+      "element": "LL door B11",
+      "drawing": "28 in WC pocket",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DE"
+      ],
+      "R32_objects": [
+        "R19 | LL B11 | pocket leaf"
+      ],
+      "R35_objects": [
+        "R19 | LL B11 | pocket leaf"
+      ],
+      "coordination": "Named R32/R35 coordination object."
+    },
+    {
+      "element": "WB01",
+      "drawing": "40 × 38 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "WB01 | jamb L",
+        "WB01 | jamb R",
+        "WB01 | IGU"
+      ],
+      "R35_objects": [
+        "WB01 | jamb L",
+        "WB01 | jamb R",
+        "WB01 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        34.955,
+        38.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        34.955,
+        38.0
+      ]
+    },
+    {
+      "element": "W214",
+      "drawing": "40 × 38 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W214 | jamb L",
+        "W214 | jamb R",
+        "W214 | IGU"
+      ],
+      "R35_objects": [
+        "W214 | jamb L",
+        "W214 | jamb R",
+        "W214 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        40.0,
+        38.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        40.0,
+        38.0
+      ]
+    },
+    {
+      "element": "W215",
+      "drawing": "40 × 38 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W215 | jamb L",
+        "W215 | jamb R",
+        "W215 | IGU"
+      ],
+      "R35_objects": [
+        "W215 | jamb L",
+        "W215 | jamb R",
+        "W215 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        36.433,
+        38.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        36.433,
+        38.0
+      ]
+    },
+    {
+      "element": "WB03",
+      "drawing": "40 × 38 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "WB03 | jamb L",
+        "WB03 | jamb R",
+        "WB03 | IGU"
+      ],
+      "R35_objects": [
+        "WB03 | jamb L",
+        "WB03 | jamb R",
+        "WB03 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        37.383,
+        38.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        37.383,
+        38.0
+      ]
+    },
+    {
+      "element": "WB04",
+      "drawing": "40 × 38 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "WB04 | jamb L",
+        "WB04 | jamb R",
+        "WB04 | IGU"
+      ],
+      "R35_objects": [
+        "WB04 | jamb L",
+        "WB04 | jamb R",
+        "WB04 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        40.0,
+        38.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        40.0,
+        38.0
+      ]
+    },
+    {
+      "element": "W216",
+      "drawing": "40 × 32 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W216 | jamb L",
+        "W216 | jamb R",
+        "W216 | IGU"
+      ],
+      "R35_objects": [
+        "W216 | jamb L",
+        "W216 | jamb R",
+        "W216 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        38.1,
+        32.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        38.1,
+        32.0
+      ]
+    },
+    {
+      "element": "W217",
+      "drawing": "40 × 32 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W217 | jamb L",
+        "W217 | jamb R",
+        "W217 | IGU"
+      ],
+      "R35_objects": [
+        "W217 | jamb L",
+        "W217 | jamb R",
+        "W217 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        38.1,
+        32.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        38.1,
+        32.0
+      ]
+    },
+    {
+      "element": "W218",
+      "drawing": "40 × 32 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W218 | jamb L",
+        "W218 | jamb R",
+        "W218 | IGU"
+      ],
+      "R35_objects": [
+        "W218 | jamb L",
+        "W218 | jamb R",
+        "W218 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        38.1,
+        32.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        38.1,
+        32.0
+      ]
+    },
+    {
+      "element": "W219",
+      "drawing": "40 × 32 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W219 | jamb L",
+        "W219 | jamb R",
+        "W219 | IGU"
+      ],
+      "R35_objects": [
+        "W219 | jamb L",
+        "W219 | jamb R",
+        "W219 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        39.89,
+        32.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        39.89,
+        32.0
+      ]
+    },
+    {
+      "element": "WB02",
+      "drawing": "36 × 36 in. Awning.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "WB02 | jamb L",
+        "WB02 | jamb R",
+        "WB02 | IGU"
+      ],
+      "R35_objects": [
+        "WB02 | jamb L",
+        "WB02 | jamb R",
+        "WB02 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        36.0,
+        36.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        36.0,
+        36.0
+      ]
+    },
+    {
+      "element": "W101",
+      "drawing": "126.125 × 98 in. Multi-slide.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT CFD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W101 | jamb L",
+        "W101 | jamb R",
+        "W101 | IGU"
+      ],
+      "R35_objects": [
+        "W101 | jamb L",
+        "W101 | jamb R",
+        "W101 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        126.72,
+        98.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        126.72,
+        98.0
+      ]
+    },
+    {
+      "element": "W103",
+      "drawing": "39.375 × 98 in. In-swing tilt-turn.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT CFD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W103 | jamb L",
+        "W103 | jamb R",
+        "W103 | IGU"
+      ],
+      "R35_objects": [
+        "W103 | jamb L",
+        "W103 | jamb R",
+        "W103 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        37.111,
+        98.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        37.111,
+        98.0
+      ]
+    },
+    {
+      "element": "W113",
+      "drawing": "49.5 × 98 in. In-swing tilt-turn.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT CFD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8",
+        "A-102 / P1_1F.dxf / MTEXT C67"
+      ],
+      "R32_objects": [
+        "W113 | jamb L",
+        "W113 | jamb R",
+        "W113 | IGU"
+      ],
+      "R35_objects": [
+        "W113 | jamb L",
+        "W113 | jamb R",
+        "W113 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        49.5,
+        98.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        34.081,
+        98.0
+      ]
+    },
+    {
+      "element": "W107",
+      "drawing": "36 × 98 in. In-swing tilt-turn.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT CFD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W107 | jamb L",
+        "W107 | jamb R",
+        "W107 | IGU"
+      ],
+      "R35_objects": [
+        "W107 | jamb L",
+        "W107 | jamb R",
+        "W107 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        36.0,
+        98.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        36.0,
+        98.0
+      ]
+    },
+    {
+      "element": "W114",
+      "drawing": "24 × 98 in. In-swing tilt-turn.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT CFD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W114 | jamb L",
+        "W114 | jamb R",
+        "W114 | IGU"
+      ],
+      "R35_objects": [
+        "W114 | jamb L",
+        "W114 | jamb R",
+        "W114 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        24.0,
+        98.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        24.0,
+        98.0
+      ]
+    },
+    {
+      "element": "W108",
+      "drawing": "103.5 × 98 in. Multi-slide.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT CFD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8",
+        "A-102 / P1_1F.dxf / MTEXT C67"
+      ],
+      "R32_objects": [
+        "W108 | jamb L",
+        "W108 | jamb R",
+        "W108 | IGU"
+      ],
+      "R35_objects": [
+        "W108 | jamb L",
+        "W108 | jamb R",
+        "W108 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        106.7,
+        98.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        100.786,
+        98.0
+      ]
+    },
+    {
+      "element": "W104",
+      "drawing": "64.375 × 56 in. Awning.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT CFD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8",
+        "A-102 / P1_1F.dxf / MTEXT C67"
+      ],
+      "R32_objects": [
+        "W104 | jamb L",
+        "W104 | jamb R",
+        "W104 | IGU"
+      ],
+      "R35_objects": [
+        "W104 | jamb L",
+        "W104 | jamb R",
+        "W104 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        64.375,
+        56.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        64.0,
+        56.0
+      ]
+    },
+    {
+      "element": "W106",
+      "drawing": "39 × 36 in. Tilt-only.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT CFD",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W106 | jamb L",
+        "W106 | jamb R",
+        "W106 | IGU"
+      ],
+      "R35_objects": [
+        "W106 | jamb L",
+        "W106 | jamb R",
+        "W106 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        38.524,
+        36.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        38.524,
+        36.0
+      ]
+    },
+    {
+      "element": "W201",
+      "drawing": "23 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W201 | jamb L",
+        "W201 | jamb R",
+        "W201 | IGU"
+      ],
+      "R35_objects": [
+        "W201 | jamb L",
+        "W201 | jamb R",
+        "W201 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        29.527,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        29.527,
+        72.0
+      ]
+    },
+    {
+      "element": "W211",
+      "drawing": "30 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W211 | jamb L",
+        "W211 | jamb R",
+        "W211 | IGU"
+      ],
+      "R35_objects": [
+        "W211 | jamb L",
+        "W211 | jamb R",
+        "W211 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        28.575,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        28.575,
+        72.0
+      ]
+    },
+    {
+      "element": "W212",
+      "drawing": "29 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W212 | jamb L",
+        "W212 | jamb R",
+        "W212 | IGU"
+      ],
+      "R35_objects": [
+        "W212 | jamb L",
+        "W212 | jamb R",
+        "W212 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        27.622,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        27.622,
+        72.0
+      ]
+    },
+    {
+      "element": "W213",
+      "drawing": "40 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W213 | jamb L",
+        "W213 | jamb R",
+        "W213 | IGU"
+      ],
+      "R35_objects": [
+        "W213 | jamb L",
+        "W213 | jamb R",
+        "W213 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        38.1,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        38.1,
+        72.0
+      ]
+    },
+    {
+      "element": "W203",
+      "drawing": "65 × 108.625 in. Tilt-only. Zero sill. Sheet also calls these 108 in high. Guard and opening control require coordination.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W203 | jamb L",
+        "W203 | jamb R",
+        "W203 | IGU"
+      ],
+      "R35_objects": [
+        "W203 | jamb L",
+        "W203 | jamb R",
+        "W203 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        63.32,
+        108.625
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        63.32,
+        108.625
+      ]
+    },
+    {
+      "element": "W202",
+      "drawing": "34 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W202 | jamb L",
+        "W202 | jamb R",
+        "W202 | IGU"
+      ],
+      "R35_objects": [
+        "W202 | jamb L",
+        "W202 | jamb R",
+        "W202 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        32.547,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        32.547,
+        72.0
+      ]
+    },
+    {
+      "element": "W204",
+      "drawing": "44 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W204 | jamb L",
+        "W204 | jamb R",
+        "W204 | IGU"
+      ],
+      "R35_objects": [
+        "W204 | jamb L",
+        "W204 | jamb R",
+        "W204 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        38.451,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        38.451,
+        72.0
+      ]
+    },
+    {
+      "element": "W205",
+      "drawing": "96 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W205 | jamb L",
+        "W205 | jamb R",
+        "W205 | IGU"
+      ],
+      "R35_objects": [
+        "W205 | jamb L",
+        "W205 | jamb R",
+        "W205 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        87.974,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        87.974,
+        72.0
+      ]
+    },
+    {
+      "element": "W206",
+      "drawing": "58 × 72 in. Tilt-only.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W206 | jamb L",
+        "W206 | jamb R",
+        "W206 | IGU"
+      ],
+      "R35_objects": [
+        "W206 | jamb L",
+        "W206 | jamb R",
+        "W206 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        58.0,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        58.0,
+        72.0
+      ]
+    },
+    {
+      "element": "W207",
+      "drawing": "76 × 108.625 in. Multi-slide. Zero sill. Sheet also calls these 108 in high. Guard and opening control require coordination.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W207 | jamb L",
+        "W207 | jamb R",
+        "W207 | IGU"
+      ],
+      "R35_objects": [
+        "W207 | jamb L",
+        "W207 | jamb R",
+        "W207 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        73.064,
+        108.625
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        73.064,
+        108.625
+      ]
+    },
+    {
+      "element": "W210",
+      "drawing": "32 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W210 | jamb L",
+        "W210 | jamb R",
+        "W210 | IGU"
+      ],
+      "R35_objects": [
+        "W210 | jamb L",
+        "W210 | jamb R",
+        "W210 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        32.0,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        32.0,
+        72.0
+      ]
+    },
+    {
+      "element": "W209",
+      "drawing": "96 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W209 | jamb L",
+        "W209 | jamb R",
+        "W209 | IGU"
+      ],
+      "R35_objects": [
+        "W209 | jamb L",
+        "W209 | jamb R",
+        "W209 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        94.38,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        94.38,
+        72.0
+      ]
+    },
+    {
+      "element": "W208",
+      "drawing": "60 × 72 in. In-swing tilt-turn.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT D01",
+        "A-101 / P1_LL.dxf / MTEXT 8E8"
+      ],
+      "R32_objects": [
+        "W208 | jamb L",
+        "W208 | jamb R",
+        "W208 | IGU"
+      ],
+      "R35_objects": [
+        "W208 | jamb L",
+        "W208 | jamb R",
+        "W208 | IGU"
+      ],
+      "coordination": "Outer frame envelope measured at jambs. This is distinct from the cut in the wall or the insulated glass size.",
+      "R32_measured_jamb_outer_width_height_in": [
+        60.0,
+        72.0
+      ],
+      "R35_measured_jamb_outer_width_height_in": [
+        60.0,
+        72.0
+      ]
+    },
+    {
+      "element": "Lower-level planning and plumbing",
+      "drawing": "Side-by-side laundry W/D on south wall and sink on west wall. Bath 3 has 36 × 60 in shower, double vanity and WC compartment. Sauna is 6 × 5 ft.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 8DC",
+        "A-101 / P1_LL.dxf / MTEXT 83E"
+      ],
+      "R32_objects": [
+        "P1_LL | wall assemblies - CAD profile",
+        "R19 | LL B09 | glass"
+      ],
+      "R35_objects": [
+        "P1_LL | wall assemblies - CAD profile",
+        "R19 | LL B09 | glass"
+      ],
+      "coordination": "Wall and door witnesses only. Drawing fixture scope does not establish product selections."
+    },
+    {
+      "element": "2F primary shower",
+      "drawing": "72 × 42 in curbless with 24 in north-end opening and south-end linear drain. Valve and head at WC partition.",
+      "locators": [
+        "A-103 / P1_2F.dxf / MTEXT C77",
+        "A-103 / P1_2F.dxf / MTEXT D03"
+      ],
+      "R32_objects": [
+        "R07 | Primary shower WC partition tile finish",
+        "R07 | Primary shower south wall tile finish"
+      ],
+      "R35_objects": [
+        "R07 | Primary shower WC partition tile finish",
+        "R07 | Primary shower south wall tile finish"
+      ],
+      "coordination": "Finish meshes locate inherited review assembly. Fixture/model selection remains separate."
+    },
+    {
+      "element": "2F to roof helix",
+      "drawing": "18 risers at 7 5/8 in with 17 treads, approximately 15.9 degrees each, and a 90-degree landing.",
+      "locators": [
+        "A-104 / P1_RF.dxf / MTEXT 2F0"
+      ],
+      "R32_objects": [
+        "2F to roof | riser 17",
+        "2F to roof | tread 17"
+      ],
+      "R35_objects": [
+        "2F to roof | riser 17",
+        "2F to roof | tread 17",
+        "2F to roof | riser 18",
+        "2F to roof | tread 18"
+      ],
+      "coordination": "R33 added an 18th terminal tread/riser pair. The extra modeled tread and its inferred run need stair-detail review."
+    },
+    {
+      "element": "Rear stair and landing",
+      "drawing": "3 ft landing between x 50 ft 1 in powder north wall and x 53 ft 1 in top riser. Source compares it to 40 in stair width.",
+      "locators": [
+        "A-102 / P1_1F.dxf / MTEXT C64",
+        "A-101 / P1_LL.dxf / MTEXT 832"
+      ],
+      "R32_objects": [
+        "R07 | Rear stair last riser",
+        "R07 | Rear stair guard study 01"
+      ],
+      "R35_objects": [
+        "R07 | Rear stair last riser",
+        "R07 | Rear stair guard study 01",
+        "R35 | Rear stair landing 36in vs 40in issue marker"
+      ],
+      "coordination": "The two drawing alternatives and headroom remain open."
+    },
+    {
+      "element": "Main roof, parapet and scuppers",
+      "drawing": "Sheathing +26 ft 4 in at eaves to +26 ft 7 3/16 in at ridge. Parapet +31 ft 4 in. Two scuppers per side.",
+      "locators": [
+        "A-104 / P1_RF.dxf / MTEXT 2DF",
+        "A-104 / P1_RF.dxf / MTEXT 2E3"
+      ],
+      "R32_objects": [
+        "A104 | roof deck slope 1",
+        "A104 | roof deck slope 2",
+        "A104 | parapet cut profile"
+      ],
+      "R35_objects": [
+        "A104 | roof deck slope 1",
+        "A104 | roof deck slope 2",
+        "A104 | parapet cut profile",
+        "R35 | west scupper station x=17ft",
+        "R35 | west scupper station x=57ft",
+        "R35 | east scupper station x=24ft",
+        "R35 | east scupper station x=50ft"
+      ],
+      "coordination": "R35 station markers. Drainage sizing, crickets and discharge remain holds."
+    },
+    {
+      "element": "Doghouse, owner pick and older H9 target",
+      "drawing": "Owner pick dated Nov 24: 15 ft 5 3/8 in × 12 ft 9 3/4 in = 198 sq ft, 21 ft 11 in from front line and 13 ft from Oakley wall. The same DXF retains H9 at 16 ft 1 1/2 in × 12 ft 4 1/4 in = 199.2 sq ft.",
+      "locators": [
+        "Phase1_Nov25.pdf p. 1, phase summary",
+        "A-104 / P1_RF.dxf / MTEXT 892",
+        "A-104 / P1_RF.dxf / MTEXT 2F3"
+      ],
+      "R32_objects": [
+        "A104 | doghouse walls - 198.107SF envelope",
+        "A104 | enclosure roof"
+      ],
+      "R35_objects": [
+        "A104 | doghouse walls - 198.107SF envelope",
+        "A104 | enclosure roof",
+        "R35 | A104 H9 doghouse target envelope"
+      ],
+      "coordination": "R32 shell closely matches the cover selection. R35 H9 envelope visualizes the conflicting older target.",
+      "measured_shell_world_xy_in": {
+        "R32": [
+          185.441,
+          153.835
+        ],
+        "R35": [
+          185.441,
+          153.835
+        ]
+      }
+    },
+    {
+      "element": "Condensers and screens",
+      "drawing": "Two main-roof condensers, 36 in louvered screen, 30 in front service clearance.",
+      "locators": [
+        "A-104 / P1_RF.dxf / MTEXT 268",
+        "A-104 / P1_RF.dxf / MTEXT 2EA"
+      ],
+      "R32_objects": [
+        "A104 | ACCU 1 - dimension envelope, not product",
+        "A104 | ACCU 2 - dimension envelope, not product",
+        "A104 | condenser screen"
+      ],
+      "R35_objects": [
+        "A104 | ACCU 1 - dimension envelope, not product",
+        "A104 | ACCU 2 - dimension envelope, not product",
+        "A104 | condenser screen"
+      ],
+      "coordination": "Envelope and screen only."
+    },
+    {
+      "element": "CH-1",
+      "drawing": "16 × 8 in for furnace vent and line sets",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 84D"
+      ],
+      "R32_objects": [],
+      "R35_objects": [
+        "R35 | CH-1 schematic route envelope"
+      ],
+      "coordination": "R35 schematic envelope only."
+    },
+    {
+      "element": "DV-1",
+      "drawing": "16 × 8 in for separate dryer and boiler vents",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 84A"
+      ],
+      "R32_objects": [],
+      "R35_objects": [
+        "R35 | DV-1 schematic route envelope"
+      ],
+      "coordination": "R35 schematic envelope only."
+    },
+    {
+      "element": "DV-2",
+      "drawing": "8 × 9 in for tankless water-heater vent pair to doghouse roof",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 844"
+      ],
+      "R32_objects": [],
+      "R35_objects": [
+        "R35 | DV-2 schematic route envelope"
+      ],
+      "coordination": "R35 schematic envelope only."
+    },
+    {
+      "element": "Boiler and WH-1",
+      "drawing": "Wall-hung B-1 at north laundry wall. WH-1 moved to roof doghouse mechanical room Nov 24.",
+      "locators": [
+        "A-101 / P1_LL.dxf / MTEXT 841",
+        "A-101 / P1_LL.dxf / MTEXT 847",
+        "A-104 / P1_RF.dxf / MTEXT 892"
+      ],
+      "R32_objects": [
+        "A104 | mechanical partition"
+      ],
+      "R35_objects": [
+        "A104 | mechanical partition",
+        "R35 | DV-1 schematic route envelope",
+        "R35 | DV-2 schematic route envelope"
+      ],
+      "coordination": "The partition and route envelopes identify the rooms and chases. Exact equipment, clearance and ventilation remain held."
+    },
+    {
+      "element": "Subject parcel",
+      "drawing": "PDF uses 32 ft 0 3/4 in × 86 ft. G0.4 GIS rounds the subject to 32 × 86 ft and reports no alley access. Separate 4310 N Oakley parcel is 32 × 38 ft.",
+      "locators": [
+        "Phase1_Nov25.pdf p. 1, phase summary",
+        "G0.4_Block_Survey_Exhibit.pdf, subject lot and data rows 1 and 21"
+      ],
+      "R32_objects": [
+        "CTX parcel 14183010420000",
+        "CTX parcel 14183010410000"
+      ],
+      "R35_objects": [
+        "CTX parcel 14183010420000",
+        "CTX parcel 14183010410000"
+      ],
+      "coordination": "Separate GIS parcel witnesses. Horizontal and grade controls require signed survey."
+    },
+    {
+      "element": "Garage phases",
+      "drawing": "No garage in Phase 1. Phase 2A options A (12 × 20 ft one car) and B (20 × 22 ft, detached two car) are separate. Option C links the garage with a walkway.",
+      "locators": [
+        "Phase1_Nov25.pdf p. 1, phase summary",
+        "A-102 / P1_1F.dxf / MTEXT 116C",
+        "Phase2_Garage_Alternatives_R01.md, Phase 2A option summary"
+      ],
+      "R32_objects": [
+        "R20 | Garage A - ONE CAR | floor slab",
+        "R20 | Garage B - TWO CAR DETACHED | floor slab"
+      ],
+      "R35_objects": [
+        "R20 | Garage A - ONE CAR | floor slab",
+        "R20 | Garage B - TWO CAR DETACHED | floor slab",
+        "R35 | Garage coordination status"
+      ],
+      "coordination": "Original SketchUp garage can be shown with source design. Option comparison and Phase 1 coordination remain distinct."
+    }
+  ]
+}
