@@ -122,3 +122,125 @@ All four island shells (in-place Countertop pieces, Gola and faucet) were delete
 `POST /kitchen-tools/exec` to the pyRevit routes server (localhost:48884). Exec only runs `.py` files under
 `output\1527_wieland\kitchens\scripts`. Delete the folder and Reload pyRevit to remove it.
 `scripts/tools/run_in_revit.py <script> [json]` posts a script; `tools/reload_pyrevit.ps1` reloads pyRevit by UI Automation.
+
+## Sheets ID1.0 / ID1.1 refined for the vendor RFQ (2026-10-25, later session)
+
+Undo steps, in order: `Kitchen sheets ID1.0/ID1.1 views`, `... annotation` (x3, each pass replaces the previous
+one), `... cabinet legends`, `... layout` (x2), `... text edit`. Nothing saved or synced by Claude.
+Finished sheets: `evidence/final/SHEET_ID10_final - Sheet - ID1-0 - ....png` and `SHEET_ID11_final - ....png`
+(7200 px), one PNG per placed view beside them; `evidence/sheets_before/` is the state before this work.
+
+### What is on each sheet now (reading order = detail number)
+| # | ID1.0 TRIPLEX (101B shown, 101A opposite hand) | ID1.1 DUPLEX (401B shown, 401A opposite hand) |
+|---|---|---|
+| 1 | Plan | Plan |
+| 2 | N - cooktop / oven / fridge wall | N - cooktop / oven / wine wall |
+| 3 | S - wet bar wall | E - pantry / wet bar wall |
+| 4 | E - entry wall | Party wall built-in (bench + shelves, "confirm scope") |
+| 5 | Island - cooking side | Island - cooking side |
+| 6 | Island - seating side | Island - seating side |
+| 7 | Island end (new elevation 18209618) | Island end (new elevation 18209656) |
+| 8 | Kitchen 3D view | Kitchen 3D view |
+| 9 | Appliance + plumbing schedule | Appliance + plumbing schedule |
+| 10 | Cabinet legend + notes (drafting view 18210426) | Cabinet legend + notes (drafting view 18210570) |
+
+All elevations are 1/2" = 1'-0", Fine detail, far clip at the wall behind the run (the triplex E elevation had a
+50 ft clip that showed the dining room; the duplex E showed the shower). The two W elevations (window walls, no
+casework) were removed from the sheets and deleted so their marker index does not print "-"; the duplex S
+elevation was cropped to the party-wall built-in instead of showing an empty room.
+
+### Annotation added (ids in `logs/sheet_annotate_apply3.txt`)
+- Island cooking side, seating side and end, both units: module string (fluted end 16 1/2", drawer stack
+  26 1/2" / 34 7/8", sink base 33", dishwasher 24", end panel + waterfall 3"), counter overall, heights (toe
+  4 1/2", fronts 2'-5 1/4", stone 2 1/4"), rear panel string, end depth with the 10 3/4" seating overhang, and
+  callouts for veneer doors / CLIP top, LEGRABOX fronts, Gola L grip band, stone counter, fluted end block,
+  5 veneer panels, toe kick, P5/P6 inside the sink base. Keynote hexagons P1 / P2 / P4 added (triplex) and
+  A6 / A7 moved onto the dishwasher panels; the duplex "U-SHAPE DRAWER", "PULL OUT TRASH" and "DRAWER STACK"
+  notes moved onto their modules; the redundant "A7 DISHWASHER PANEL READY" text and a duplicate 9'-1 3/4" dim
+  deleted; "A6 WINE COLUMN" moved into the 2'-3" bay.
+- Wall elevations: height strings (floor / counter / upper underside / band / top), material callouts
+  (laminate base fronts, veneer tall cabinets and panels, light-wood lift-up doors, fluted veneer band, stone
+  counter + backsplash) and the built-in widths / heights.
+- Dimensions reference model faces (DirectShape faces directly; in-place family faces through symbol geometry
+  + instance transform; floor top faces where level references do not draw). `scripts/tools/build_annos.py`
+  is the single source of the annotation spec; re-running it deletes the ids of the previous pass.
+
+### Scripts
+`sheet_inventory.py`, `probe_elev_views.py`, `probe_annos.py`, `probe_dims.py`, `probe_drafting.py`,
+`probe_misc.py` (read-only); `sheet_fix_views.py` + `sheet_views.json` (markers, crops, far clips, titles, new
+island-end elevations); `sheet_annotate.py` + `sheet_annos.json` (built by `tools/build_annos.py`);
+`sheet_legend.py` + `sheet_legend.json` (built by `tools/build_legend.py`); `sheet_layout.py` +
+`sheet_layout*.json`; `export_views.py`; `edit_text.py`; `sheet_lib.py` (face references, text, keynotes).
+Runner: `python -I scripts/tools/run_here.py <script.py> '<json>'` (copies the script into the route's allowed
+folder in the `native-revit-workflow-8fafd0` worktree first); `run_spec.py <script> <spec.json> <0|1>`.
+
+### Not done / for your decision
+- The duplex wet-bar sink in the model is still the Kohler Undertone 30" while the sheet note reads
+  "P7 PRECIS 21" SINK"; the Precis family was never built.
+- The duplex sink-wall fluted bands (18186749 / 18186751) were deleted: they had been built on the niche back
+  face behind the cabinet front and were invisible from the room. Say if you want a band on that wall.
+- Appliance opening dimensions for A1/A3/A7 stay as the designer's red dims; nothing was added for the hood.
+- Project warnings were not re-counted after the sheet work (annotation only, no model geometry changed).
+
+## Duplex wall ovens at the triplex height (2026-10-25, later session)
+
+Undo steps: `Duplex wall ovens at triplex height`, `Cabinet material scheme` (the panel rebuild), `Copy by translation`
+(ovens + Gola), `Kitchen sheets ID1.0/ID1.1 annotation` (oven graphics), `Kitchen sheets text edit` (x2).
+Measured before changing anything: triplex ovens at 2'-3 1/4" AFF (cut-out 2'-3 1/2" to 6'-3 1/4"); the duplex had
+no oven family, only the grey region on the N elevation over a solid veneer panel, which the user had moved to
+1'-11" AFF (the "1'-11"" on the triplex sheet belongs to the tray-pull-out column). Both duplex units now match the
+triplex: `11968200_USA_H7280BP_OBSW` (A4) + `11968190_USA_H7270BM_OBSW` (A5) copied from the triplex instances by
+translation (101B -> 401B, 101A -> 401A) and retyped black per the duplex schedule, with the two oven-column Gola L
+channels (under the oven, over the oven) copied the same way; ids in `PROJECT_MEMORY.md`.
+Oven columns rebuilt: drawer front 39.0-40.952 (1'-11 1/2"), 4'-0" opening, one lift-up door 44.949-47.465
+(2'-6 1/4"); 401A, which had reverted to one solid panel, got its full split back (`scripts/panels_oven.json`).
+ID1.1 N elevation: grey region, red cut-out lines and dims, A4/A5 keynotes moved up; new string floor -> drawer top
+-> door bottom -> top reads 2'-3 3/8" / 4'-0" / 2'-6 1/4"; "AVENTOS HF LIFT-UP DOOR"; legend row T2 updated.
+The user's own 1'-11" dim went with the panel it referenced. Two callouts on that elevation (laminate base, veneer
+tall) were found moved out of the backsplash zone by the user and were left where they are.
+Checks: `evidence/ovens/CHECKCAM_401B_oven_column*.png`, `CHECKCAM_401A_oven_column*.png` (eye-level from the
+room), `V_401B_N*.png`, `SHEET_ID11_ovens*.png`; bay measurement in `logs/exec_log.jsonl` (probe_box, last run).
+
+## Islands and duplex tall fronts as editable families (2026-10-25, later session)
+
+The DirectShape islands and the 18 duplex tall-column fronts were replaced by Casework families you can edit in the
+Properties palette. Families (in `families/claude_casework/`, loaded into the model):
+
+| Family | Used for | Edit these instance parameters |
+|---|---|---|
+| CLAUDE_Base_Cabinet | island modules (drawer stack, sink base, dishwasher panel) | Overall Width / Depth / Height, Front 1 Height, Front 2 Height (top front takes the rest), Front 2 / Front 3 (drawer count), Door Pair, Show Carcass, Toe Height, Toe Recess, Grip Gap, Reveal, Front / Carcass / Toe Material |
+| CLAUDE_Island_Top | stone counter + waterfall leg + sink cut-out | Overall Width / Depth / Height, Thickness, Waterfall Left / Right, Sink Cutout Center (from the family's left end), Cutout Width / Depth / Front Offset, Stone Material |
+| CLAUDE_Panel | tall fronts, rear panels, end panel, rear structure | Overall Width / Depth (thickness) / Height, Elevation from Level, Panel Material |
+| CLAUDE_Fluted_End_16x44 / _16x38.5 | fluted end block | Overall Height, Ribs Left End / Right End, Fluted Material (plan size fixed per family) |
+
+The Gola L channels are separate level-based instances: after changing a front height or a module width, move or
+stretch the matching channel (they do not follow the cabinet). Overall Width grows away from the family origin (its back-left corner); move the instance or use the shape handles
+when an edit should grow the other way. Nothing is grouped any more; every island part carries Mark
+"CLAUDE Island <unit> <part>", every tall front "CLAUDE 401B|401A <cell>". Sink, faucet, dispenser, air switch,
+disposal and filter are hosted on the new faces, so they follow the counter and the sink cabinet. Dishwasher and
+Gola channels were not touched. Undo steps: "CLAUDE panels as families", "Island <unit> as families" (x4),
+"Kitchen sheets ID1.0/ID1.1 annotation" (x2, the regenerated island dims and their move).
+Rebuild: `python -I scripts/tools/run_island_fam.py <unit> [--apply]` (delete ids come from the last apply log).
+Families: `scripts/make_cab_families.py`, `scripts/make_panel_family.py`, helpers `scripts/fam_lib.py`.
+Still DirectShapes: upper fluted bands, 3/32 in reveal strips, the hidden 1 in disposal mounts.
+Not modelled in the cabinet family: LEGRABOX boxes and hinges (behind closed fronts).
+Checks: `evidence/families/` (eye-level cameras, both sheets, island crops); errors in `PROJECT_MEMORY.md`.
+
+## Duplex islands: sink on the cooktop centreline (2026-10-26)
+
+Both duplex islands now centre the sink on the cooktop (world y 186.432), with the dishwasher right next to it.
+From the fluted end: 13" full-height pull-out, 24" dishwasher (A7), 33" sink base, 1'-9 7/8" three-drawer stack.
+The dishwasher could not go on the waterfall side: only 21.9" remain there. Rebuild with
+`python -I scripts/tools/run_island_fam.py 401B --relayout --apply` (same for 401A). Sheet ID1.1: island dims,
+notes and legend row I2 updated. Checks: `evidence/relayout/` (eye-level cameras incl. one on the cooktop axis,
+the island elevation, the sheet and plan / legend crops). The triplex islands are not on the cooktop line either
+(sink 1.04 ft off) and were left as they are.
+
+## Triplex islands: sink on the cooktop centreline (2026-10-26)
+
+Both triplex islands now centre the sink on the cooktop (world y 189.865) with the dishwasher (A6) right beside it,
+on the waterfall side (only 14" remain on the fluted side). From the fluted end: 14" full-height pull-out, 33" sink
+base, 24" dishwasher, 1'-0 1/2" two-drawer stack. Rebuild with
+`python -I scripts/tools/run_island_fam.py 101B --relayout --apply` (same for 101A). ID1.0 island dims and notes
+updated. Open point for the user: the island note says SS toe kick, the legend and the families say black.
+Checks: `evidence/relayout/` (CHECKCAM_101*_relayout, CROP_ID10_*).
