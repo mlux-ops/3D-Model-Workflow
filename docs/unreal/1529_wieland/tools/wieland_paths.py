@@ -430,12 +430,41 @@ def check_sight(p, frames, step_cm=25.0, include_stairs=False):
     return refusals
 
 
-def _exposures(frames, fps):
+def _exposures(frames, fps, path=None):
     unreal = _unreal()
     import wieland_truth as wt
     evs = []
+    # Optional source-grounded override for camera stations outside the
+    # rectangular post-process-volume bounds. This does not modify a volume
+    # or affect legacy routes that omit this property.
+    plan_overrides = (path or {}).get("exposure_ev_by_plan", {})
+    if not isinstance(plan_overrides, dict):
+        raise ValueError("exposure_ev_by_plan must be an object")
+    for plan, value in plan_overrides.items():
+        if not isinstance(plan, str) or not isinstance(value, (int, float)) or not (0 <= value <= 20):
+            raise ValueError("exposure_ev_by_plan needs plan names and EV100 in range 0..20")
+    point_overrides = (path or {}).get("exposure_ev_by_point_range", [])
+    if not isinstance(point_overrides, list):
+        raise ValueError("exposure_ev_by_point_range must be a list")
+    for entry in point_overrides:
+        if not isinstance(entry, dict) or not all(k in entry for k in ("from_index", "through_index", "ev100")):
+            raise ValueError("exposure point range needs from_index, through_index, ev100")
+        low, high, ev = entry["from_index"], entry["through_index"], entry["ev100"]
+        if (not isinstance(low, int) or not isinstance(high, int) or not isinstance(ev, (int, float))
+                or low < 0 or high < low or high >= len(path["points"]) or not 0 <= ev <= 20):
+            raise ValueError("invalid source point index/EV100 override range")
+    segs = _segments(path) if plan_overrides or point_overrides else None
     for f in frames:
         _, ev = wt.exposure_at(unreal.Vector(*f["loc"]))
+        if segs:
+            k = f["segment"]
+            owner_index = segs[k][2]
+            plan_name = path["points"][owner_index].get("plan")
+            if plan_name in plan_overrides:
+                ev = float(plan_overrides[plan_name])
+            for entry in point_overrides:
+                if entry["from_index"] <= owner_index <= entry["through_index"]:
+                    ev = float(entry["ev100"])
         evs.append(float(ev))
     return _smooth(evs, EV_TAU_S * fps)
 
@@ -449,7 +478,7 @@ def build_sequence(p, frames, asset):
     if unreal.EditorAssetLibrary.does_asset_exist(path):
         return unreal.EditorAssetLibrary.load_asset(path), "existing"
     fps = int(p["fps"])
-    evs = _exposures(frames, fps)
+    evs = _exposures(frames, fps, p)
     tools = unreal.AssetToolsHelpers.get_asset_tools()
     seq = tools.create_asset(asset, SEQ_FOLDER, unreal.LevelSequence, unreal.LevelSequenceFactoryNew())
     seq.set_display_rate(unreal.FrameRate(fps, 1))
@@ -517,7 +546,7 @@ def build_sequence(p, frames, asset):
 _STATE = {}
 
 
-def start_render(p, seq, folder):
+def start_render(p, seq, folder, start_frame=0, end_frame=None):
     """Quick render of the sequence (as Phase 11's seq_render.py); returns the settings it changed, to put back."""
     unreal = _unreal()
     import wieland_lighting as wl
@@ -547,9 +576,9 @@ def start_render(p, seq, folder):
     s.set_editor_property("level_sequence_override", seq)
     s.set_editor_property("frame_range_type", unreal.MovieGraphQuickRenderFrameRangeType.CUSTOM)
     s.set_editor_property("override_custom_start_frame", True)
-    s.set_editor_property("custom_start_frame", 0)
+    s.set_editor_property("custom_start_frame", int(start_frame))
     s.set_editor_property("override_custom_end_frame", True)
-    s.set_editor_property("custom_end_frame", int(seq.get_playback_end()))
+    s.set_editor_property("custom_end_frame", int(seq.get_playback_end()) if end_frame is None else int(end_frame))
     basic = s.get_basic_config()
 
     def ov(prop, value, flag=None):
@@ -590,17 +619,23 @@ def end_render(state):
     return back
 
 
-def encode(name, folder, fps, out_mp4):
+def encode(name, folder, fps, out_mp4, preset="slow", threads=None):
     """frame.NNNN.png to H.264 (CRF 18, BT.709, 4:2:0); returns the frame count read back by ffprobe."""
     os.makedirs(os.path.dirname(out_mp4), exist_ok=True)
     files = sorted(f for f in os.listdir(folder) if f.startswith("frame.") and f.endswith(".png"))
     if not files:
         raise RuntimeError("no frames in " + folder)
     first = int(files[0].split(".")[1])
+    if preset not in ("slow", "medium", "veryfast"):
+        raise ValueError("Unapproved H264 encoding preset")
+    if threads is not None and (not isinstance(threads,int) or not 1<=threads<=8):
+        raise ValueError("Unsafe H264 encoding thread count")
     cmd = [FFMPEG + "ffmpeg.exe", "-y", "-hide_banner", "-loglevel", "error", "-framerate", str(fps), "-start_number", str(first),
-           "-i", folder + "/frame.%04d.png", "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p",
+           "-i", folder + "/frame.%04d.png", "-c:v", "libx264", "-preset", preset, "-crf", "18", "-pix_fmt", "yuv420p",
            "-vf", "scale=in_range=full:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709",
            "-color_trc", "bt709", "-movflags", "+faststart", out_mp4]
+    if threads is not None:
+        cmd[-1:-1] = ["-threads", str(threads)]
     subprocess.run(cmd, check=True, capture_output=True, timeout=3600)
     probe = subprocess.run([FFMPEG + "ffprobe.exe", "-v", "error", "-count_frames", "-select_streams", "v:0",
                             "-show_entries", "stream=nb_read_frames,duration", "-of", "json", out_mp4],

@@ -1,50 +1,49 @@
 {
- "time": "2026-11-14T20:28:53",
- "rendered": [],
- "refused": [
+ "time": "2026-11-16T02:51:24",
+ "rendered": [
   {
-   "path": "_test_neighbour.json",
-   "name": "_test_neighbour",
-   "refused": "segment 1 (point 1 to 2) passes through P17Z_780226 at x -2100, y -320, z 160 cm",
-   "refusals": [
-    {
-     "segment": 1,
-     "from_point": 1,
-     "to_point": 2,
-     "at_cm": [
-      -2100.0,
-      -320.5,
-      160.0
-     ],
-     "object": "P17Z_780226",
-     "component": "StaticMeshComponent0"
-    }
-   ]
-  },
-  {
-   "path": "_test_wall.json",
-   "name": "_test_wall",
-   "refused": "segment 1 (point 1 to 2) passes through Walls_Basic_Wall_B2010_Exterior_Wall_Havord_block_w__1_GYP_12 at x -1386, y -1000, z 1339 cm",
-   "refusals": [
-    {
-     "segment": 1,
-     "from_point": 1,
-     "to_point": 2,
-     "at_cm": [
-      -1386.2,
-      -1000.0,
-      1339.0
-     ],
-     "object": "Walls_Basic_Wall_B2010_Exterior_Wall_Havord_block_w__1_GYP_12",
-     "component": "StaticMeshComponent0"
-    }
-   ]
+   "name": "South Penthouse R14 Third Fourth Roof Focus Corrected",
+   "path_file": "South Penthouse R14 Third Fourth Roof Focus Corrected.json",
+   "path_sha256": "19058e66512a1bd11992ac7d85ff3075e34aa420bf65f3392d33f5961e50e85c",
+   "rendered_at": "2026-11-16T02:51:24",
+   "duration_s": 173.833,
+   "frames": 5215,
+   "frames_rendered": 5215,
+   "planned_frames": 5215,
+   "fps": 30,
+   "resolution": [
+    1920,
+    1080
+   ],
+   "quality": "realtime",
+   "speed_m_per_s": 1.2,
+   "length_m": 137.64,
+   "max_step_cm_per_frame": 4.11,
+   "max_turn_deg_per_frame": 2.545,
+   "render_seconds": 1337.9,
+   "sequence": "/Game/Wieland1529/Delivery/Paths/SEQ_Path_South_Penthouse_R14_Third_Fourth_Roof_Focus_Corrected_19058e66",
+   "frames_folder": "H:/Wieland1529_Phase20_FrameArchive/South_Penthouse_R14_Third_Fourth_Roof_Focus_Corrected_19058e66",
+   "settings_put_back": {
+    "r.EyeAdaptation.CachedLightingPreExposure": {
+     "put_back": 4.0,
+     "reads": 4.0
+    },
+    "sg.GlobalIlluminationQuality": {
+     "put_back": 3.0,
+     "reads": 3.0
+    },
+    "sg.ReflectionQuality": {
+     "put_back": 3.0,
+     "reads": 3.0
+    },
+    "sg.ShadowQuality": {
+     "put_back": 3.0,
+     "reads": 3.0
+    },
+    "nanite_mode": 0.0
+   }
   }
  ],
- "skipped": [
-  {
-   "path": "_test_roofdeck.json",
-   "skipped": "video up to date"
-  }
- ]
+ "refused": [],
+ "skipped": []
 }

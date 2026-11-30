@@ -4,18 +4,19 @@ from PIL import Image, ImageDraw, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 FRAMES = Path("D:/Wieland1529_delivery/video_paths_frames")
-OUT = ROOT / "review/phase20/final_extension/OWNER_VIDEO_FRAMES_PREVIEW_20261115.jpg"
+OUT = ROOT / "review/phase20/final_extension/OWNER_VIDEO_FRAMES_PREVIEW_WITH_THIRD_FLOOR_20261115.jpg"
 CLIPS = (
     ("Grade Level", "Grade_Level_a899a594", (0, 480)),
     ("Roof Deck", "Roof_Deck_51dd5f95", (0, 250)),
     ("Basement Tour", "Basement_Tour_f1bd361a", (0, 380)),
     ("First Floor", "First_Floor_12ce810c", (0, 840)),
+    ("Third Floor", "Third_Floor_1b4db80f", (0, 420)),
 )
 
 
 def main():
     width, height, bar = 610, 344, 30
-    target = Image.new("RGB", (width * 2, (height + bar) * 4), "#ffffff")
+    target = Image.new("RGB", (width * 2, (height + bar) * len(CLIPS)), "#ffffff")
     draw = ImageDraw.Draw(target)
     for row, (label, folder, frameids) in enumerate(CLIPS):
         for col, frameid in enumerate(frameids):

@@ -17,6 +17,19 @@ SOURCES = (
     ROOT.parents[2] / "tools" / "phase19_package_r3.py",
 )
 SKIP = {"FILES_WRITTEN.csv", ".DS_Store"}
+DELIVERY = ROOT.parents[2] / "delivery"
+FINAL_STILLS = ROOT.parents[2] / "review/phase20/final_extension"
+DELIVERY_FILES = [
+    DELIVERY / "OWNER_23FPS_VIDEO_PLAYER.html",
+    DELIVERY / "OWNER_VIDEO_STATUS_20261115_23FPS.md",
+    DELIVERY / "owner_videos_23fps_manifest.json",
+    DELIVERY / "owner_videos_result.json",
+    DELIVERY / "remaining_owner_paths_receipt.json",
+    FINAL_STILLS / "OWNER_PHASE20_STILLS_20261115.jpg",
+    FINAL_STILLS / "OWNER_D1_SKYLINE_20261115.jpg",
+    FINAL_STILLS / "OWNER_D1S_SKYLINE_20261115.jpg",
+    FINAL_STILLS / "OWNER_VIDEO_FRAMES_PREVIEW_WITH_THIRD_FLOOR_20261115.jpg",
+]
 
 
 def files():
@@ -25,6 +38,19 @@ def files():
             yield source
         elif source.is_dir():
             yield from source.rglob("*")
+    for source in DELIVERY_FILES:
+        if source.is_file():
+            yield source
+    manifest = DELIVERY / "owner_videos_23fps_manifest.json"
+    if manifest.is_file():
+        data = json.loads(manifest.read_text(encoding="utf-8"))
+        for entry in data.get("completed", []):
+            media = Path(entry["delivery_path"])
+            if media.is_file():
+                yield media
+                companion = media.with_suffix(".json")
+                if companion.is_file():
+                    yield companion
 
 
 def main():
