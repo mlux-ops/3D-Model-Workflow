@@ -159,6 +159,10 @@ Created output/focus/DCW_Focus_X3_Black_Adjustable_R2025.rfa. Cord Length instan
 - Delivered floor-face visualization family under output/malibu. Closed seat; editable Ceramic Finish, Seat Finish and Lever Finish; no MEP connectors. Revit 2025 reopen, native floor placement and material substitution passed without warnings.
 - Smooth multi-section lofts may overshoot intermediate input contours. Inspect actual surfaces, not only profile dimensions; use monotonic sections or symmetric lid profiles. See E019/E020 in project memory and package REVIEW.md.
 
+## Revit → Unreal geometry updates (Datasmith) — 2026-10-14
+- Use `scripts/datasmith_update/README.md`. Audit with `udatasmith_diff.py` (seconds, XML only), then apply with one native Datasmith reimport via `ue_datasmith_update.py` in the open editor. Never hand-diff vertices, batch-import or rebind geometry by hand: Datasmith already skips unchanged meshes by hash and keeps tracked actor overrides.
+- Precondition: the level must hold the Datasmith Scene Actor for the model. If it doesn't (the Belmont R55 level doesn't), re-establishing the link is a one-time decision for the user, not something an update run should work around.
+
 ## Kamden bathroom vanity light — 2026-09-15
 - Supplied 1279641 PDF specifies 22.5 x 4.3 x 4.7 inches and 5-inch backplate width. Nightshade Black with three clear rectangular shades and white inner diffusers.
 - Revit 2025 wall-face visualization family with editable Frame Finish, Glass Finish and Diffuser Finish. Fixed geometry; no MEP or photometric source. Glass shell thickness, shade sizes, collar/rail and inner diffuser geometry inferred from drawing/photo.
