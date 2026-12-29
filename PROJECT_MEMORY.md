@@ -2534,3 +2534,10 @@ Scope: tiles in `25 012_651 Belmont_Tile_Review.pdf` without Revit maps. Vendome
 _continues: Miele KM 3054-1 cooktop family -- 2026-10-22_
 
 - 2026-10-29, sweep "Can't make sweep" diagnosis: revitmcp `get_active_selection` returned "Request timed out" while the user had the sweep's 2D sketch selected in sketch mode. Cause (confirmed by user and by a successful read after exit): revitmcp cannot respond while the user is inside an In-Place model edit. Solution: user exits the in-place editor; the next get_active_selection succeeded. Prevention: ask the user to leave In-Place/sketch mode before reading. Status: resolved.
+
+## Fixture visualization and workflow maintenance - 2026-12-29
+
+- Repository discovery and access. A similarly named public search result lacked write access. The sandbox could not access the account keyring and rejected a checkout owned by the authenticated account. Verified the owner, fixture workflow and permissions using the authenticated CLI in the checkout owner's context. No global Git trust changes were needed.
+- BOB assembly. Visual inspection missed a wash-bin lip intersecting a sloped shelf. Adjusted the underside while retaining the envelope. All 15 pairwise checks per basin passed on two sizes. Check support and removal separately.
+- Photo review. Centering one faucet camera increased the stem discrepancy. Fitting the optical center separately restored alignment without changing the measured sweep. Recheck small controls independently of silhouette scores.
+- BOB packaging. Relative surface loads failed from a different working directory. A case-insensitive collision between accessory and render recipe names also introduced an unexpected camera node. Set the working directory to the SKU folder, separate render stems from model stems and compare regenerated files. All ten relocated exports matched byte for byte. See [BOB delivery](docs/BOB-FIXTURES.md).

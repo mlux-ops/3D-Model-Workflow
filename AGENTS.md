@@ -31,6 +31,8 @@ Never print, commit, or copy authentication tokens into prompts or repo files.
 
 ## Modeling work
 
+For fixture modeling and markup revisions, use the [fixture modeling guide](docs/FIXTURE-MODELING.md) and [review record](docs/FIXTURE-REVIEW.md). For requested BOB deliverables, follow [BOB production and portability](docs/BOB-FIXTURES.md). Preserve the native editability requirements for Revit.
+
 Read [WORKFLOW.md](WORKFLOW.md) for modeling and visual acceptance requirements.
 Preserve source references and existing deliverables. Write new artifact work to
 its own `output/<task>/` directory. Verify native results and visual fidelity

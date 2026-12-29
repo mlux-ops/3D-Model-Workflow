@@ -4,6 +4,8 @@ For native Revit work, first read [AGENTS.md](AGENTS.md), [docs/NATIVE-REVIT.md]
 
 # Fixture visualization families
 
+For fixture modeling and markup revisions, use the [fixture modeling guide](docs/FIXTURE-MODELING.md) and [review record](docs/FIXTURE-REVIEW.md). For requested BOB deliverables, follow [BOB production and portability](docs/BOB-FIXTURES.md). Preserve the native editability requirements for Revit.
+
 Project-wide memory and error logging: see [AGENTS.md](AGENTS.md) and [PROJECT_MEMORY.md](PROJECT_MEMORY.md). Record every error and its solution there, including errors in work outside the fixture-family workflow below.
 
 ## Seamless and non-repeating materials
